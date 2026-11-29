@@ -1,7 +1,7 @@
 {
-  "as_of_date": "20261128",
+  "as_of_date": "20261129",
   "financial_year": null,
-  "generated_at": "2026-11-28T04:19:35.234854+00:00",
+  "generated_at": "2026-11-29T03:24:29.360998+00:00",
   "columns": [
     "name",
     "company_name",
@@ -725,8 +725,8 @@
       "stock_code": "TCBI",
       "name": "TCBI",
       "company_name": "Texas Capital Bancshares",
-      "mktcap_usd": 4065.2183,
-      "price": 95.81,
+      "mktcap_usd": 4111.467,
+      "price": 96.9,
       "per": 12.0465,
       "pbr": 1.138,
       "roe_3y_avg": 10.04,
