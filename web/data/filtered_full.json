@@ -1,7 +1,7 @@
 {
-  "as_of_date": "20261203",
+  "as_of_date": "20261204",
   "financial_year": null,
-  "generated_at": "2026-12-03T21:58:33.232297+00:00",
+  "generated_at": "2026-12-04T11:34:33.985989+00:00",
   "columns": [
     "name",
     "company_name",
@@ -95,7 +95,7 @@
       "div_yield": 3.0173,
       "payout_ratio_pct": 19.67,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.7348
+      "score": 0.7347
     },
     {
       "stock_code": "TBBK",
@@ -159,7 +159,7 @@
       "div_yield": 3.2291,
       "payout_ratio_pct": 30.93,
       "pct_above_52w_low_pct": 1.6481,
-      "score": 0.6888
+      "score": 0.6887
     },
     {
       "stock_code": "NFLX",
@@ -191,7 +191,7 @@
       "div_yield": 0.4023,
       "payout_ratio_pct": 2.51,
       "pct_above_52w_low_pct": 4.2133,
-      "score": 0.6795
+      "score": 0.6794
     },
     {
       "stock_code": "BKU",
@@ -223,7 +223,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 4.4768,
-      "score": 0.6748
+      "score": 0.6747
     },
     {
       "stock_code": "ONB",
@@ -239,7 +239,7 @@
       "div_yield": 3.8277,
       "payout_ratio_pct": 24.83,
       "pct_above_52w_low_pct": 9.0737,
-      "score": 0.6734
+      "score": 0.6733
     },
     {
       "stock_code": "LOPE",
@@ -271,7 +271,7 @@
       "div_yield": 5.445,
       "payout_ratio_pct": 46.77,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.6704
+      "score": 0.6703
     },
     {
       "stock_code": "COLB",
@@ -351,7 +351,7 @@
       "div_yield": 3.568,
       "payout_ratio_pct": 32.85,
       "pct_above_52w_low_pct": 7.7419,
-      "score": 0.6669
+      "score": 0.6668
     },
     {
       "stock_code": "BOH",
@@ -367,7 +367,7 @@
       "div_yield": 5.0063,
       "payout_ratio_pct": 54.14,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.6664
+      "score": 0.6663
     },
     {
       "stock_code": "FNB",
@@ -383,7 +383,7 @@
       "div_yield": 4.0782,
       "payout_ratio_pct": 29.49,
       "pct_above_52w_low_pct": 3.4744,
-      "score": 0.6644
+      "score": 0.6643
     },
     {
       "stock_code": "SFM",
@@ -479,7 +479,7 @@
       "div_yield": 5.9813,
       "payout_ratio_pct": 44.76,
       "pct_above_52w_low_pct": 6.0,
-      "score": 0.6589
+      "score": 0.6588
     },
     {
       "stock_code": "AX",
@@ -514,22 +514,6 @@
       "score": 0.658
     },
     {
-      "stock_code": "MLI",
-      "name": "MLI",
-      "company_name": "Mueller Industries",
-      "mktcap_usd": 11720.2469,
-      "price": 53.77,
-      "per": 13.5668,
-      "pbr": 4.0709,
-      "roe_3y_avg": 25.39,
-      "interest_coverage": 87.6351,
-      "buyback_rate_pct": 1.4513,
-      "div_yield": 1.4549,
-      "payout_ratio_pct": 16.35,
-      "pct_above_52w_low_pct": 7.8636,
-      "score": 0.6578
-    },
-    {
       "stock_code": "FBK",
       "name": "FBK",
       "company_name": "FB Financial Corp.",
@@ -544,6 +528,22 @@
       "payout_ratio_pct": 21.37,
       "pct_above_52w_low_pct": 0.0,
       "score": 0.6578
+    },
+    {
+      "stock_code": "MLI",
+      "name": "MLI",
+      "company_name": "Mueller Industries",
+      "mktcap_usd": 11720.2469,
+      "price": 53.77,
+      "per": 13.5668,
+      "pbr": 4.0709,
+      "roe_3y_avg": 25.39,
+      "interest_coverage": 87.6351,
+      "buyback_rate_pct": 1.4513,
+      "div_yield": 1.4549,
+      "payout_ratio_pct": 16.35,
+      "pct_above_52w_low_pct": 7.8636,
+      "score": 0.6577
     },
     {
       "stock_code": "NMIH",
@@ -639,7 +639,7 @@
       "div_yield": 2.1407,
       "payout_ratio_pct": 26.54,
       "pct_above_52w_low_pct": 2.0846,
-      "score": 0.6499
+      "score": 0.6498
     },
     {
       "stock_code": "CFG",
@@ -655,7 +655,7 @@
       "div_yield": 6.2523,
       "payout_ratio_pct": 41.05,
       "pct_above_52w_low_pct": 8.1681,
-      "score": 0.6485
+      "score": 0.6484
     },
     {
       "stock_code": "SNEX",
@@ -703,7 +703,7 @@
       "div_yield": null,
       "payout_ratio_pct": 4.54,
       "pct_above_52w_low_pct": 8.9924,
-      "score": 0.641
+      "score": 0.6409
     },
     {
       "stock_code": "PRDO",
@@ -719,7 +719,7 @@
       "div_yield": 2.51,
       "payout_ratio_pct": 21.87,
       "pct_above_52w_low_pct": 5.3861,
-      "score": 0.6393
+      "score": 0.6392
     },
     {
       "stock_code": "CMC",
@@ -767,7 +767,23 @@
       "div_yield": 3.3038,
       "payout_ratio_pct": 53.26,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.638
+      "score": 0.6379
+    },
+    {
+      "stock_code": "TCBI",
+      "name": "TCBI",
+      "company_name": "Texas Capital Bancshares",
+      "mktcap_usd": 3858.5842,
+      "price": 90.94,
+      "per": 12.0465,
+      "pbr": 1.138,
+      "roe_3y_avg": 10.04,
+      "interest_coverage": null,
+      "buyback_rate_pct": 2.3925,
+      "div_yield": null,
+      "payout_ratio_pct": 7.12,
+      "pct_above_52w_low_pct": 0.0,
+      "score": 0.6365
     },
     {
       "stock_code": "GS",
@@ -831,7 +847,7 @@
       "div_yield": 2.8242,
       "payout_ratio_pct": 26.13,
       "pct_above_52w_low_pct": 8.5572,
-      "score": 0.6309
+      "score": 0.6308
     },
     {
       "stock_code": "PIPR",
@@ -879,7 +895,7 @@
       "div_yield": 6.545,
       "payout_ratio_pct": 55.47,
       "pct_above_52w_low_pct": 5.8636,
-      "score": 0.6269
+      "score": 0.6268
     },
     {
       "stock_code": "INDB",
@@ -911,23 +927,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 9.0191,
-      "score": 0.6265
-    },
-    {
-      "stock_code": "TCBI",
-      "name": "TCBI",
-      "company_name": "Texas Capital Bancshares",
-      "mktcap_usd": 3964.2349,
-      "price": 93.43,
-      "per": 12.0465,
-      "pbr": 1.138,
-      "roe_3y_avg": 10.04,
-      "interest_coverage": null,
-      "buyback_rate_pct": 2.3925,
-      "div_yield": null,
-      "payout_ratio_pct": 7.12,
-      "pct_above_52w_low_pct": 0.0,
-      "score": 0.6258
+      "score": 0.6264
     },
     {
       "stock_code": "ORI",
@@ -943,7 +943,7 @@
       "div_yield": 3.384,
       "payout_ratio_pct": 83.18,
       "pct_above_52w_low_pct": 8.2651,
-      "score": 0.6255
+      "score": 0.6254
     },
     {
       "stock_code": "SCHW",
@@ -959,7 +959,7 @@
       "div_yield": 1.7721,
       "payout_ratio_pct": 23.78,
       "pct_above_52w_low_pct": 6.0691,
-      "score": 0.6248
+      "score": 0.6247
     },
     {
       "stock_code": "GNTX",
@@ -975,7 +975,7 @@
       "div_yield": 1.537,
       "payout_ratio_pct": 25.55,
       "pct_above_52w_low_pct": 8.2667,
-      "score": 0.6243
+      "score": 0.6242
     },
     {
       "stock_code": "MTG",
@@ -1007,7 +1007,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 3.7465,
-      "score": 0.6219
+      "score": 0.6218
     },
     {
       "stock_code": "BKE",
@@ -1039,7 +1039,7 @@
       "div_yield": 2.4056,
       "payout_ratio_pct": 14.39,
       "pct_above_52w_low_pct": 9.6355,
-      "score": 0.6198
+      "score": 0.6197
     },
     {
       "stock_code": "FFIN",
@@ -1071,7 +1071,7 @@
       "div_yield": 5.072,
       "payout_ratio_pct": 44.09,
       "pct_above_52w_low_pct": 9.6829,
-      "score": 0.6189
+      "score": 0.6188
     },
     {
       "stock_code": "LII",
@@ -1087,7 +1087,7 @@
       "div_yield": 1.0566,
       "payout_ratio_pct": 23.79,
       "pct_above_52w_low_pct": 9.3233,
-      "score": 0.6173
+      "score": 0.6172
     },
     {
       "stock_code": "TRMK",
@@ -1103,7 +1103,7 @@
       "div_yield": 4.0122,
       "payout_ratio_pct": 25.06,
       "pct_above_52w_low_pct": 9.7047,
-      "score": 0.6161
+      "score": 0.616
     },
     {
       "stock_code": "ABCB",
@@ -1119,7 +1119,7 @@
       "div_yield": 1.4088,
       "payout_ratio_pct": 14.1,
       "pct_above_52w_low_pct": 3.8389,
-      "score": 0.6145
+      "score": 0.6144
     },
     {
       "stock_code": "WINA",
@@ -1167,7 +1167,7 @@
       "div_yield": 3.3201,
       "payout_ratio_pct": 45.86,
       "pct_above_52w_low_pct": 5.6151,
-      "score": 0.61
+      "score": 0.6099
     },
     {
       "stock_code": "WSBC",
@@ -1183,7 +1183,7 @@
       "div_yield": 4.221,
       "payout_ratio_pct": 58.44,
       "pct_above_52w_low_pct": 8.8848,
-      "score": 0.6066
+      "score": 0.6065
     },
     {
       "stock_code": "PODD",
@@ -1231,7 +1231,7 @@
       "div_yield": 2.2942,
       "payout_ratio_pct": 27.14,
       "pct_above_52w_low_pct": 1.4801,
-      "score": 0.6026
+      "score": 0.6025
     },
     {
       "stock_code": "WMS",
@@ -1279,7 +1279,7 @@
       "div_yield": 4.0241,
       "payout_ratio_pct": 43.23,
       "pct_above_52w_low_pct": 8.2899,
-      "score": 0.5991
+      "score": 0.599
     },
     {
       "stock_code": "AXP",
@@ -1375,7 +1375,7 @@
       "div_yield": 1.7616,
       "payout_ratio_pct": 22.47,
       "pct_above_52w_low_pct": 5.5947,
-      "score": 0.5883
+      "score": 0.5882
     },
     {
       "stock_code": "CPRT",
@@ -1438,7 +1438,7 @@
       "buyback_rate_pct": 0.0,
       "div_yield": null,
       "payout_ratio_pct": 28.59,
-      "pct_above_52w_low_pct": 5.4968,
+      "pct_above_52w_low_pct": 5.5198,
       "score": 0.5644
     },
     {
@@ -1455,7 +1455,7 @@
       "div_yield": 2.2931,
       "payout_ratio_pct": 37.21,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.5582
+      "score": 0.5581
     },
     {
       "stock_code": "CNM",
@@ -1487,7 +1487,7 @@
       "div_yield": 1.0457,
       "payout_ratio_pct": 31.21,
       "pct_above_52w_low_pct": 1.0616,
-      "score": 0.5557
+      "score": 0.5556
     },
     {
       "stock_code": "COO",
@@ -1567,7 +1567,7 @@
       "div_yield": 1.3603,
       "payout_ratio_pct": 17.49,
       "pct_above_52w_low_pct": 7.3058,
-      "score": 0.544
+      "score": 0.5439
     },
     {
       "stock_code": "SXI",
@@ -1583,7 +1583,7 @@
       "div_yield": 0.8674,
       "payout_ratio_pct": 14.4,
       "pct_above_52w_low_pct": 6.9438,
-      "score": 0.5398
+      "score": 0.5397
     },
     {
       "stock_code": "SCI",
@@ -1599,7 +1599,7 @@
       "div_yield": 1.8914,
       "payout_ratio_pct": 34.39,
       "pct_above_52w_low_pct": 7.1979,
-      "score": 0.5334
+      "score": 0.5333
     },
     {
       "stock_code": "EMN",
@@ -1615,7 +1615,7 @@
       "div_yield": 3.8588,
       "payout_ratio_pct": 59.04,
       "pct_above_52w_low_pct": 4.5261,
-      "score": 0.5284
+      "score": 0.5283
     },
     {
       "stock_code": "SNA",
@@ -1647,7 +1647,7 @@
       "div_yield": 2.2831,
       "payout_ratio_pct": 38.37,
       "pct_above_52w_low_pct": 4.3368,
-      "score": 0.5193
+      "score": 0.5192
     },
     {
       "stock_code": "LNN",
@@ -1727,7 +1727,7 @@
       "div_yield": 0.9416,
       "payout_ratio_pct": 25.29,
       "pct_above_52w_low_pct": 8.2356,
-      "score": 0.4999
+      "score": 0.4998
     },
     {
       "stock_code": "JOE",
@@ -1743,7 +1743,7 @@
       "div_yield": 0.8997,
       "payout_ratio_pct": 30.22,
       "pct_above_52w_low_pct": 9.5206,
-      "score": 0.499
+      "score": 0.4989
     },
     {
       "stock_code": "LZ",
@@ -1855,7 +1855,7 @@
       "div_yield": 4.5827,
       "payout_ratio_pct": 88.64,
       "pct_above_52w_low_pct": 7.7277,
-      "score": 0.4466
+      "score": 0.4465
     },
     {
       "stock_code": "TR",
@@ -1871,7 +1871,7 @@
       "div_yield": 1.049,
       "payout_ratio_pct": 27.72,
       "pct_above_52w_low_pct": 6.7523,
-      "score": 0.4455
+      "score": 0.4454
     },
     {
       "stock_code": "HXL",
