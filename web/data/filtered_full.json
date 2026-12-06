@@ -1,7 +1,7 @@
 {
-  "as_of_date": "20261205",
+  "as_of_date": "20261206",
   "financial_year": null,
-  "generated_at": "2026-12-05T03:55:20.582364+00:00",
+  "generated_at": "2026-12-06T03:36:17.152131+00:00",
   "columns": [
     "name",
     "company_name",
@@ -47,7 +47,7 @@
       "div_yield": 3.0598,
       "payout_ratio_pct": 16.06,
       "pct_above_52w_low_pct": 2.9506,
-      "score": 0.7594
+      "score": 0.7595
     },
     {
       "stock_code": "KMT",
@@ -63,7 +63,7 @@
       "div_yield": 3.4527,
       "payout_ratio_pct": 10.32,
       "pct_above_52w_low_pct": 6.9046,
-      "score": 0.7588
+      "score": 0.7589
     },
     {
       "stock_code": "FIS",
@@ -95,7 +95,7 @@
       "div_yield": 3.0173,
       "payout_ratio_pct": 19.67,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.7339
+      "score": 0.734
     },
     {
       "stock_code": "TBBK",
@@ -127,7 +127,7 @@
       "div_yield": 3.3523,
       "payout_ratio_pct": 15.33,
       "pct_above_52w_low_pct": 3.4964,
-      "score": 0.7097
+      "score": 0.7098
     },
     {
       "stock_code": "BAC",
@@ -143,7 +143,7 @@
       "div_yield": 3.2291,
       "payout_ratio_pct": 30.93,
       "pct_above_52w_low_pct": 0.1712,
-      "score": 0.6908
+      "score": 0.6909
     },
     {
       "stock_code": "WAFD",
@@ -175,7 +175,7 @@
       "div_yield": 0.4023,
       "payout_ratio_pct": 2.51,
       "pct_above_52w_low_pct": 2.5134,
-      "score": 0.6824
+      "score": 0.6825
     },
     {
       "stock_code": "NFLX",
@@ -191,7 +191,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 2.2034,
-      "score": 0.6809
+      "score": 0.681
     },
     {
       "stock_code": "DECK",
@@ -207,7 +207,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 3.6124,
-      "score": 0.6778
+      "score": 0.6779
     },
     {
       "stock_code": "BKU",
@@ -255,7 +255,7 @@
       "div_yield": 3.568,
       "payout_ratio_pct": 32.85,
       "pct_above_52w_low_pct": 6.8664,
-      "score": 0.6717
+      "score": 0.6718
     },
     {
       "stock_code": "LOPE",
@@ -271,7 +271,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 4.3096,
-      "score": 0.6701
+      "score": 0.6702
     },
     {
       "stock_code": "COLB",
@@ -383,7 +383,7 @@
       "div_yield": 6.8106,
       "payout_ratio_pct": 48.63,
       "pct_above_52w_low_pct": 1.6931,
-      "score": 0.6649
+      "score": 0.665
     },
     {
       "stock_code": "IBOC",
@@ -463,7 +463,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 7.25,
-      "score": 0.661
+      "score": 0.6611
     },
     {
       "stock_code": "MLI",
@@ -495,7 +495,7 @@
       "div_yield": 5.6985,
       "payout_ratio_pct": 50.44,
       "pct_above_52w_low_pct": 0.1401,
-      "score": 0.659
+      "score": 0.6591
     },
     {
       "stock_code": "RF",
@@ -527,7 +527,7 @@
       "div_yield": 1.8083,
       "payout_ratio_pct": 21.37,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.6584
+      "score": 0.6585
     },
     {
       "stock_code": "GRBK",
@@ -575,7 +575,7 @@
       "div_yield": 4.0558,
       "payout_ratio_pct": 42.0,
       "pct_above_52w_low_pct": 5.3239,
-      "score": 0.6556
+      "score": 0.6557
     },
     {
       "stock_code": "INVA",
@@ -591,7 +591,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 4.3716,
-      "score": 0.6534
+      "score": 0.6535
     },
     {
       "stock_code": "FIBK",
@@ -719,7 +719,7 @@
       "div_yield": 3.2434,
       "payout_ratio_pct": 28.45,
       "pct_above_52w_low_pct": 4.7673,
-      "score": 0.6446
+      "score": 0.6447
     },
     {
       "stock_code": "PFS",
@@ -789,8 +789,8 @@
       "stock_code": "TCBI",
       "name": "TCBI",
       "company_name": "Texas Capital Bancshares",
-      "mktcap_usd": 3858.5842,
-      "price": 90.94,
+      "mktcap_usd": 3837.3692,
+      "price": 90.44,
       "per": 12.0465,
       "pbr": 1.138,
       "roe_3y_avg": 10.04,
@@ -815,7 +815,7 @@
       "div_yield": 2.51,
       "payout_ratio_pct": 21.87,
       "pct_above_52w_low_pct": 5.3484,
-      "score": 0.6381
+      "score": 0.6382
     },
     {
       "stock_code": "SSB",
@@ -879,7 +879,7 @@
       "div_yield": 1.5709,
       "payout_ratio_pct": 46.0,
       "pct_above_52w_low_pct": 2.8401,
-      "score": 0.6309
+      "score": 0.631
     },
     {
       "stock_code": "INDB",
@@ -1007,7 +1007,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 4.2817,
-      "score": 0.6211
+      "score": 0.6212
     },
     {
       "stock_code": "HFWA",
@@ -1151,7 +1151,7 @@
       "div_yield": 1.1066,
       "payout_ratio_pct": 120.39,
       "pct_above_52w_low_pct": 5.4938,
-      "score": 0.6117
+      "score": 0.6118
     },
     {
       "stock_code": "WSBC",
@@ -1167,7 +1167,7 @@
       "div_yield": 4.221,
       "payout_ratio_pct": 58.44,
       "pct_above_52w_low_pct": 6.9853,
-      "score": 0.6096
+      "score": 0.6097
     },
     {
       "stock_code": "PODD",
@@ -1263,7 +1263,7 @@
       "div_yield": 2.213,
       "payout_ratio_pct": 32.89,
       "pct_above_52w_low_pct": 4.3321,
-      "score": 0.6001
+      "score": 0.6002
     },
     {
       "stock_code": "AXP",
@@ -1311,7 +1311,7 @@
       "div_yield": 1.4464,
       "payout_ratio_pct": 13.43,
       "pct_above_52w_low_pct": 3.7072,
-      "score": 0.5904
+      "score": 0.5905
     },
     {
       "stock_code": "XPEL",
@@ -1346,22 +1346,6 @@
       "score": 0.5845
     },
     {
-      "stock_code": "DY",
-      "name": "DY",
-      "company_name": "Dycom Industries",
-      "mktcap_usd": 5675.5088,
-      "price": 188.18,
-      "per": 20.6616,
-      "pbr": 6.1829,
-      "roe_3y_avg": 18.05,
-      "interest_coverage": 6.531,
-      "buyback_rate_pct": -0.4329,
-      "div_yield": null,
-      "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 5.9333,
-      "score": 0.5833
-    },
-    {
       "stock_code": "CPRT",
       "name": "CPRT",
       "company_name": "Copart",
@@ -1375,6 +1359,22 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 8.032,
+      "score": 0.5833
+    },
+    {
+      "stock_code": "DY",
+      "name": "DY",
+      "company_name": "Dycom Industries",
+      "mktcap_usd": 5675.5088,
+      "price": 188.18,
+      "per": 20.6616,
+      "pbr": 6.1829,
+      "roe_3y_avg": 18.05,
+      "interest_coverage": 6.531,
+      "buyback_rate_pct": -0.4329,
+      "div_yield": null,
+      "payout_ratio_pct": null,
+      "pct_above_52w_low_pct": 5.9333,
       "score": 0.5833
     },
     {
@@ -1423,7 +1423,7 @@
       "div_yield": 1.8797,
       "payout_ratio_pct": 31.56,
       "pct_above_52w_low_pct": 8.7984,
-      "score": 0.5738
+      "score": 0.5739
     },
     {
       "stock_code": "CEG",
@@ -1439,7 +1439,7 @@
       "div_yield": 0.9107,
       "payout_ratio_pct": 96.61,
       "pct_above_52w_low_pct": 5.4276,
-      "score": 0.569
+      "score": 0.5691
     },
     {
       "stock_code": "HUBG",
@@ -1471,7 +1471,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 9.9793,
-      "score": 0.5642
+      "score": 0.5643
     },
     {
       "stock_code": "SPXC",
@@ -1487,7 +1487,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 7.1319,
-      "score": 0.5628
+      "score": 0.5629
     },
     {
       "stock_code": "CNM",
@@ -1519,7 +1519,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 7.8419,
-      "score": 0.5597
+      "score": 0.5598
     },
     {
       "stock_code": "CW",
@@ -1535,7 +1535,7 @@
       "div_yield": 0.3736,
       "payout_ratio_pct": 8.48,
       "pct_above_52w_low_pct": 8.6454,
-      "score": 0.5585
+      "score": 0.5586
     },
     {
       "stock_code": "LZB",
@@ -1567,7 +1567,7 @@
       "div_yield": 1.0457,
       "payout_ratio_pct": 31.21,
       "pct_above_52w_low_pct": 1.0892,
-      "score": 0.5538
+      "score": 0.5539
     },
     {
       "stock_code": "GPI",
@@ -1775,7 +1775,7 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 8.8696,
-      "score": 0.515
+      "score": 0.5151
     },
     {
       "stock_code": "BROS",
@@ -1823,7 +1823,7 @@
       "div_yield": 1.0726,
       "payout_ratio_pct": 26.22,
       "pct_above_52w_low_pct": 8.5856,
-      "score": 0.5097
+      "score": 0.5098
     },
     {
       "stock_code": "ZWS",
@@ -1935,7 +1935,7 @@
       "div_yield": 1.0,
       "payout_ratio_pct": 30.17,
       "pct_above_52w_low_pct": 8.6643,
-      "score": 0.4588
+      "score": 0.4589
     },
     {
       "stock_code": "MTH",

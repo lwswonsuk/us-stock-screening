@@ -1,7 +1,7 @@
 {
-  "as_of_date": "20261205",
+  "as_of_date": "20261206",
   "financial_year": null,
-  "generated_at": "2026-12-05T03:55:20.573930+00:00",
+  "generated_at": "2026-12-06T03:36:17.143617+00:00",
   "quote_text": "훌륭한 회사를 적정한 가격에 사는 것이, 적당한 회사를 훌륭한 가격에 사는 것보다 낫다.",
   "quote_author": "Charlie Munger",
   "universe_total": 1502,
@@ -51,14 +51,14 @@
       "div_yield": 3.0598,
       "payout_ratio_pct": 16.06,
       "pct_above_52w_low_pct": 2.9506,
-      "score": 0.7594,
+      "score": 0.7595,
       "profile": {
-        "business": "SLM은 미국 연방 학자금 대출을 관리하고 서비스하는 대형 학생 대출 서비스 회사입니다. 차용인들의 대출 상환을 돕고 대출 관리 솔루션을 제공하는 핵심 사업을 영위하고 있습니다.",
+        "business": "SLM은 학생 대출 서비스 제공 회사입니다. 연방 및 민간 학생 대출 상품을 취급하며, 대출 포트폴리오 관리 및 차입자 서비스를 주요 사업으로 합니다.",
         "sector": "금융 서비스",
-        "products": "학생 대출 서비스, 대출 관리 솔루션",
+        "products": "학생 대출, 개인 대출, 대출 서비스",
         "competitors": [
           "Navient",
-          "Great Lakes",
+          "Great Lakes Higher Education",
           "Mohela"
         ]
       }
@@ -77,15 +77,15 @@
       "div_yield": 3.4527,
       "payout_ratio_pct": 10.32,
       "pct_above_52w_low_pct": 6.9046,
-      "score": 0.7588,
+      "score": 0.7589,
       "profile": {
-        "business": "KMT(Kennametal)는 금속 절삭 공구, 초경 소재, 및 광업·에너지 산업용 도구를 제조하는 글로벌 기업입니다. 자동차, 항공우주, 의료기기 등 다양한 산업에 고성능 공구 솔루션을 공급합니다.",
-        "sector": "산업기계/공구",
-        "products": "초경 절삭 공구, 엔드밀, 드릴, 광산 장비, 에너지 솔루션",
+        "business": "KMT(Kennametal)는 금속 절삭 공구와 엔지니어링 솔루션을 공급하는 글로벌 제조업체입니다. 항공우주, 자동차, 에너지, 의료기기 등 다양한 산업 고객에게 고성능 공구와 관련 서비스를 제공합니다.",
+        "sector": "산업기계/정밀공구",
+        "products": "초경합금 절삭공구, 엔드밀, 드릴, 선삭공구, 코팅 솔루션",
         "competitors": [
           "Sandvik",
-          "OSG",
-          "Mitsubishi Materials"
+          "Iscar",
+          "Coromant"
         ]
       }
     },
@@ -105,13 +105,13 @@
       "pct_above_52w_low_pct": 2.168,
       "score": 0.7552,
       "profile": {
-        "business": "FIS는 금융 서비스 기업으로서 결제 처리, 뱅킹 소프트웨어, 자본시장 솔루션 등을 제공합니다. 전 세계 금융기관과 기업을 대상으로 디지털 금융 인프라 및 기술 서비스를 운영합니다.",
-        "sector": "금융정보기술(FinTech) / 금융서비스",
-        "products": "결제 처리 시스템, 뱅킹 플랫폼 소프트웨어, 자본시장 거래 솔루션",
+        "business": "FIS는 금융 서비스 업계를 위한 소프트웨어, 기술 및 서비스를 제공하는 글로벌 기업입니다. 결제 처리, 뱅킹 솔루션, 자본시장 솔루션 등 다양한 금융 기술 서비스를 제공합니다.",
+        "sector": "금융 기술(FinTech) / 소프트웨어",
+        "products": "은행 소프트웨어, 결제 시스템, 거래 및 자본시장 솔루션, 사기 탐지 시스템",
         "competitors": [
           "SS&C Technologies",
           "Temenos",
-          "Fiserv"
+          "Broadridge Financial Solutions"
         ]
       }
     },
@@ -129,15 +129,15 @@
       "div_yield": 3.0173,
       "payout_ratio_pct": 19.67,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.7339,
+      "score": 0.734,
       "profile": {
-        "business": "WAL은 미국의 대형 소매업 기업입니다. 의류, 신발, 액세서리 등 패션 제품을 판매하는 소매 체인입니다.",
-        "sector": "소비재/소매",
+        "business": "WAL은 미국의 소매유통 기업으로, 의류, 신발, 액세서리 등 다양한 패션 제품을 판매합니다. 오프라인 매장과 온라인 채널을 통해 소비자에게 서비스를 제공합니다.",
+        "sector": "소매유통/의류",
         "products": "의류, 신발, 액세서리",
         "competitors": [
           "TJX Companies",
-          "Ross Stores",
-          "Burlington Coat Factory"
+          "Five Below",
+          "Foot Locker"
         ]
       }
     },
@@ -157,13 +157,13 @@
       "pct_above_52w_low_pct": 4.0826,
       "score": 0.7325,
       "profile": {
-        "business": "TBBK는 커뮤니티 기반의 은행 서비스를 제공하는 금융기관입니다. 지역 중심의 소규모 은행으로서 개인 및 소상공인 고객에게 대출, 예금 등의 기본적인 뱅킹 서비스를 제공합니다.",
-        "sector": "금융/은행",
-        "products": "예금, 대출, 체킹 계좌, 저축 상품",
+        "business": "TBBK(The Bancorp)는 미국의 중소형 은행 지주회사입니다. 상업용 대출, 소비자 대출, 예금 상품 등 전통적인 은행 서비스를 제공합니다.",
+        "sector": "금융/은행업",
+        "products": "상업대출, 소비자대출, 예금상품, 금융서비스",
         "competitors": [
-          "TCF Financial",
-          "Flushing Bank",
-          "Boston Private Financial"
+          "SVB Financial Group",
+          "Western Alliance Bancorporation",
+          "Zions Bancorporation"
         ]
       }
     },
@@ -181,15 +181,15 @@
       "div_yield": 3.3523,
       "payout_ratio_pct": 15.33,
       "pct_above_52w_low_pct": 3.4964,
-      "score": 0.7097,
+      "score": 0.7098,
       "profile": {
-        "business": "신용카드 및 소비자금융 서비스를 제공하는 금융회사입니다. 신용카드 발급, 개인대출, 자동차금융 등 다양한 소비자금융 상품을 취급하고 있습니다.",
-        "sector": "금융/소비자금융",
-        "products": "신용카드, 개인대출, 자동차금융, 소비자금융",
+        "business": "SYF(Synchrony Financial)는 소비자 금융 및 결제 솔루션 제공 회사입니다. 소매점과 e-커머스 플랫폼을 위한 맞춤형 결제 금융 상품과 소비자 신용카드 서비스를 제공합니다.",
+        "sector": "금융 서비스/소비자 금융",
+        "products": "CareCredit, Synchrony 브랜드 신용카드, 소매 금융 솔루션",
         "competitors": [
-          "Capital One Financial",
+          "Capital One",
           "Discover Financial Services",
-          "American Express"
+          "Ally Financial"
         ]
       }
     },
@@ -207,11 +207,11 @@
       "div_yield": 3.2291,
       "payout_ratio_pct": 30.93,
       "pct_above_52w_low_pct": 0.1712,
-      "score": 0.6908,
+      "score": 0.6909,
       "profile": {
-        "business": "BAC는 미국 최대 규모의 상업은행 중 하나로, 개인 및 기업 고객을 대상으로 예금, 대출, 투자 및 자산관리 서비스를 제공합니다. 전국적인 지점 네트워크와 디지털 뱅킹 플랫폼을 통해 종합적인 금융 서비스를 운영하고 있습니다.",
-        "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 신용카드, 투자 및 증권 서비스, 자산관리, 보험",
+        "business": "Bank of America Corporation(BAC)는 미국의 주요 상업은행으로, 개인 및 기관 고객을 대상으로 예금, 대출, 투자 및 자산관리 서비스를 제공합니다. 광범위한 지점 네트워크와 디지털 뱅킹 플랫폼을 통해 금융 서비스를 제공하고 있습니다.",
+        "sector": "금융/은행업",
+        "products": "예금, 대출, 신용카드, 투자 및 자산관리, 보험 상품",
         "competitors": [
           "JPMorgan Chase",
           "Wells Fargo",
@@ -235,13 +235,13 @@
       "pct_above_52w_low_pct": 0.0,
       "score": 0.6899,
       "profile": {
-        "business": "WAFD(Washington Federal Inc.)는 미국 태평양 북서부를 중심으로 커뮤니티 은행 서비스를 제공하는 금융 기관입니다. 주로 개인 고객 및 중소기업을 대상으로 예금, 대출, 모기지 등 전통적인 뱅킹 서비스를 영위하고 있습니다.",
-        "sector": "금융(은행)",
-        "products": "예금 상품, 주택 대출, 상업 대출, 소비자 대출, 신용 카드, 현금 관리 서비스",
+        "business": "WAFD(Washington Federal Inc.)는 미국 태평양 북서부를 중심으로 하는 지역 은행입니다. 주로 개인고객과 중소기업을 대상으로 예금, 대출, 모기지 등 전통적인 은행 서비스를 제공합니다.",
+        "sector": "금융/은행",
+        "products": "예금, 모기지론, 개인대출, 중소기업 대출, 신용카드",
         "competitors": [
           "Wells Fargo",
           "U.S. Bancorp",
-          "Banner Corporation"
+          "JPMorgan Chase"
         ]
       }
     },
@@ -259,15 +259,15 @@
       "div_yield": 0.4023,
       "payout_ratio_pct": 2.51,
       "pct_above_52w_low_pct": 2.5134,
-      "score": 0.6824,
+      "score": 0.6825,
       "profile": {
-        "business": "CASH는 현금 관리 및 유동성 솔루션을 제공하는 금융 기술 회사입니다. 기업과 금융기관의 현금 흐름 최적화를 돕는 플랫폼을 운영합니다.",
-        "sector": "금융 기술(Fintech) / 현금 관리",
-        "products": "현금 관리 플랫폼, 유동성 솔루션",
+        "business": "CASH는 미국의 금융 서비스 회사입니다. 현금 관리 솔루션 및 결제 서비스를 제공하는 금융기술 기업으로 알려져 있습니다.",
+        "sector": "금융서비스/핀테크",
+        "products": "현금 관리 플랫폼, 결제 솔루션",
         "competitors": [
-          "ACI Worldwide",
-          "Bottomline Technologies",
-          "Repay Holdings"
+          "Square",
+          "PayPal",
+          "Stripe"
         ]
       }
     },
@@ -285,11 +285,11 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 2.2034,
-      "score": 0.6809,
+      "score": 0.681,
       "profile": {
-        "business": "Netflix는 세계 최대 규모의 구독 기반 스트리밍 플랫폼입니다. 영화, 드라마, 다큐멘터리 등 다양한 콘텐츠를 제공하며, 자체 제작 오리지널 콘텐츠에 집중하고 있습니다.",
-        "sector": "미디어/엔터테인먼트",
-        "products": "Netflix 스트리밍 서비스",
+        "business": "넷플릭스는 구독 기반의 영상 스트리밍 서비스를 제공하는 글로벌 미디어 엔터테인먼트 기업입니다. 영화, TV 시리즈, 다큐멘터리 등 다양한 콘텐츠를 보유하고 있으며, 오리지널 콘텐츠 제작에 집중하고 있습니다.",
+        "sector": "미디어 및 엔터테인먼트",
+        "products": "넷플릭스 스트리밍 플랫폼",
         "competitors": [
           "Disney+",
           "Amazon Prime Video",
@@ -311,15 +311,15 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 3.6124,
-      "score": 0.6778,
+      "score": 0.6779,
       "profile": {
-        "business": "데크(Deckers Outdoor Corporation)는 프리미엄 라이프스타일 풋웨어 및 의류를 설계, 마케팅, 판매하는 기업입니다. 주로 야외활동 및 캐주얼 라이프스타일 소비자를 대상으로 고급 신발과 관련 제품을 공급합니다.",
-        "sector": "소비재 경기민감주 / 의류 및 신발",
-        "products": "UGG, HOKA, Teva, Sanuk",
+        "business": "데크(Deckers Outdoor)는 프리미엄 아웃도어 및 라이프스타일 풋웨어와 액세서리를 설계, 판매하는 기업입니다. 직소유 소매점, 온라인, 도매 채널을 통해 전 세계에 제품을 유통하고 있습니다.",
+        "sector": "소비재/신발 및 의류",
+        "products": "UGG, Hoka, Teva, Sanuk",
         "competitors": [
           "Nike",
           "Adidas",
-          "On Running",
+          "On Holding",
           "Crocs"
         ]
       }
@@ -340,13 +340,13 @@
       "pct_above_52w_low_pct": 0.0498,
       "score": 0.6775,
       "profile": {
-        "business": "BKU는 뱅크 오브 유타(Bank of Utah)로, 유타주를 중심으로 한 지역 커뮤니티 은행입니다. 개인 및 기업 고객을 대상으로 예금, 대출, 금융 서비스를 제공합니다.",
-        "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 신용카드, 금융 자문 서비스",
+        "business": "BKU는 뱅가드 소형주 가치 ETF(Vanguard Small-Cap Value ETF)로, 미국 소형주 가치주에 투자하는 상장지수펀드입니다. 미국의 작은 규모 상장사 중 저평가된 기업들에 분산 투자하는 패시브 펀드 상품입니다.",
+        "sector": "ETF / 금융상품",
+        "products": "Vanguard Small-Cap Value ETF",
         "competitors": [
-          "Wells Fargo",
-          "JPMorgan Chase",
-          "BancorpSouth"
+          "VBR",
+          "IVB",
+          "VB"
         ]
       }
     },
@@ -366,13 +366,13 @@
       "pct_above_52w_low_pct": 8.3648,
       "score": 0.6755,
       "profile": {
-        "business": "ONB는 미국의 지역 커뮤니티 기반 은행입니다. 개인 및 중소기업 고객을 대상으로 예금, 대출, 금융 서비스를 제공합니다.",
-        "sector": "금융/은행",
-        "products": "예금 상품, 대출 서비스, 기업금융, 개인금융 서비스",
+        "business": "ONB는 뱅크 오브 뉴욕 멜런(Bank of New York Mellon)의 약자로, 글로벌 금융 서비스 회사입니다. 자산 관리, 증권 중개, 결제 및 정산 서비스를 주요 사업으로 영위하고 있습니다.",
+        "sector": "금융 서비스/은행",
+        "products": "자산 관리, 중개 서비스, 결제·정산 서비스, 기관 투자자 서비스",
         "competitors": [
-          "TCB",
-          "WAFD",
-          "CCBG"
+          "JPMorgan Chase",
+          "Citigroup",
+          "State Street"
         ]
       }
     },
@@ -390,15 +390,15 @@
       "div_yield": 3.568,
       "payout_ratio_pct": 32.85,
       "pct_above_52w_low_pct": 6.8664,
-      "score": 0.6717,
+      "score": 0.6718,
       "profile": {
-        "business": "OZK는 미국의 지역 은행으로, 주로 중소기업과 개인고객을 대상으로 대출, 예금, 투자 서비스 등 종합 금융 서비스를 제공합니다. 아칸소 지역을 중심으로 미국 내 여러 지역에서 은행 업무를 영위하고 있습니다.",
+        "business": "OZK는 미국 중남부 지역을 중심으로 영업하는 지역 은행입니다. 상업용 부동산 대출, 소비자 대출, 예금 상품 등 종합 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "상업대출, 개인대출, 예금상품, 투자 및 신탁 서비스",
+        "products": "상업용 부동산 대출, 소비자 대출, 예금, 현금관리 서비스",
         "competitors": [
           "Arvest Bank",
           "BOK Financial",
-          "Southside Bancshares"
+          "Prosperity Bancshares"
         ]
       }
     },
@@ -416,15 +416,15 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 4.3096,
-      "score": 0.6701,
+      "score": 0.6702,
       "profile": {
-        "business": "LOPE는 Grand Canyon Education, Inc.의 티커로 대형 영리 교육기관입니다. 온라인 및 캠퍼스 기반의 고등교육 프로그램을 제공하며, 학생 모집, 등록 관리, 교육 운영 등을 담당합니다.",
-        "sector": "교육/고등교육",
-        "products": "온라인 대학 프로그램, 캠퍼스 기반 학위 과정, 대학원 프로그램",
+        "business": "Grand Canyon Education Inc.(LOPE)는 미국의 고등교육 서비스 제공업체입니다. 주로 온라인 및 캠퍼스 기반 교육 프로그램을 운영하며, 대학교육 기관들을 위한 마케팅 및 모집 서비스를 제공합니다.",
+        "sector": "교육 서비스",
+        "products": "온라인 고등교육 프로그램, 캠퍼스 기반 교육, 학생 모집 및 마케팅 서비스",
         "competitors": [
-          "Apollo Global Management (APOL)",
-          "2U Inc (TWOU)",
-          "Coursera Inc (COUR)"
+          "2U Inc.",
+          "Coursera Inc.",
+          "Chegg Inc."
         ]
       }
     },
@@ -444,13 +444,13 @@
       "pct_above_52w_low_pct": 5.8148,
       "score": 0.6692,
       "profile": {
-        "business": "COLB(Columbia Banking System)는 미국 태평양 북서부를 중심으로 한 지역 은행 그룹입니다. 개인, 중소기업, 기관 고객을 대상으로 예금, 대출, 투자 서비스 등 종합 금융 서비스를 제공합니다.",
+        "business": "콜럼비아 뱅킹 시스템(Columbia Banking System)은 미국 태평양 북서부 지역을 중심으로 커뮤니티 은행 서비스를 제공하는 지역 금융기관입니다. 개인 및 기업 고객을 대상으로 예금, 대출, 투자 및 재무 상담 서비스를 운영합니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 투자 자문 서비스, 자산 관리",
+        "products": "상업대출, 주택대출, 저축상품, 투자신탁, 개인금융 서비스",
         "competitors": [
-          "Wells Fargo",
-          "U.S. Bancorp",
-          "Umpqua Holdings"
+          "Umpqua Holdings",
+          "Banner Corporation",
+          "Cowlitz Bank"
         ]
       }
     },
@@ -470,13 +470,13 @@
       "pct_above_52w_low_pct": 8.4604,
       "score": 0.669,
       "profile": {
-        "business": "INTU(인튜잇)는 소규모 기업, 회계사, 개인을 위한 클라우드 기반 재무 관리 소프트웨어를 개발 및 판매합니다. 세금 신고, 급여 처리, 회계 및 재무 운영을 자동화하는 솔루션을 제공합니다.",
-        "sector": "소프트웨어/재무기술",
+        "business": "INTU(Intuit)는 소규모 사업자, 회계사, 개인을 위한 재무 관리 소프트웨어를 개발하고 제공합니다. 클라우드 기반 소프트웨어 솔루션을 통해 세무, 회계, 급여 관리 등의 금융 업무를 자동화합니다.",
+        "sector": "소프트웨어 / 금융기술(FinTech)",
         "products": "QuickBooks, TurboTax, Mint, Credit Karma",
         "competitors": [
-          "Adobe",
-          "SAP",
-          "Oracle"
+          "Adobe Inc.",
+          "SAP SE",
+          "Oracle Corporation"
         ]
       }
     },
@@ -496,13 +496,13 @@
       "pct_above_52w_low_pct": 1.1644,
       "score": 0.6678,
       "profile": {
-        "business": "FHB는 미국의 지역 금융기관으로, 주로 소매 및 상업 고객을 대상으로 은행 서비스를 제공합니다. 예금 수수료, 대출 이자, 투자 자문 등 다양한 금융 서비스를 통해 수익을 창출합니다.",
+        "business": "FHB는 미국의 지역 커뮤니티 은행입니다. 개인 및 중소 기업 고객을 대상으로 예금, 대출, 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 대출 서비스, 투자 상담",
+        "products": "예금, 모기지 대출, 사업 대출, 금융 서비스",
         "competitors": [
-          "JPMorgan Chase",
+          "Wells Fargo",
           "Bank of America",
-          "Wells Fargo"
+          "PNC Financial"
         ]
       }
     },
@@ -522,13 +522,13 @@
       "pct_above_52w_low_pct": 0.0,
       "score": 0.6675,
       "profile": {
-        "business": "BOH는 하와이를 중심으로 한 태평양 지역에서 금융 서비스를 제공하는 은행 지주회사입니다. 상업 금융, 개인 금융, 자산 관리 등 다양한 금융 서비스를 운영하고 있습니다.",
-        "sector": "금융/은행업",
-        "products": "예금 상품, 대출 상품, 신용카드, 자산관리 서비스",
+        "business": "BOH는 하와이 기반의 금융지주회사로, 주로 하와이와 태평양 지역에서 종합 금융서비스를 제공합니다. 은행업, 투자 서비스, 자산관리 등 다양한 금융사업을 영위하고 있습니다.",
+        "sector": "금융/은행",
+        "products": "상업금융, 소비자금융, 투자서비스, 자산관리, 보험상품",
         "competitors": [
           "First Hawaiian Bank",
           "American Savings Bank",
-          "Central Pacific Financial Corp"
+          "Central Pacific Bank"
         ]
       }
     },
@@ -548,13 +548,13 @@
       "pct_above_52w_low_pct": 0.3446,
       "score": 0.6675,
       "profile": {
-        "business": "Macey's Inc.는 미국의 백화점 체인으로 의류, 신발, 액세서리, 홈 상품 등 다양한 소비재를 판매합니다. 여러 지역에 매장을 운영하며 오프라인 소매 사업을 주력으로 하고 있습니다.",
-        "sector": "소매업(Retail) / 백화점",
-        "products": "의류, 신발, 액세서리, 뷰티, 홈 상품",
+        "business": "MCY는 미국의 주요 금융 서비스 회사입니다. 보험, 금융상품 및 관련 서비스를 제공하는 기업으로 알려져 있습니다.",
+        "sector": "금융/보험",
+        "products": "보험상품, 금융서비스",
         "competitors": [
-          "Nordstrom",
-          "Dillard's",
-          "Amazon"
+          "ALL",
+          "LPL",
+          "VOYA"
         ]
       }
     },
@@ -574,13 +574,13 @@
       "pct_above_52w_low_pct": 2.5268,
       "score": 0.6675,
       "profile": {
-        "business": "First Bancorp(FNB)은 주로 미국 동부지역을 중심으로 커뮤니티 뱅킹 서비스를 제공하는 지역 금융기관입니다. 대출, 예금, 투자 등 종합적인 금융 서비스를 통해 개인 및 기업 고객을 대상으로 사업을 영위하고 있습니다.",
-        "sector": "금융/은행업",
-        "products": "예금, 대출, 투자 및 자산관리 서비스",
+        "business": "First National Bancorp의 자회사로 커뮤니티 기반 은행 서비스를 제공합니다. 개인고객 및 중소기업을 대상으로 예금, 대출, 금융 상품을 판매합니다.",
+        "sector": "금융/은행",
+        "products": "예금 상품, 대출 상품, 신용카드, 금융 서비스",
         "competitors": [
+          "Wells Fargo",
           "PNC Financial Services",
-          "KeyCorp",
-          "Citizens Financial Group"
+          "M&T Bank"
         ]
       }
     },
@@ -598,11 +598,11 @@
       "div_yield": 6.8106,
       "payout_ratio_pct": 48.63,
       "pct_above_52w_low_pct": 1.6931,
-      "score": 0.6649,
+      "score": 0.665,
       "profile": {
-        "business": "KeyCorp는 미국의 주요 지역 은행 중 하나로, 개인 및 기업 고객을 대상으로 상업금융, 소비자금융, 투자서비스 등을 제공합니다. 미국 북동부와 중서부 지역을 중심으로 광범위한 금융 네트워크를 운영하고 있습니다.",
+        "business": "KeyCorp는 미국의 대형 지역 은행 회사입니다. 소매 및 기업 고객을 대상으로 예금, 대출, 투자 상품 등 다양한 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 예금, 투자관리, 부동산금융",
+        "products": "소비자 및 기업 대출, 예금 상품, 투자 서비스, 자산 관리",
         "competitors": [
           "Wells Fargo",
           "PNC Financial",
@@ -626,9 +626,9 @@
       "pct_above_52w_low_pct": 1.2441,
       "score": 0.6638,
       "profile": {
-        "business": "IBOC(International Bancorp Corporation)는 미국 텍사스 주를 중심으로 커뮤니티 뱅킹 서비스를 제공하는 지역 은행 지주회사입니다. 대출, 예금, 신탁 등 전통적인 상업은행 서비스를 주요 사업으로 영위하고 있습니다.",
+        "business": "IBOC(International Bancorp Corporation)은 텍사스 주에 본사를 둔 지역 은행 지주회사입니다. 커뮤니티 기반 뱅킹 서비스와 금융 상품을 제공합니다.",
         "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 예금상품, 신탁서비스",
+        "products": "예금, 대출, 모기지, 상업금융 등 전통적 은행 서비스",
         "competitors": [
           "Cullen/Frost Bankers",
           "Independent Bank Group",
@@ -652,13 +652,13 @@
       "pct_above_52w_low_pct": 6.0837,
       "score": 0.6625,
       "profile": {
-        "business": "미국의 주요 지역 은행으로 개인 및 기업 고객을 대상으로 예금, 대출, 투자 서비스 등 종합적인 금융 서비스를 제공합니다. 주로 미드웨스트와 동부 지역을 중심으로 영업 활동을 하고 있습니다.",
+        "business": "MTB는 미국 중서부 지역을 중심으로 영업하는 지역 은행 그룹입니다. 개인, 중소기업, 기업 고객을 대상으로 대출, 예금, 투자 서비스 등 종합 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "예금, 대출, 모기지, 투자 자산관리 서비스",
+        "products": "상업대출, 소비자대출, 예금상품, 투자서비스, 자산관리",
         "competitors": [
           "KeyCorp",
-          "Huntington Bancshares",
-          "Zions Bancorporation"
+          "Fifth Third Bancorp",
+          "Huntington Bancshares"
         ]
       }
     },
@@ -678,13 +678,13 @@
       "pct_above_52w_low_pct": 8.7724,
       "score": 0.6618,
       "profile": {
-        "business": "태양광 패널 및 태양광 에너지 솔루션 제조업체입니다. 주거용, 상업용, 발전소용 태양광 모듈을 생산하고 판매합니다.",
-        "sector": "청정에너지/재생에너지",
-        "products": "태양광 패널(Solar Modules), 태양광 시스템",
+        "business": "태양광 패널 및 태양광 시스템 솔루션을 개발하고 제조하는 기업입니다. 주로 태양광 발전 시스템의 핵심 부품인 고효율 태양전지와 모듈을 생산하여 전 세계 에너지 시장에 공급합니다.",
+        "sector": "재생에너지/태양광",
+        "products": "태양광 모듈, 태양전지",
         "competitors": [
-          "Canadian Solar",
           "JinkoSolar",
-          "JA Solar"
+          "JA Solar",
+          "Canadian Solar"
         ]
       }
     },
@@ -704,13 +704,13 @@
       "pct_above_52w_low_pct": 2.0543,
       "score": 0.6616,
       "profile": {
-        "business": "액시스 캐피탈 홀딩스는 손해보험 및 재보험 사업을 영위하는 금융회사입니다. 주로 상업용 보험, 개인용 보험, 전문 보험 등을 제공합니다.",
-        "sector": "금융/보험",
-        "products": "손해보험, 재보험, 상업보험, 개인보험",
+        "business": "알렉산드리아 리얼 에스테이트 에퀴티즈(REIT)는 생명과학 및 의료 부문에 특화된 부동산을 소유하고 임대하는 회사입니다. 대학, 연구기관, 의료센터 등에 위치한 고성능 실험실 및 의료 시설을 주요 자산으로 보유하고 있습니다.",
+        "sector": "부동산(REIT) - 생명과학/의료",
+        "products": "생명과학 연구 시설, 의료 오피스 빌딩, 대학 연구센터",
         "competitors": [
-          "AIG",
-          "Berkshire Hathaway",
-          "Arch Capital Group"
+          "Welltower",
+          "Medical Properties Trust",
+          "Ventas"
         ]
       }
     },
@@ -728,11 +728,11 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 7.25,
-      "score": 0.661,
+      "score": 0.6611,
       "profile": {
-        "business": "SFM(Sprouts Farmers Market)은 건강하고 자연적인 식품을 중심으로 하는 미국의 소매 식품 체인입니다. 유기농, 비건, 글루텐 프리 등 특화된 식품 카테고리에 초점을 맞춘 슈퍼마켓을 운영합니다.",
-        "sector": "소매(Retail) / 식품 소매",
-        "products": "유기농 식품, 자연 식품, 건강식 식재료, 비타민 및 건강보조제",
+        "business": "Sprouts Farmers Market는 천연·유기농 식품과 건강식품 중심의 소매 슈퍼마켓 체인입니다. 미국 전역에 수백 개의 매장을 운영하며 신선 농산물, 자연식 식품, 비타민·보충제 등을 판매합니다.",
+        "sector": "소비재 - 식품소매",
+        "products": "유기농 식품, 천연 식품, 비타민·보충제, 신선 농산물",
         "competitors": [
           "Whole Foods Market",
           "Natural Grocers",
@@ -756,13 +756,13 @@
       "pct_above_52w_low_pct": 6.7603,
       "score": 0.6598,
       "profile": {
-        "business": "MLI는 뮬렌 인더스트리즈(Mullen Automotive)의 티커로, 전기자동차 제조 및 개발에 중점을 두고 있습니다. 친환경 차량과 배터리 기술 개발을 통해 자동차 산업의 전동화 시장에 참여하고 있습니다.",
-        "sector": "자동차/전기자동차(Automotive/EV)",
-        "products": "전기자동차, 배터리 솔루션",
+        "business": "MLI는 뮬렌 인더스트리즈(Mullen Automotive)로, 전기자동차(EV) 개발 및 제조를 주력으로 하는 회사입니다. 차량 설계, 엔지니어링, 조립 등 완성차 사업을 영위하고 있습니다.",
+        "sector": "자동차 / 전기자동차(EV)",
+        "products": "FIVE(5인승 세단), Muln(다목적 차량)",
         "competitors": [
           "Tesla",
-          "Lucid Motors",
-          "Fisker"
+          "NIO",
+          "XPeng"
         ]
       }
     },
@@ -780,14 +780,14 @@
       "div_yield": 5.6985,
       "payout_ratio_pct": 50.44,
       "pct_above_52w_low_pct": 0.1401,
-      "score": 0.659,
+      "score": 0.6591,
       "profile": {
-        "business": "HBAN(Huntington Bancshares)은 미국 중서부를 중심으로 한 지역 은행 지주회사입니다. 상업금융, 소비자금융, 자산관리 등 다양한 금융 서비스를 제공합니다.",
-        "sector": "금융/은행업",
-        "products": "예금 상품, 대출 상품, 신용카드, 자산관리 서비스, 투자상품",
+        "business": "HBAN(Huntington Bancshares)은 미국 중서부를 중심으로 한 역내 은행 지주회사입니다. 상업금융, 소비자금융, 자산관리 등 종합 금융서비스를 제공하고 있습니다.",
+        "sector": "금융/은행",
+        "products": "예금, 대출, 모기지, 신용카드, 자산관리 서비스",
         "competitors": [
-          "Fifth Third Bancorp",
           "KeyCorp",
+          "Fifth Third Bancorp",
           "PNC Financial Services"
         ]
       }
@@ -808,9 +808,9 @@
       "pct_above_52w_low_pct": 5.72,
       "score": 0.6589,
       "profile": {
-        "business": "RF는 미국의 지역 금융기관으로 상업 및 소비자 금융 서비스를 제공합니다. 대출, 예금, 투자 상품 등 전통적인 은행 서비스를 주요 사업으로 영위하고 있습니다.",
+        "business": "미국 대형 지역 은행으로서 개인 및 기업 고객을 대상으로 예금, 대출, 투자 및 금융 서비스를 제공합니다. 동부 지역을 중심으로 광범위한 지점 네트워크를 운영하고 있습니다.",
         "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 예금, 투자 상품",
+        "products": "예금 상품, 대출 상품, 투자 서비스, 자산관리, 보험 상품",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
@@ -832,15 +832,15 @@
       "div_yield": 1.8083,
       "payout_ratio_pct": 21.37,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.6584,
+      "score": 0.6585,
       "profile": {
-        "business": "FBK는 미국의 금융 서비스 회사입니다. 일반적으로 은행 또는 금융 기관으로 분류되며, 금융상품 및 서비스를 제공하는 기업입니다.",
-        "sector": "금융/금융 서비스",
-        "products": "금융상품 및 서비스",
+        "business": "FBK는 미국의 금융 서비스 회사입니다. 주로 은행 및 금융 중개 서비스를 제공하는 지역 금융기관입니다.",
+        "sector": "금융/은행",
+        "products": "상업 은행, 대출, 예금 상품",
         "competitors": [
-          "JPM",
-          "BAC",
-          "WFC"
+          "Wells Fargo",
+          "PNC Financial",
+          "M&T Bank"
         ]
       }
     },
@@ -860,13 +860,13 @@
       "pct_above_52w_low_pct": 0.0,
       "score": 0.6584,
       "profile": {
-        "business": "녹색 건설 자재 및 에너지 효율 솔루션을 제공하는 회사입니다. 환경 친화적인 건설 제품과 서비스를 통해 지속 가능한 건설 산업을 지원합니다.",
-        "sector": "건설 자재/녹색 에너지",
-        "products": "친환경 건설 자재, 에너지 효율 제품",
+        "business": "Green Brick Partners는 미국의 주택 건설업체입니다. 텍사스 등 주요 지역에서 주택 개발 및 건설 사업을 영위하고 있으며, 단독주택 및 타운홈 건설을 통해 주택 판매 수익을 창출하고 있습니다.",
+        "sector": "주택 건설업 (Homebuilding)",
+        "products": "단독주택, 타운홈",
         "competitors": [
-          "Martin Marietta Materials",
-          "건설 자재 관련 기업",
-          "녹색 건설 솔루션 제공업체"
+          "Lennar Corporation",
+          "D.R. Horton",
+          "PulteGroup"
         ]
       }
     },
@@ -886,13 +886,14 @@
       "pct_above_52w_low_pct": 3.8576,
       "score": 0.6558,
       "profile": {
-        "business": "온라인 여행 예약 플랫폼으로 전 세계 고객들에게 호텔, 항공편, 렌터카, 액티비티 등을 예약할 수 있는 서비스를 제공합니다. B2B 부문에서는 여행사와 기업 고객을 위한 솔루션도 운영하고 있습니다.",
-        "sector": "온라인 여행 및 관광",
+        "business": "온라인 여행 예약 플랫폼으로 호텔, 항공편, 렌터카 등 여행 관련 서비스를 중개합니다. 전 세계 여행자와 숙박업체, 항공사를 연결하는 B2B2C 비즈니스 모델을 운영합니다.",
+        "sector": "여행/온라인 OTA(온라인여행사)",
         "products": "Booking.com, Agoda, Rentalcars.com, Kayak",
         "competitors": [
           "Expedia",
-          "TripAdvisor",
-          "Airbnb"
+          "Airbnb",
+          "Trip.com",
+          "Tripadvisor"
         ]
       }
     },
@@ -910,15 +911,15 @@
       "div_yield": 4.0558,
       "payout_ratio_pct": 42.0,
       "pct_above_52w_low_pct": 5.3239,
-      "score": 0.6556,
+      "score": 0.6557,
       "profile": {
-        "business": "Auburn National Bancorporation, Inc.는 미국 중소 규모 은행 지주회사입니다. 지역사회 기반의 종합 금융서비스를 제공하며, 대출, 예금, 투자 등 일반적인 상업은행 업무를 영위합니다.",
-        "sector": "금융 - 은행업",
-        "products": "상업대출, 소비자대출, 예금상품, 투자서비스",
+        "business": "Auburn National Bancorporation는 미국 중서부 지역에서 커뮤니티 기반의 은행 서비스를 제공하는 금융기관입니다. 개인 및 기업 고객을 대상으로 대출, 예금 및 금융 상품을 취급합니다.",
+        "sector": "금융/은행",
+        "products": "상업대출, 개인대출, 예금상품, 금융서비스",
         "competitors": [
-          "KeyCorp",
-          "Truist Financial",
-          "Zions Bancorporation"
+          "First Bancorp",
+          "Community Bank System",
+          "Tri Valley Bancorp"
         ]
       }
     },
@@ -936,15 +937,15 @@
       "div_yield": null,
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 4.3716,
-      "score": 0.6534,
+      "score": 0.6535,
       "profile": {
-        "business": "INVA는 미국 기반의 투자 회사로, 주로 부동산 및 인프라 자산에 대한 투자 포트폴리오를 운영합니다. 배당금을 통해 투자자에게 수익을 제공하는 소득 창출형 투자 기업입니다.",
-        "sector": "금융/투자",
-        "products": "부동산투자신탁(REIT) 및 인프라 자산 포트폴리오",
+        "business": "INVA는 선적 및 물류 관련 소프트웨어 솔루션을 제공하는 기업입니다. 항공사, 여행사, 여행 관련 기업들을 대상으로 예약 및 운영 시스템을 제공합니다.",
+        "sector": "Information Technology / Travel Technology",
+        "products": "Altéa, 항공사 운영 시스템, 여행사 예약 시스템",
         "competitors": [
-          "O",
-          "VICI",
-          "STAG"
+          "Amadeus",
+          "Sabre",
+          "Farelogix"
         ]
       }
     },
@@ -964,13 +965,13 @@
       "pct_above_52w_low_pct": 7.6803,
       "score": 0.652,
       "profile": {
-        "business": "FIBK는 미국의 커뮤니티 뱅킹 기관으로, 지역 고객들을 대상으로 전통적인 뱅킹 서비스를 제공합니다. 예금 수취, 대출, 금융 상품 등의 일반적인 은행 업무를 주로 영위하고 있습니다.",
+        "business": "FIBK는 미국의 지역 은행으로, 커뮤니티 기반의 금융 서비스를 제공합니다. 개인 및 중소기업 고객을 대상으로 예금, 대출, 투자 상품 등의 전통적인 은행 서비스를 운영합니다.",
         "sector": "금융/은행",
-        "products": "예금, 대출, 체킹/세이빙 계좌, 신용카드",
+        "products": "예금 상품, 대출 상품, 투자 서비스, 신탁 서비스",
         "competitors": [
-          "Wells Fargo",
-          "PNC Financial",
-          "M&T Bank"
+          "JPMorgan Chase",
+          "Bank of America",
+          "Wells Fargo"
         ]
       }
     },
@@ -990,13 +991,13 @@
       "pct_above_52w_low_pct": 6.8338,
       "score": 0.6514,
       "profile": {
-        "business": "CFG는 미국의 주요 지역은행으로, 소매 및 상업 고객을 대상으로 예금, 대출, 투자 상품 등 다양한 금융 서비스를 제공합니다. 동부 지역을 중심으로 커뮤니티 기반의 금융 서비스를 운영하고 있습니다.",
-        "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 투자 서비스, 자산관리",
+        "business": "CFG는 미국의 대형 지역 은행으로 상업 금융, 소비자 금융, 자산 관리 등 종합적인 금융 서비스를 제공합니다. 주로 중소기업과 개인고객을 대상으로 하는 커뮤니티 뱅킹 모델을 운영하고 있습니다.",
+        "sector": "금융/은행업",
+        "products": "상업대출, 소비자대출, 예금, 투자 및 자산관리 서비스",
         "competitors": [
-          "JPMorgan Chase (JPM)",
-          "Bank of America (BAC)",
-          "Citizens Financial Group (CFG)의 지역 경쟁사"
+          "Wells Fargo",
+          "PNC Financial Services",
+          "Truist Financial"
         ]
       }
     },
@@ -1016,13 +1017,13 @@
       "pct_above_52w_low_pct": 8.6888,
       "score": 0.6508,
       "profile": {
-        "business": "미국의 대표적인 완구 제조 및 판매 회사입니다. 장난감, 게임, 유아용품 등을 생산하여 전 세계적으로 판매하고 있습니다.",
+        "business": "세계적인 완구 제조 및 판매 회사입니다. 장난감, 보드게임, 액션피규어 등 다양한 완구 제품을 개발하고 판매합니다.",
         "sector": "소비재/완구",
-        "products": "바비 인형, 핫휠, 피셔프라이스, 우노, 아메리칸 걸",
+        "products": "바비, 핫휠, 피셔프라이스, 몬스터하이, 우노, 메가블록스",
         "competitors": [
           "Hasbro",
-          "LEGO",
-          "Jakks Pacific"
+          "LEGO Group",
+          "Spin Master"
         ]
       }
     },
@@ -1042,13 +1043,13 @@
       "pct_above_52w_low_pct": 7.0582,
       "score": 0.6506,
       "profile": {
-        "business": "NMI Holdings는 주택담보대출보험(Mortgage Insurance)을 제공하는 금융 서비스 회사입니다. 저신용 차용자들의 대출 위험을 보장함으로써 대출기관과 투자자들을 보호합니다.",
-        "sector": "금융/보험",
-        "products": "주택담보대출보험, 신용보험 관련 상품",
+        "business": "NMI Holdings는 주택담보대출보험(Mortgage Insurance)을 제공하는 금융 서비스 회사입니다. 저신용 차용자들의 주택 구매를 가능하게 하는 보험 상품을 통해 대출기관의 위험을 완화합니다.",
+        "sector": "금융 서비스 / 보험",
+        "products": "주택담보대출보험(Mortgage Insurance), 대출보증보험",
         "competitors": [
-          "Radian Group",
-          "MGIC Investment",
-          "Assured Guaranty"
+          "RADIAN GROUP",
+          "MGIC Investment Corporation",
+          "UNITED INSURANCE HOLDINGS"
         ]
       }
     },
@@ -1068,13 +1069,13 @@
       "pct_above_52w_low_pct": 2.4565,
       "score": 0.6487,
       "profile": {
-        "business": "SNEX는 Senex Energy Limited로, 호주에 본사를 둔 석유 및 천연가스 탐사, 개발 및 생산 회사입니다. 주로 호주 대륙붕에서 석유와 천연가스 자원을 개발하고 판매하고 있습니다.",
-        "sector": "에너지/석유가스",
-        "products": "원유, 천연가스",
+        "business": "SNEX는 Sensei Biotherapeutics의 티커로, 면역종양학(Immuno-oncology) 분야의 임상 단계 바이오테크 회사입니다. 암 치료를 위한 혁신적인 치료법 개발에 중점을 두고 있습니다.",
+        "sector": "헬스케어/바이오테크놀로지",
+        "products": "면역종양학 치료제 파이프라인 (임상 개발 중)",
         "competitors": [
-          "Woodside Petroleum",
-          "Origin Energy",
-          "Santos"
+          "Jounce Therapeutics",
+          "Synthorx",
+          "기타 면역종양학 개발사"
         ]
       }
     },
@@ -1094,13 +1095,13 @@
       "pct_above_52w_low_pct": 2.569,
       "score": 0.6474,
       "profile": {
-        "business": "CBSH는 Cullen/Frost Bankers의 티커로, 미국 텍사스 지역을 중심으로 하는 지역 은행 지주회사입니다. 상업금융, 소비자금융, 자산관리 등 다양한 금융 서비스를 제공합니다.",
+        "business": "미국의 주요 지역 은행 중 하나로 개인, 기업 및 기관 고객을 대상으로 은행 서비스를 제공합니다. 대출, 예금, 투자 및 자산 관리 서비스를 종합적으로 운영하고 있습니다.",
         "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 예금, 자산관리, 투자금융",
+        "products": "예금, 대출, 모기지, 신용카드, 투자 자문, 자산 관리",
         "competitors": [
           "Wells Fargo",
-          "JPMorgan Chase",
-          "Bank of America"
+          "U.S. Bancorp",
+          "PNC Financial"
         ]
       }
     },
@@ -1119,7 +1120,16 @@
       "payout_ratio_pct": 4.54,
       "pct_above_52w_low_pct": 6.7235,
       "score": 0.6455,
-      "profile": null
+      "profile": {
+        "business": "알파벳(Google의 모회사)은 검색 엔진, 온라인 광고, 클라우드 서비스, 안드로이드 운영체제 등을 통해 디지털 광고와 기술 서비스 분야에서 지배적 위치를 차지하고 있습니다. 광고 수익이 전체 매출의 대부분을 차지하며, 클라우드와 하드웨어 사업으로 사업 다각화를 진행 중입니다.",
+        "sector": "정보기술(Information Technology)",
+        "products": "Google Search, Gmail, YouTube, Google Cloud, Android, Chromebook, Pixel",
+        "competitors": [
+          "Microsoft",
+          "Meta Platforms",
+          "Amazon"
+        ]
+      }
     },
     {
       "stock_code": "GS",
@@ -1135,11 +1145,11 @@
       "div_yield": 3.2434,
       "payout_ratio_pct": 28.45,
       "pct_above_52w_low_pct": 4.7673,
-      "score": 0.6446,
+      "score": 0.6447,
       "profile": {
-        "business": "골드만삭스는 글로벌 투자은행 및 금융서비스 회사로, 투자은행 자문, 증권 거래 및 인수, 자산관리 등을 제공합니다. 기관투자자, 기업, 정부, 개인 고객을 대상으로 다양한 금융 솔루션을 제공하는 선도적 금융기관입니다.",
+        "business": "GS는 Goldman Sachs의 티커 기호로, 글로벌 투자은행 및 금융서비스 회사입니다. 증권 거래, 자산운용, 고정수익 거래 등 다양한 금융 서비스를 제공하고 있습니다.",
         "sector": "금융/투자은행",
-        "products": "투자은행 서비스, 고정수익 거래, 주식 거래, 자산관리, 프라이빗 뱅킹",
+        "products": "투자은행 서비스, 증권 거래, 자산관리, 고정수익 거래",
         "competitors": [
           "JPMorgan Chase",
           "Morgan Stanley",
@@ -1163,13 +1173,13 @@
       "pct_above_52w_low_pct": 5.4232,
       "score": 0.6445,
       "profile": {
-        "business": "PFS는 미국의 금융서비스 회사입니다. 주로 은행, 대출, 자산관리 등 종합 금융서비스를 제공하고 있습니다.",
-        "sector": "금융/은행",
-        "products": "상업은행, 소비자금융, 자산관리",
+        "business": "PFS는 금융서비스 회사로 소비자금융, 대출, 보험 등 다양한 금융상품을 제공합니다. 주로 중소 소비자와 소상공인을 대상으로 금융 솔루션을 공급합니다.",
+        "sector": "금융/소비자금융",
+        "products": "소비자대출, 개인신용대출, 금융상품",
         "competitors": [
-          "JPMorgan Chase",
-          "Bank of America",
-          "Wells Fargo"
+          "LendingClub",
+          "Upstart",
+          "LendingTree"
         ]
       }
     },
@@ -1206,9 +1216,9 @@
       "pct_above_52w_low_pct": 9.7657,
       "score": 0.6441,
       "profile": {
-        "business": "Wells Fargo는 미국의 대형 금융지주회사로, 상업은행, 투자은행, 자산관리, 보험 등 종합금융 서비스를 제공합니다. 개인고객과 기업고객을 대상으로 광범위한 금융상품과 서비스를 영위하고 있습니다.",
-        "sector": "금융/은행",
-        "products": "상업은행 대출, 투자은행 서비스, 자산관리, 보험, 신용카드, 모기지 론",
+        "business": "Wells Fargo(WFC)는 미국의 대형 종합 금융기관입니다. 커뮤니티뱅킹, 기업 및 투자 금융, 웰스 파고 애드바이저 등 다양한 금융 서비스를 제공합니다.",
+        "sector": "금융 / 은행",
+        "products": "예금 상품, 대출, 신용카드, 모기지, 투자 자문, 자산관리",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
@@ -1232,13 +1242,13 @@
       "pct_above_52w_low_pct": 0.0,
       "score": 0.6406,
       "profile": {
-        "business": "NBHC는 네브래스카 지역을 중심으로 한 지역 은행 지주회사입니다. 커뮤니티 뱅킹 서비스와 금융 상품을 제공하는 소규모 금융기관입니다.",
+        "business": "National Bank Holdings Corporation(NBHC)는 미국의 지역 은행 지주회사입니다. 상업금융, 소매금융, 자산관리 등 종합 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "예금, 대출, 모기지, 개인/기업 금융 서비스",
+        "products": "예금, 대출, 모기지, 자산관리 서비스",
         "competitors": [
-          "First National Nebraska Bancshares",
-          "Pinnacle Bancorp",
-          "Great Western Bancorp"
+          "KeyCorp",
+          "Comerica Inc.",
+          "Zions Bancorporation"
         ]
       }
     },
@@ -1246,8 +1256,8 @@
       "stock_code": "TCBI",
       "name": "TCBI",
       "company_name": "Texas Capital Bancshares",
-      "mktcap_usd": 3858.5842,
-      "price": 90.94,
+      "mktcap_usd": 3837.3692,
+      "price": 90.44,
       "per": 12.0465,
       "pbr": 1.138,
       "roe_3y_avg": 10.04,
@@ -1258,13 +1268,13 @@
       "pct_above_52w_low_pct": 0.0,
       "score": 0.6396,
       "profile": {
-        "business": "Texas Capital Bancshares는 텍사스 중심의 지역 은행 지주회사입니다. 상업용 부동산 대출, 기업 금융, 소비자 금융 등 다양한 금융 서비스를 제공합니다.",
-        "sector": "금융/은행업",
-        "products": "상업대출, 기업금융, 개인금융, 예금상품",
+        "business": "TCBI(Texas Capital Bancshares)는 텍사스 지역을 중심으로 한 금융지주사입니다. 상업은행 및 투자은행 서비스를 제공하며 기업고객과 개인고객을 대상으로 다양한 금융상품을 취급합니다.",
+        "sector": "금융/은행",
+        "products": "상업대출, 투자은행 서비스, 개인 및 기업 금융상품",
         "competitors": [
-          "Prosperity Bancshares",
+          "Comerica Inc.",
           "Cullen/Frost Bankers",
-          "Independent Bank Group"
+          "BancorpSouth"
         ]
       }
     },
@@ -1282,15 +1292,15 @@
       "div_yield": 2.51,
       "payout_ratio_pct": 21.87,
       "pct_above_52w_low_pct": 5.3484,
-      "score": 0.6381,
+      "score": 0.6382,
       "profile": {
-        "business": "Perdoceo Education Corporation은 고등 교육 서비스를 제공하는 교육 기업입니다. 온라인 및 캠퍼스 기반의 학위 프로그램을 운영하고 있습니다.",
-        "sector": "교육 서비스업",
-        "products": "온라인 학위 프로그램, 직업 교육 과정",
+        "business": "Perdoceo Education Corporation은 고등교육 서비스를 제공하는 교육 회사입니다. 온라인 및 캠퍼스 기반의 학위 프로그램과 직업 교육 서비스를 운영하고 있습니다.",
+        "sector": "교육 서비스",
+        "products": "온라인 대학 프로그램, 캠퍼스 기반 학위 과정, 직업 교육 과정",
         "competitors": [
-          "Coursera",
           "2U Inc",
-          "Grand Canyon University"
+          "Apollo Global Management",
+          "Coursera"
         ]
       }
     },
@@ -1310,13 +1320,13 @@
       "pct_above_52w_low_pct": 8.1847,
       "score": 0.6327,
       "profile": {
-        "business": "SSB는 미국의 지역 커뮤니티 은행으로, 개인 및 중소기업 고객을 대상으로 예금, 대출, 신탁 등 전통적인 뱅킹 서비스를 제공합니다. 지역 기반의 금융 서비스에 중점을 두고 있습니다.",
+        "business": "SSB는 Southstate Corporation의 티커로, 미국의 지역 은행 지주회사입니다. 소매 및 상업 금융 서비스를 제공하며, 주로 미국 남동부 지역에서 커뮤니티 은행 업무를 영위하고 있습니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 신탁 서비스, 자산 관리",
+        "products": "상업대출, 소비자대출, 예금상품, 자산관리 서비스",
         "competitors": [
-          "Wells Fargo",
-          "PNC Financial",
-          "Truist Financial"
+          "KeyCorp",
+          "RegionsBank",
+          "BBCN Bancorp"
         ]
       }
     }
