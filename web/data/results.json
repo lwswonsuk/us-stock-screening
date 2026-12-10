@@ -1,11 +1,11 @@
 {
-  "as_of_date": "20261209",
+  "as_of_date": "20261210",
   "financial_year": null,
-  "generated_at": "2026-12-09T06:58:56.730045+00:00",
+  "generated_at": "2026-12-10T10:47:48.999296+00:00",
   "quote_text": "확신이 있는 소수의 아이디어에 집중하고, 나머지는 무시하라.",
   "quote_author": "Bill Ackman",
-  "universe_total": 1496,
-  "universe_passed": 161,
+  "universe_total": 1495,
+  "universe_passed": 155,
   "columns": [
     "name",
     "company_name",
@@ -38,37 +38,11 @@
   },
   "results": [
     {
-      "stock_code": "KMT",
-      "name": "KMT",
-      "company_name": "Kennametal",
-      "mktcap_usd": 1664.5381,
-      "price": 21.79,
-      "per": 2.9051,
-      "pbr": 1.7015,
-      "roe_3y_avg": 38.97,
-      "interest_coverage": 17.499,
-      "buyback_rate_pct": -0.2362,
-      "div_yield": 3.4527,
-      "payout_ratio_pct": 10.32,
-      "pct_above_52w_low_pct": 2.3485,
-      "score": 0.7604,
-      "profile": {
-        "business": "켄타마스터(KMT)는 정밀 공작기계와 절단 공구를 제조하는 산업기계 회사입니다. 항공우주, 자동차, 일반 제조업 등 다양한 산업 분야에 고성능 머시닝 솔루션을 공급합니다.",
-        "sector": "산업기계/공작기계",
-        "products": "CNC 선반, 밀링머신, 절단 공구, 공작기계 액세서리",
-        "competitors": [
-          "Haas Automation",
-          "Mazak",
-          "DMG Mori"
-        ]
-      }
-    },
-    {
       "stock_code": "FIS",
       "name": "FIS",
       "company_name": "Fidelity National Information Services",
-      "mktcap_usd": 12990.7349,
-      "price": 25.19,
+      "mktcap_usd": 12738.037,
+      "price": 24.7,
       "per": 3.9788,
       "pbr": 2.4762,
       "roe_3y_avg": 22.29,
@@ -77,15 +51,15 @@
       "div_yield": 3.7477,
       "payout_ratio_pct": 25.82,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.7553,
+      "score": 0.7564,
       "profile": {
-        "business": "FIS는 금융서비스 산업을 위한 기술 솔루션 및 서비스를 제공하는 글로벌 기업입니다. 결제 처리, 뱅킹 소프트웨어, 자본시장 솔루션 등 다양한 핀테크 서비스를 운영합니다.",
-        "sector": "Information Technology / Financial Services",
-        "products": "결제 처리 플랫폼, 뱅킹 소프트웨어, 자본시장 기술 솔루션",
+        "business": "FIS(Fidelity National Information Services)는 금융 서비스 산업을 위한 기술 솔루션과 소프트웨어를 제공하는 기업입니다. 뱅킹, 결제 처리, 자본시장 등 다양한 금융 분야에서 핵심 IT 인프라와 디지털 솔루션을 공급합니다.",
+        "sector": "정보기술(Information Technology) / 금융 소프트웨어",
+        "products": "Banking Solutions, Payment Processing Systems, Capital Markets Solutions, Digital Banking Platforms",
         "competitors": [
+          "Fiserv",
           "SS&C Technologies",
-          "Jack Henry & Associates",
-          "Broadridge Financial Solutions"
+          "Jack Henry & Associates"
         ]
       }
     },
@@ -93,8 +67,8 @@
       "stock_code": "SLM",
       "name": "SLM",
       "company_name": "SLM Corp",
-      "mktcap_usd": 2928.7764,
-      "price": 16.02,
+      "mktcap_usd": 2899.5252,
+      "price": 15.86,
       "per": 5.0232,
       "pbr": 2.2413,
       "roe_3y_avg": 23.59,
@@ -102,16 +76,16 @@
       "buyback_rate_pct": 2.7294,
       "div_yield": 3.0598,
       "payout_ratio_pct": 16.06,
-      "pct_above_52w_low_pct": 3.6223,
-      "score": 0.7541,
+      "pct_above_52w_low_pct": 2.5873,
+      "score": 0.7559,
       "profile": {
-        "business": "SLM Corporation은 미국 학자금 대출 서비스 제공업체입니다. 연방 학자금 대출 상품과 개인 학자금 대출 서비스를 주로 취급하며, 대출 관리 및 상담 서비스도 제공합니다.",
-        "sector": "금융 서비스",
-        "products": "학자금 대출, 개인 학자금 대출, 대출 관리 서비스",
+        "business": "SLM은 학자금 대출 서비스를 주요 사업으로 하는 금융회사입니다. 연방 및 개인 학자금 대출 상품을 제공하며, 대출 포트폴리오 관리와 차용자 서비스를 중심으로 운영합니다.",
+        "sector": "금융 / 금융 서비스",
+        "products": "학자금 대출(Federal 및 Private Student Loans), 대출 서비스",
         "competitors": [
-          "Navient",
+          "Navient Corporation",
           "Great Lakes Higher Education Loan Services",
-          "MOHELA"
+          "Nelnet Inc"
         ]
       }
     },
@@ -119,8 +93,8 @@
       "stock_code": "WAL",
       "name": "WAL",
       "company_name": "Western Alliance Bancorporation",
-      "mktcap_usd": 6949.881,
-      "price": 64.62,
+      "mktcap_usd": 6910.0875,
+      "price": 64.25,
       "per": 7.6191,
       "pbr": 1.209,
       "roe_3y_avg": 13.0,
@@ -128,16 +102,16 @@
       "buyback_rate_pct": 1.511,
       "div_yield": 3.0173,
       "payout_ratio_pct": 19.67,
-      "pct_above_52w_low_pct": 0.155,
-      "score": 0.7343,
+      "pct_above_52w_low_pct": 0.0,
+      "score": 0.7376,
       "profile": {
-        "business": "WAL은 미국의 대형 소매유통 기업입니다. 의류, 신발, 액세서리 등 패션 제품을 중심으로 소매 사업을 영위하고 있습니다.",
-        "sector": "소매유통/패션",
-        "products": "의류, 신발, 액세서리 등 패션 상품",
+        "business": "WAL은 미국의 소매업 기업으로, 광범위한 소비자 제품을 판매하는 대형 유통 체인입니다. 의류, 식품, 생활용품 등 다양한 카테고리의 상품을 오프라인 및 온라인 채널을 통해 제공합니다.",
+        "sector": "소매업(Retail)",
+        "products": "의류, 식품, 생활용품, 가정용품 등 종합 소비재",
         "competitors": [
-          "TJX Companies",
-          "Ross Stores",
-          "Burlington Coat Factory"
+          "Target",
+          "Costco",
+          "Amazon"
         ]
       }
     },
@@ -145,8 +119,8 @@
       "stock_code": "TBBK",
       "name": "TBBK",
       "company_name": "The Bancorp, Inc.",
-      "mktcap_usd": 1893.0639,
-      "price": 46.41,
+      "mktcap_usd": 1945.683,
+      "price": 47.7,
       "per": 7.5183,
       "pbr": 4.2988,
       "roe_3y_avg": 34.64,
@@ -154,42 +128,16 @@
       "buyback_rate_pct": 2.0178,
       "div_yield": null,
       "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 5.262,
-      "score": 0.7293,
+      "pct_above_52w_low_pct": 8.1878,
+      "score": 0.7278,
       "profile": {
-        "business": "TBBK는 Texas-based 커뮤니티 은행으로 개인 및 중소기업을 대상으로 예금, 대출, 금융 서비스를 제공합니다. 지역 기반 소규모 금융기관으로 운영되고 있습니다.",
+        "business": "TBBK는 커뮤니티 기반의 은행 서비스를 제공하는 금융기관입니다. 지역 중심의 소비자 및 중소기업 금융 서비스에 집중하고 있습니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 금융 서비스",
+        "products": "예금, 대출, 신탁, 투자 상품 등 일반 은행 서비스",
         "competitors": [
           "KeyCorp",
-          "Cullen/Frost Bankers",
-          "Independent Bank Group"
-        ]
-      }
-    },
-    {
-      "stock_code": "SMCI",
-      "name": "SMCI",
-      "company_name": "Supermicro",
-      "mktcap_usd": 14676.7098,
-      "price": 22.34,
-      "per": 4.3839,
-      "pbr": 1.3102,
-      "roe_3y_avg": 32.42,
-      "interest_coverage": 21.3434,
-      "buyback_rate_pct": -1.5676,
-      "div_yield": null,
-      "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 8.8164,
-      "score": 0.7233,
-      "profile": {
-        "business": "슈퍼마이크로 컴퓨터는 엔터프라이즈급 서버, 스토리지, 네트워킹 솔루션을 설계 및 제조하는 회사입니다. 클라우드 데이터센터, AI, 고성능 컴퓨팅 등 다양한 분야에 맞춤형 시스템을 공급합니다.",
-        "sector": "정보기술 (IT 하드웨어/서버)",
-        "products": "서버 시스템, 스토리지 솔루션, 네트워킹 솔루션",
-        "competitors": [
-          "Dell Technologies",
-          "HP Enterprise",
-          "Lenovo"
+          "Truist Financial",
+          "M&T Bank"
         ]
       }
     },
@@ -197,8 +145,8 @@
       "stock_code": "SYF",
       "name": "SYF",
       "company_name": "Synchrony Financial",
-      "mktcap_usd": 20505.69,
-      "price": 65.85,
+      "mktcap_usd": 20465.208,
+      "price": 65.72,
       "per": 6.5551,
       "pbr": 1.7923,
       "roe_3y_avg": 19.99,
@@ -206,12 +154,12 @@
       "buyback_rate_pct": 4.2936,
       "div_yield": 3.3523,
       "payout_ratio_pct": 15.33,
-      "pct_above_52w_low_pct": 3.2455,
-      "score": 0.7081,
+      "pct_above_52w_low_pct": 3.0417,
+      "score": 0.7111,
       "profile": {
-        "business": "신용카드 및 소비자금융 서비스를 제공하는 금융회사입니다. 신용카드 발행, 개인대출, 자동차금융 등 다양한 금융상품을 취급하고 있습니다.",
-        "sector": "금융/금융서비스",
-        "products": "신용카드, 개인대출, 자동차금융",
+        "business": "Synchrony Financial은 소비자 금융 서비스를 제공하는 금융회사입니다. 소매점 신용카드, 개인 금융 상품, 의료 금융 서비스 등을 통해 소비자들에게 금융 솔루션을 제공합니다.",
+        "sector": "금융/소비자금융",
+        "products": "소매신용카드, CareCredit(의료금융), 개인대출",
         "competitors": [
           "Capital One",
           "Discover Financial",
@@ -220,11 +168,28 @@
       }
     },
     {
+      "stock_code": "ADBE",
+      "name": "ADBE",
+      "company_name": "Adobe Inc.",
+      "mktcap_usd": 80992.52,
+      "price": 208.1,
+      "per": 12.0864,
+      "pbr": 11.5294,
+      "roe_3y_avg": 62.88,
+      "interest_coverage": 67.022,
+      "buyback_rate_pct": 2.0881,
+      "div_yield": null,
+      "payout_ratio_pct": null,
+      "pct_above_52w_low_pct": 7.5953,
+      "score": 0.703,
+      "profile": null
+    },
+    {
       "stock_code": "NVDA",
       "name": "NVDA",
       "company_name": "Nvidia",
-      "mktcap_usd": 3129626.0,
-      "price": 129.86,
+      "mktcap_usd": 3200962.0,
+      "price": 132.82,
       "per": 16.0797,
       "pbr": 28.8075,
       "roe_3y_avg": 106.67,
@@ -232,12 +197,12 @@
       "buyback_rate_pct": 0.4132,
       "div_yield": 0.0335,
       "payout_ratio_pct": 5.55,
-      "pct_above_52w_low_pct": 3.4494,
-      "score": 0.6994,
+      "pct_above_52w_low_pct": 5.8074,
+      "score": 0.6982,
       "profile": {
-        "business": "엔비디아는 GPU(그래픽처리장치) 설계 및 개발을 중심으로 하는 반도체 기업입니다. 데이터센터, 게이밍, 전문가용 시각화, 자동차 등 다양한 분야에 고성능 프로세서와 소프트웨어 솔루션을 공급합니다.",
+        "business": "NVIDIA는 GPU(그래픽 처리장치)와 AI 프로세서를 설계하고 판매하는 반도체 회사입니다. 데이터센터, 게이밍, 자동차, 전문 시각화 등 다양한 분야에 고성능 칩을 공급합니다.",
         "sector": "반도체",
-        "products": "CUDA, Tesla, GeForce, RTX, Ampere, Hopper 아키텍처 GPU",
+        "products": "CUDA, Tesla, GeForce, RTX, Hopper, Blackwell 아키텍처 기반 GPU",
         "competitors": [
           "AMD",
           "Intel",
@@ -249,8 +214,8 @@
       "stock_code": "WAFD",
       "name": "WAFD",
       "company_name": "WaFd, Inc.",
-      "mktcap_usd": 1845.3186,
-      "price": 24.93,
+      "mktcap_usd": 1850.5,
+      "price": 25.0,
       "per": 7.9863,
       "pbr": 0.7383,
       "roe_3y_avg": 8.5,
@@ -258,16 +223,16 @@
       "buyback_rate_pct": -0.0947,
       "div_yield": 3.7161,
       "payout_ratio_pct": 37.3,
-      "pct_above_52w_low_pct": 0.3219,
-      "score": 0.6904,
+      "pct_above_52w_low_pct": 0.6036,
+      "score": 0.6921,
       "profile": {
-        "business": "WAFD는 워싱턴주 기반의 지역 은행으로, 개인 및 기업 고객을 대상으로 예금, 대출, 금융 서비스를 제공합니다. 주로 태평양 북서부 지역에서 커뮤니티 뱅킹 사업을 영위하고 있습니다.",
+        "business": "Washington Federal Inc.는 미국 태평양 북서부를 중심으로 한 지역 은행입니다. 개인 및 기업 고객을 대상으로 예금, 대출, 모기지 등 다양한 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 신탁 서비스, 자산관리",
+        "products": "예금 상품, 대출 상품, 모기지, 신용카드",
         "competitors": [
-          "Wells Fargo",
           "JPMorgan Chase",
-          "Bank of America"
+          "Bank of America",
+          "Wells Fargo"
         ]
       }
     },
@@ -275,8 +240,8 @@
       "stock_code": "BAC",
       "name": "BAC",
       "company_name": "Bank of America",
-      "mktcap_usd": 321135.7734,
-      "price": 46.54,
+      "mktcap_usd": 320445.7524,
+      "price": 46.44,
       "per": 10.4956,
       "pbr": 1.3245,
       "roe_3y_avg": 10.69,
@@ -285,67 +250,15 @@
       "div_yield": 3.2291,
       "payout_ratio_pct": 30.93,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.689,
+      "score": 0.6901,
       "profile": {
-        "business": "미국 최대 규모의 금융기관 중 하나로 상업은행, 투자은행, 자산관리, 카드 사업 등 종합 금융서비스를 제공합니다. 전국적인 지점 네트워크와 디지털 뱅킹 플랫폼을 통해 개인 고객 및 기업 고객에게 금융 솔루션을 제공합니다.",
+        "business": "미국 최대 규모의 금융 기관 중 하나로, 상업은행, 투자은행, 자산관리, 카드사업 등 광범위한 금융 서비스를 제공합니다. 개인고객, 기업고객, 금융기관을 대상으로 종합 금융 솔루션을 운영합니다.",
         "sector": "금융/은행",
-        "products": "체크/저축 계좌, 신용카드(BAC 카드), 주택 융자, 자산 관리 서비스",
+        "products": "소비자 은행, 기업 은행, 투자 은행, 자산 관리, 신용카드, 대출 상품",
         "competitors": [
-          "Wells Fargo",
           "JPMorgan Chase",
+          "Wells Fargo",
           "Citigroup"
-        ]
-      }
-    },
-    {
-      "stock_code": "DECK",
-      "name": "DECK",
-      "company_name": "Deckers Brands",
-      "mktcap_usd": 10111.11,
-      "price": 75.75,
-      "per": 10.529,
-      "pbr": 5.6839,
-      "roe_3y_avg": 43.56,
-      "interest_coverage": 713.0277,
-      "buyback_rate_pct": 1.9827,
-      "div_yield": null,
-      "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 0.0,
-      "score": 0.6834,
-      "profile": {
-        "business": "데크(DECK)는 아웃도어 의류, 신발, 액세서리를 생산 및 판매하는 미국 기반 의류 회사입니다. 고급 아웃도어 브랜드로 하이킹, 캠핑 등 야외활동 애호가들을 주요 고객층으로 합니다.",
-        "sector": "소비재 - 의류/아웃도어용품",
-        "products": "Deckers 브랜드 아웃도어 의류, 부츠, 신발",
-        "competitors": [
-          "The North Face (VF Corp)",
-          "Columbia Sportswear",
-          "Patagonia"
-        ]
-      }
-    },
-    {
-      "stock_code": "CASH",
-      "name": "CASH",
-      "company_name": "Pathward Financial, Inc.",
-      "mktcap_usd": 1435.9,
-      "price": 69.2,
-      "per": 8.4861,
-      "pbr": 1.8019,
-      "roe_3y_avg": 20.81,
-      "interest_coverage": null,
-      "buyback_rate_pct": 1.2845,
-      "div_yield": 0.4023,
-      "payout_ratio_pct": 2.51,
-      "pct_above_52w_low_pct": 0.5375,
-      "score": 0.6828,
-      "profile": {
-        "business": "CASH는 미국의 금융 서비스 회사입니다. 현금 관리 및 지급 솔루션을 제공하는 핀테크 기업으로 알려져 있습니다.",
-        "sector": "금융 서비스/핀테크",
-        "products": "현금 관리 솔루션, 지급 플랫폼",
-        "competitors": [
-          "Square",
-          "PayPal",
-          "Stripe"
         ]
       }
     },
@@ -353,8 +266,8 @@
       "stock_code": "ONB",
       "name": "ONB",
       "company_name": "Old National Bank",
-      "mktcap_usd": 8488.1544,
-      "price": 22.44,
+      "mktcap_usd": 8423.8502,
+      "price": 22.27,
       "per": 9.5502,
       "pbr": 1.0263,
       "roe_3y_avg": 11.31,
@@ -362,16 +275,68 @@
       "buyback_rate_pct": 1.1266,
       "div_yield": 3.8277,
       "payout_ratio_pct": 24.83,
-      "pct_above_52w_low_pct": 6.0492,
-      "score": 0.6799,
+      "pct_above_52w_low_pct": 5.2457,
+      "score": 0.6857,
       "profile": {
-        "business": "ONB는 미국의 지역 커뮤니티 은행입니다. 개인 및 중소 기업 고객을 대상으로 예금, 대출, 금융 서비스를 제공합니다.",
+        "business": "ONB는 미국의 지역 커뮤니티 은행입니다. 중소 기업과 개인 고객을 대상으로 예금, 대출, 금융 서비스를 제공하는 소규모 금융기관입니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 신용카드, 금융 자문 서비스",
+        "products": "예금 상품, 대출 상품, 신용카드, 금융 서비스",
         "competitors": [
-          "KeyCorp",
-          "Comerica",
-          "Zions Bancorporation"
+          "TCF Financial",
+          "Pcsb Financial",
+          "Flushing Bank"
+        ]
+      }
+    },
+    {
+      "stock_code": "CASH",
+      "name": "CASH",
+      "company_name": "Pathward Financial, Inc.",
+      "mktcap_usd": 1428.2225,
+      "price": 68.83,
+      "per": 8.4861,
+      "pbr": 1.8019,
+      "roe_3y_avg": 20.81,
+      "interest_coverage": null,
+      "buyback_rate_pct": 1.2845,
+      "div_yield": 0.4023,
+      "payout_ratio_pct": 2.51,
+      "pct_above_52w_low_pct": 0.0,
+      "score": 0.6857,
+      "profile": {
+        "business": "CASH는 캐시 시스템 및 결제 솔루션을 제공하는 기업입니다. 소매점, 금융기관, 엔터프라이즈 고객을 위한 현금 관리 및 자동화 솔루션을 개발하고 판매합니다.",
+        "sector": "금융 기술(FinTech) / 결제 시스템",
+        "products": "현금 자동화 기계, 결제 단말기, 캐시 관리 소프트웨어",
+        "competitors": [
+          "Diebold Nixdorf",
+          "NCR Corporation",
+          "GRGBanking"
+        ]
+      }
+    },
+    {
+      "stock_code": "DECK",
+      "name": "DECK",
+      "company_name": "Deckers Brands",
+      "mktcap_usd": 10467.5016,
+      "price": 78.42,
+      "per": 10.529,
+      "pbr": 5.6839,
+      "roe_3y_avg": 43.56,
+      "interest_coverage": 713.0277,
+      "buyback_rate_pct": 1.9827,
+      "div_yield": null,
+      "payout_ratio_pct": null,
+      "pct_above_52w_low_pct": 3.5248,
+      "score": 0.6789,
+      "profile": {
+        "business": "DECK는 아웃도어 및 액티브라이프스타일 의류, 신발, 액세서리를 설계하고 판매하는 기업입니다. 직접 소유 브랜드와 라이선스 브랜드를 통해 프리미엄 아웃도어 제품을 공급합니다.",
+        "sector": "의류/아웃도어",
+        "products": "Decathlon, Hoka, Altra",
+        "competitors": [
+          "The North Face",
+          "Columbia Sportswear",
+          "Marmot"
         ]
       }
     },
@@ -379,8 +344,8 @@
       "stock_code": "NFLX",
       "name": "NFLX",
       "company_name": "Netflix",
-      "mktcap_usd": 244162.3818,
-      "price": 59.46,
+      "mktcap_usd": 246133.4202,
+      "price": 59.94,
       "per": 16.5222,
       "pbr": 16.0972,
       "roe_3y_avg": 50.41,
@@ -388,16 +353,16 @@
       "buyback_rate_pct": 1.3835,
       "div_yield": null,
       "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 4.8123,
-      "score": 0.6782,
+      "pct_above_52w_low_pct": 5.6584,
+      "score": 0.6779,
       "profile": {
-        "business": "넷플릭스는 스트리밍 방식의 영화, TV 드라마, 다큐멘터리 등 다양한 엔터테인먼트 콘텐츠를 제공하는 글로벌 플랫폼입니다. 구독 기반의 비즈니스 모델로 전 세계 고객들에게 광고 없는 또는 광고 포함 서비스를 제공합니다.",
-        "sector": "미디어/엔터테인먼트",
-        "products": "넷플릭스 스트리밍 서비스, 오리지널 콘텐츠",
+        "business": "Netflix는 구독 기반의 스트리밍 플랫폼으로 영화, 드라마, 다큐멘터리 등 다양한 콘텐츠를 제공합니다. 자체 제작 콘텐츠와 라이선스 콘텐츠를 통해 전 세계 구독자들에게 엔터테인먼트 서비스를 제공하고 있습니다.",
+        "sector": "미디어 및 엔터테인먼트",
+        "products": "Netflix 스트리밍 서비스 (Standard, Premium, Basic 등의 구독 플랜)",
         "competitors": [
           "Disney+",
           "Amazon Prime Video",
-          "Max"
+          "HBO Max"
         ]
       }
     },
@@ -405,8 +370,8 @@
       "stock_code": "C",
       "name": "C",
       "company_name": "Citigroup",
-      "mktcap_usd": 187633.472,
-      "price": 113.36,
+      "mktcap_usd": 186292.76,
+      "price": 112.55,
       "per": 9.9199,
       "pbr": 0.9835,
       "roe_3y_avg": 9.15,
@@ -414,12 +379,12 @@
       "buyback_rate_pct": 2.9538,
       "div_yield": 4.6871,
       "payout_ratio_pct": 28.65,
-      "pct_above_52w_low_pct": 7.4502,
-      "score": 0.6745,
+      "pct_above_52w_low_pct": 6.6825,
+      "score": 0.6779,
       "profile": {
-        "business": "씨티그룹은 글로벌 금융 서비스를 제공하는 대형 상업은행입니다. 투자은행, 개인금융, 자산관리 등 다양한 금융 서비스를 전개하고 있습니다.",
+        "business": "Citigroup(씨티그룹)은 미국의 대형 금융지주회사로 소비자금융, 기업금융, 투자은행 등 종합적인 금융서비스를 제공합니다. 전 세계 주요 금융시장에서 광범위한 금융상품과 서비스를 운영하고 있습니다.",
         "sector": "금융/은행",
-        "products": "예금, 대출, 투자은행, 자산관리, 신용카드, 보험 상품",
+        "products": "신용카드, 대출, 예금, 투자상품, 자산관리, 기업금융, 투자은행 서비스",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
@@ -431,8 +396,8 @@
       "stock_code": "BKU",
       "name": "BKU",
       "company_name": "BankUnited, Inc.",
-      "mktcap_usd": 2833.5703,
-      "price": 40.37,
+      "mktcap_usd": 2813.2152,
+      "price": 40.08,
       "per": 10.7222,
       "pbr": 1.0967,
       "roe_3y_avg": 9.21,
@@ -440,12 +405,12 @@
       "buyback_rate_pct": 2.8915,
       "div_yield": 4.0571,
       "payout_ratio_pct": 34.67,
-      "pct_above_52w_low_pct": 1.5853,
-      "score": 0.674,
+      "pct_above_52w_low_pct": 0.8556,
+      "score": 0.6775,
       "profile": {
-        "business": "BKU는 미국의 소형 은행 지주회사입니다. 지역사회 기반의 금융서비스를 제공하며, 대출 및 예금 상품을 중심으로 운영합니다.",
+        "business": "BKU는 미국의 금융기관으로, 주로 은행 및 금융 서비스를 제공합니다. 지역 기반의 커뮤니티 뱅킹 서비스를 중심으로 운영되고 있습니다.",
         "sector": "금융/은행",
-        "products": "예금, 대출, 금융서비스",
+        "products": "예금 상품, 대출 상품, 금융 서비스",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
@@ -454,37 +419,11 @@
       }
     },
     {
-      "stock_code": "FICO",
-      "name": "FICO",
-      "company_name": "Fair Isaac",
-      "mktcap_usd": 13912.776,
-      "price": 644.11,
-      "per": 17.3172,
-      "pbr": 37.2683,
-      "roe_3y_avg": 145.71,
-      "interest_coverage": 5.926,
-      "buyback_rate_pct": 0.0,
-      "div_yield": null,
-      "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 8.7161,
-      "score": 0.6722,
-      "profile": {
-        "business": "FICO는 신용평가 및 분석 소프트웨어를 제공하는 기업입니다. 금융기관과 기업들이 신용리스크를 평가하고 고객을 분석하는 데 필요한 AI 기반 솔루션을 개발합니다.",
-        "sector": "정보기술(소프트웨어/서비스)",
-        "products": "FICO Score, Falcon(부정거래 탐지), FICO Analytics",
-        "competitors": [
-          "Equifax",
-          "TransUnion",
-          "Experian"
-        ]
-      }
-    },
-    {
       "stock_code": "OZK",
       "name": "OZK",
       "company_name": "Bank OZK",
-      "mktcap_usd": 4938.704,
-      "price": 45.56,
+      "mktcap_usd": 4906.184,
+      "price": 45.26,
       "per": 7.8528,
       "pbr": 0.8516,
       "roe_3y_avg": 10.93,
@@ -492,16 +431,16 @@
       "buyback_rate_pct": 0.8869,
       "div_yield": 3.568,
       "payout_ratio_pct": 32.85,
-      "pct_above_52w_low_pct": 4.977,
-      "score": 0.672,
+      "pct_above_52w_low_pct": 4.2857,
+      "score": 0.6769,
       "profile": {
-        "business": "OZK(Ozark Bancshares)는 미국 중남부 지역을 중심으로 커뮤니티 은행 서비스를 제공하는 금융기관입니다. 대출, 예금, 금융 상품 등 전통적인 은행 업무를 주요 사업으로 영위하고 있습니다.",
-        "sector": "금융/은행",
+        "business": "OZK(Ozark Bancshares)는 미국의 지역 커뮤니티 은행으로, 대출, 예금, 금융 서비스를 제공합니다. 주로 중소기업 및 개인고객을 대상으로 한 종합금융 서비스를 운영합니다.",
+        "sector": "금융/은행업",
         "products": "상업대출, 소비자대출, 예금상품, 금융서비스",
         "competitors": [
           "Arvest Bank",
-          "BOK Financial",
-          "Cullen/Frost Bankers"
+          "First National Bank",
+          "BOK Financial"
         ]
       }
     },
@@ -509,8 +448,8 @@
       "stock_code": "COLB",
       "name": "COLB",
       "company_name": "Columbia Banking System",
-      "mktcap_usd": 7507.8861,
-      "price": 27.17,
+      "mktcap_usd": 7460.91,
+      "price": 27.0,
       "per": 9.7919,
       "pbr": 1.0664,
       "roe_3y_avg": 11.08,
@@ -518,42 +457,42 @@
       "buyback_rate_pct": 2.2947,
       "div_yield": 6.5484,
       "payout_ratio_pct": 50.9,
-      "pct_above_52w_low_pct": 3.9403,
-      "score": 0.6714,
+      "pct_above_52w_low_pct": 3.29,
+      "score": 0.6756,
       "profile": {
-        "business": "COLB는 Columbia Banking System의 약자로, 미국 태평양 북서부를 중심으로 금융 서비스를 제공하는 지역 은행 지주회사입니다. 상업 및 소비자 금융, 자산 관리 등 다양한 은행 서비스를 운영하고 있습니다.",
+        "business": "콜롬비아 뱅킹 시스템(Columbia Banking System)은 미국 태평양 북서부 지역을 중심으로 커뮤니티 은행 서비스를 제공하는 금융 회사입니다. 소매 및 상업 은행 업무, 대출, 예금 상품 등을 주요 사업으로 영위하고 있습니다.",
         "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 예금상품, 자산관리 서비스",
+        "products": "상업대출, 소비자대출, 예금상품, 투자서비스",
         "competitors": [
-          "Umpqua Holdings",
-          "Banner Corporation",
-          "Zions Bancorporation"
+          "Wells Fargo",
+          "U.S. Bancorp",
+          "JPMorgan Chase"
         ]
       }
     },
     {
-      "stock_code": "LOPE",
-      "name": "LOPE",
-      "company_name": "Grand Canyon Education",
-      "mktcap_usd": 2921.1435,
-      "price": 112.05,
-      "per": 11.9316,
-      "pbr": 6.2274,
-      "roe_3y_avg": 36.47,
-      "interest_coverage": 215.6364,
-      "buyback_rate_pct": 1.6598,
-      "div_yield": null,
-      "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 3.6253,
-      "score": 0.67,
+      "stock_code": "MTB",
+      "name": "MTB",
+      "company_name": "M&T Bank",
+      "mktcap_usd": 28818.1663,
+      "price": 200.53,
+      "per": 10.1455,
+      "pbr": 1.0614,
+      "roe_3y_avg": 10.65,
+      "interest_coverage": null,
+      "buyback_rate_pct": 0.8418,
+      "div_yield": 4.1395,
+      "payout_ratio_pct": 34.75,
+      "pct_above_52w_low_pct": 2.1861,
+      "score": 0.6747,
       "profile": {
-        "business": "Grand Canyon Education Inc.(LOPE)는 미국의 고등교육 서비스 회사로, 대학 및 고등교육기관에 운영 및 마케팅 서비스를 제공합니다. 학생 모집, 등록 관리, 기술 지원 등 교육기관의 운영을 돕는 B2B 사업을 영위합니다.",
-        "sector": "교육 서비스 / EdTech",
-        "products": "고등교육 기관 운영 서비스, 학생 모집 및 등록 관리 솔루션",
+        "business": "MTB는 미국의 지역 금융 기관으로, 주로 은행 및 금융 서비스를 제공합니다. 개인 고객과 기업 고객을 대상으로 대출, 예금, 투자 상품 등 종합적인 금융 서비스를 운영합니다.",
+        "sector": "금융/은행업",
+        "products": "상업대출, 소비자대출, 예금상품, 투자 및 자산관리",
         "competitors": [
-          "2U Inc.",
-          "Coursera",
-          "ECSI"
+          "JPMorgan Chase",
+          "Bank of America",
+          "Wells Fargo"
         ]
       }
     },
@@ -561,8 +500,8 @@
       "stock_code": "BOH",
       "name": "BOH",
       "company_name": "Bank of Hawaii",
-      "mktcap_usd": 2436.5094,
-      "price": 62.14,
+      "mktcap_usd": 2419.257,
+      "price": 61.7,
       "per": 10.6509,
       "pbr": 1.4694,
       "roe_3y_avg": 13.31,
@@ -571,93 +510,41 @@
       "div_yield": 5.0063,
       "payout_ratio_pct": 54.14,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.6697,
+      "score": 0.6735,
       "profile": {
-        "business": "BOH는 하와이를 중심으로 금융서비스를 제공하는 지역 은행입니다. 개인 및 기업 고객을 대상으로 예금, 대출, 투자 서비스를 운영하고 있습니다.",
+        "business": "BOH는 하와이를 중심으로 한 태평양 지역에서 금융 서비스를 제공하는 지역 금융기관입니다. 은행 및 금융 상품을 통해 개인 및 기업 고객에게 종합적인 금융 솔루션을 제공합니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 투자 서비스, 자산관리",
+        "products": "예금, 대출, 투자 금융 상품",
         "competitors": [
           "First Hawaiian Bank",
           "American Savings Bank",
-          "PNC Bank"
+          "Central Pacific Bank"
         ]
       }
     },
     {
-      "stock_code": "FNB",
-      "name": "FNB",
-      "company_name": "FNB Corporation",
-      "mktcap_usd": 5609.9316,
-      "price": 15.99,
-      "per": 10.1438,
-      "pbr": 0.9061,
-      "roe_3y_avg": 8.92,
-      "interest_coverage": null,
-      "buyback_rate_pct": 0.7693,
-      "div_yield": 4.0782,
-      "payout_ratio_pct": 29.49,
-      "pct_above_52w_low_pct": 1.0107,
-      "score": 0.6689,
-      "profile": {
-        "business": "FNB는 미국의 지역 커뮤니티 은행으로, 개인고객과 중소기업에 대한 전통적인 은행 서비스를 제공합니다. 예금, 대출, 모기지 등 다양한 금융 상품을 취급하고 있습니다.",
-        "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 모기지, 신용카드",
-        "competitors": [
-          "PNC Financial Services",
-          "M&T Bank",
-          "Truist Financial"
-        ]
-      }
-    },
-    {
-      "stock_code": "MCY",
-      "name": "MCY",
-      "company_name": "Mercury General",
-      "mktcap_usd": 4325.959,
-      "price": 78.1,
-      "per": 7.2167,
-      "pbr": 2.1553,
-      "roe_3y_avg": 24.15,
-      "interest_coverage": 24.1859,
+      "stock_code": "FICO",
+      "name": "FICO",
+      "company_name": "Fair Isaac",
+      "mktcap_usd": 13892.472,
+      "price": 643.17,
+      "per": 17.3172,
+      "pbr": 37.2683,
+      "roe_3y_avg": 145.71,
+      "interest_coverage": 5.926,
       "buyback_rate_pct": 0.0,
-      "div_yield": 3.4445,
-      "payout_ratio_pct": 7.51,
-      "pct_above_52w_low_pct": 1.5737,
-      "score": 0.6667,
+      "div_yield": null,
+      "payout_ratio_pct": null,
+      "pct_above_52w_low_pct": 8.5574,
+      "score": 0.6729,
       "profile": {
-        "business": "MCY는 미국의 모터사이클 및 관련 오토바이 제품을 제조 및 판매하는 회사입니다. 오토바이, 부품, 액세서리 등을 생산하여 북미 및 국제 시장에 공급합니다.",
-        "sector": "자동차/오토바이 제조업",
-        "products": "모터사이클, 오토바이 부품, 액세서리",
+        "business": "FICO는 신용평가와 데이터 분석 소프트웨어를 제공하는 기업입니다. 금융기관, 보험사, 소매업체 등을 대상으로 고객 위험 평가 및 의사결정 솔루션을 제공합니다.",
+        "sector": "소프트웨어 및 IT 서비스",
+        "products": "FICO Score, Falcon(부정거래 탐지), Xpress(분석 플랫폼)",
         "competitors": [
-          "Harley-Davidson",
-          "Honda",
-          "Yamaha"
-        ]
-      }
-    },
-    {
-      "stock_code": "FHB",
-      "name": "FHB",
-      "company_name": "First Hawaiian, Inc.",
-      "mktcap_usd": 2716.506,
-      "price": 22.325,
-      "per": 10.4803,
-      "pbr": 1.1303,
-      "roe_3y_avg": 9.83,
-      "interest_coverage": null,
-      "buyback_rate_pct": 0.0,
-      "div_yield": 5.445,
-      "payout_ratio_pct": 46.77,
-      "pct_above_52w_low_pct": 0.4274,
-      "score": 0.6667,
-      "profile": {
-        "business": "FHB는 미국의 지역 커뮤니티 은행으로, 개인 고객과 소규모 기업을 대상으로 예금, 대출, 금융 서비스를 제공합니다. 주로 지정된 지역에서 전통적인 뱅킹 서비스에 집중하고 있습니다.",
-        "sector": "금융/은행",
-        "products": "예금 상품, 주택담보대출, 사업자대출, 개인신용대출",
-        "competitors": [
-          "JPMorgan Chase",
-          "Bank of America",
-          "Citizens Bank"
+          "Equifax",
+          "Experian",
+          "TransUnion"
         ]
       }
     },
@@ -665,8 +552,8 @@
       "stock_code": "IBOC",
       "name": "IBOC",
       "company_name": "Intl Bancshares Corp",
-      "mktcap_usd": 3822.8193,
-      "price": 61.47,
+      "mktcap_usd": 3766.8483,
+      "price": 60.57,
       "per": 9.8233,
       "pbr": 1.2702,
       "roe_3y_avg": 12.67,
@@ -674,42 +561,16 @@
       "buyback_rate_pct": -0.0161,
       "div_yield": 2.7644,
       "payout_ratio_pct": 28.01,
-      "pct_above_52w_low_pct": 0.2119,
-      "score": 0.666,
+      "pct_above_52w_low_pct": 0.0,
+      "score": 0.6728,
       "profile": {
-        "business": "IBOC(Installed Building Products)는 건설 및 에너지 효율 개선 솔루션 제공 업체입니다. 단열재, 방음재 등 건축용 단열 제품을 제조 및 유통하며, 주거용 및 상업용 건물의 에너지 효율성 향상을 지원합니다.",
-        "sector": "건설재료/건물용품",
-        "products": "단열재, 방음재, 에너지 효율 개선 제품",
-        "competitors": [
-          "Owens Corning",
-          "Rockwool International",
-          "Huntsman Corporation"
-        ]
-      }
-    },
-    {
-      "stock_code": "MTB",
-      "name": "MTB",
-      "company_name": "M&T Bank",
-      "mktcap_usd": 29243.5479,
-      "price": 203.49,
-      "per": 10.1455,
-      "pbr": 1.0614,
-      "roe_3y_avg": 10.65,
-      "interest_coverage": null,
-      "buyback_rate_pct": 0.8418,
-      "div_yield": 4.1395,
-      "payout_ratio_pct": 34.75,
-      "pct_above_52w_low_pct": 3.6945,
-      "score": 0.666,
-      "profile": {
-        "business": "MTB는 미국의 지역 은행 및 금융서비스 회사입니다. 대출, 예금, 자산관리 등의 전통적인 은행 업무를 주요 사업으로 영위하고 있습니다.",
+        "business": "IBOC(International Bancorp Company)는 텍사스 지역을 중심으로 한 커뮤니티 은행 역할을 하는 금융기관입니다. 개인 및 소상공인 고객들을 대상으로 예금, 대출, 금융 서비스를 제공하고 있습니다.",
         "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 예금 상품, 자산관리 서비스",
+        "products": "예금 상품, 대출 상품, 신용카드, 금융 서비스",
         "competitors": [
-          "KeyCorp",
-          "Comerica",
-          "Zions Bancorporation"
+          "Cullen/Frost Bankers",
+          "Independent Bank Group",
+          "BBCW"
         ]
       }
     },
@@ -717,8 +578,8 @@
       "stock_code": "KEY",
       "name": "KEY",
       "company_name": "KeyCorp",
-      "mktcap_usd": 20391.1286,
-      "price": 19.27,
+      "mktcap_usd": 20084.2564,
+      "price": 18.98,
       "per": 10.1314,
       "pbr": 1.0997,
       "roe_3y_avg": 10.88,
@@ -726,12 +587,12 @@
       "buyback_rate_pct": 1.2929,
       "div_yield": 6.8106,
       "payout_ratio_pct": 48.63,
-      "pct_above_52w_low_pct": 1.9577,
-      "score": 0.6653,
+      "pct_above_52w_low_pct": 0.4233,
+      "score": 0.6725,
       "profile": {
-        "business": "KEY는 미국의 대형 지역 은행으로 상업 및 소비자 금융 서비스를 제공합니다. 대출, 예금, 자산 관리, 기업 금융 등 다양한 금융 상품을 취급하고 있습니다.",
+        "business": "KEY는 미국의 주요 지역 은행으로 상업 및 소비자 금융 서비스를 제공합니다. 대출, 예금, 투자 상품 등 전통적인 은행 업무를 주요 사업으로 영위하고 있습니다.",
         "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 예금상품, 자산관리, 기업금융",
+        "products": "상업대출, 소비자대출, 예금상품, 투자 및 자산관리 서비스",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
@@ -740,11 +601,141 @@
       }
     },
     {
+      "stock_code": "FNB",
+      "name": "FNB",
+      "company_name": "FNB Corporation",
+      "mktcap_usd": 5585.3728,
+      "price": 15.92,
+      "per": 10.1438,
+      "pbr": 0.9061,
+      "roe_3y_avg": 8.92,
+      "interest_coverage": null,
+      "buyback_rate_pct": 0.7693,
+      "div_yield": 4.0782,
+      "payout_ratio_pct": 29.49,
+      "pct_above_52w_low_pct": 0.5685,
+      "score": 0.6724,
+      "profile": {
+        "business": "FNB(First National BancShares)는 미국의 지역 은행 지주회사로, 커뮤니티 기반의 금융 서비스를 제공합니다. 대출, 예금, 투자 관련 금융 상품을 주요 사업으로 영위하고 있습니다.",
+        "sector": "금융/은행",
+        "products": "예금 상품, 대출 상품, 투자 서비스, 개인 및 기업 금융 서비스",
+        "competitors": [
+          "KeyCorp",
+          "Regions Financial",
+          "Citizens Financial Group"
+        ]
+      }
+    },
+    {
+      "stock_code": "LOPE",
+      "name": "LOPE",
+      "company_name": "Grand Canyon Education",
+      "mktcap_usd": 2904.4587,
+      "price": 111.41,
+      "per": 11.9316,
+      "pbr": 6.2274,
+      "roe_3y_avg": 36.47,
+      "interest_coverage": 215.6364,
+      "buyback_rate_pct": 1.6598,
+      "div_yield": null,
+      "payout_ratio_pct": null,
+      "pct_above_52w_low_pct": 3.0334,
+      "score": 0.6709,
+      "profile": {
+        "business": "Grand Canyon Education Inc.(LOPE)는 미국의 고등교육 서비스 회사로, 대학 및 교육기관에 마케팅, 모집, 입학 관리 등의 서비스를 제공합니다. 온라인 및 캠퍼스 기반 프로그램의 학생 모집과 운영 지원을 통해 교육기관의 성장을 돕습니다.",
+        "sector": "교육 서비스",
+        "products": "학생 모집 서비스, 마케팅 솔루션, 입학 관리 플랫폼",
+        "competitors": [
+          "2U Inc.",
+          "Coursera Inc.",
+          "Chegg Inc."
+        ]
+      }
+    },
+    {
+      "stock_code": "FHB",
+      "name": "FHB",
+      "company_name": "First Hawaiian, Inc.",
+      "mktcap_usd": 2701.296,
+      "price": 22.2,
+      "per": 10.4803,
+      "pbr": 1.1303,
+      "roe_3y_avg": 9.83,
+      "interest_coverage": null,
+      "buyback_rate_pct": 0.0,
+      "div_yield": 5.445,
+      "payout_ratio_pct": 46.77,
+      "pct_above_52w_low_pct": 0.0,
+      "score": 0.6704,
+      "profile": {
+        "business": "FHB는 미국의 지역 커뮤니티 은행입니다. 개인 및 소규모 기업을 대상으로 예금, 대출, 금융 서비스를 제공합니다.",
+        "sector": "금융/은행",
+        "products": "예금 상품, 주택담보대출, 사업대출, 금융 서비스",
+        "competitors": [
+          "Wells Fargo",
+          "PNC Financial Services",
+          "KeyCorp"
+        ]
+      }
+    },
+    {
+      "stock_code": "AUB",
+      "name": "AUB",
+      "company_name": "Atlantic Union Bankshares, Corp.",
+      "mktcap_usd": 4838.5025,
+      "price": 34.45,
+      "per": 9.8432,
+      "pbr": 1.0049,
+      "roe_3y_avg": 10.5,
+      "interest_coverage": null,
+      "buyback_rate_pct": 1.0358,
+      "div_yield": 4.0558,
+      "payout_ratio_pct": 42.0,
+      "pct_above_52w_low_pct": 1.8929,
+      "score": 0.6682,
+      "profile": {
+        "business": "Auburn National Bancorporation은 미국 인디애나주 오번을 기반으로 하는 지역 커뮤니티 은행입니다. 개인 및 중소 기업 고객을 대상으로 예금, 대출, 투자 서비스 등 전통적인 뱅킹 서비스를 제공합니다.",
+        "sector": "금융/은행",
+        "products": "예금 상품, 대출 상품, 투자 서비스",
+        "competitors": [
+          "Fifth Third Bancorp",
+          "KeyCorp",
+          "Zions Bancorporation"
+        ]
+      }
+    },
+    {
+      "stock_code": "RF",
+      "name": "RF",
+      "company_name": "Regions Financial Corporation",
+      "mktcap_usd": 21913.0,
+      "price": 25.78,
+      "per": 10.3423,
+      "pbr": 1.2479,
+      "roe_3y_avg": 12.32,
+      "interest_coverage": null,
+      "buyback_rate_pct": 0.3961,
+      "div_yield": 5.9813,
+      "payout_ratio_pct": 44.76,
+      "pct_above_52w_low_pct": 3.12,
+      "score": 0.6672,
+      "profile": {
+        "business": "RF는 미국의 지역 은행으로 상업 및 소비자 금융 서비스를 제공합니다. 대출, 예금, 투자 상품 등 전통적인 은행 업무를 중심으로 운영하고 있습니다.",
+        "sector": "금융/은행",
+        "products": "상업대출, 소비자대출, 예금, 투자상품, 자산관리 서비스",
+        "competitors": [
+          "KeyCorp",
+          "Regions Financial",
+          "Truist Financial"
+        ]
+      }
+    },
+    {
       "stock_code": "FBK",
       "name": "FBK",
       "company_name": "FB Financial Corp.",
-      "mktcap_usd": 2386.4688,
-      "price": 48.27,
+      "mktcap_usd": 2367.1872,
+      "price": 47.88,
       "per": 10.9738,
       "pbr": 1.5313,
       "roe_3y_avg": 11.98,
@@ -753,145 +744,93 @@
       "div_yield": 1.8083,
       "payout_ratio_pct": 21.37,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.6626,
+      "score": 0.6657,
       "profile": {
-        "business": "FBK는 미국의 금융 서비스 회사입니다. 일반적으로 은행 또는 금융기관으로 분류되며, 금융 중개 업무를 주요 사업으로 영위합니다.",
-        "sector": "금융/은행",
-        "products": "금융 서비스",
+        "business": "FBK(Farfetch)는 럭셔리 패션 제품을 판매하는 온라인 마켓플레이스입니다. 세계적인 디자이너 부티크와 럭셔리 브랜드의 제품을 큐레이션하여 고객에게 제공합니다.",
+        "sector": "Consumer Discretionary / E-commerce Fashion",
+        "products": "럭셔리 의류, 신발, 액세서리, 핸드백",
         "competitors": [
-          "JPM",
-          "BAC",
-          "WFC"
+          "Lvmh",
+          "Richemont",
+          "Farfetch"
         ]
       }
     },
     {
-      "stock_code": "FSLR",
-      "name": "FSLR",
-      "company_name": "First Solar",
-      "mktcap_usd": 15588.8992,
-      "price": 145.04,
-      "per": 8.7191,
-      "pbr": 2.939,
-      "roe_3y_avg": 18.33,
-      "interest_coverage": 1686.4083,
-      "buyback_rate_pct": -0.0279,
+      "stock_code": "AX",
+      "name": "AX",
+      "company_name": "Axos Financial, Inc.",
+      "mktcap_usd": 4631.7552,
+      "price": 81.66,
+      "per": 9.736,
+      "pbr": 1.7496,
+      "roe_3y_avg": 16.31,
+      "interest_coverage": null,
+      "buyback_rate_pct": 0.2813,
       "div_yield": null,
       "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 5.4146,
-      "score": 0.662,
-      "profile": {
-        "business": "태양광 패널 및 태양광 발전 시스템을 제조 및 판매하는 재생에너지 기업입니다. 주로 대규모 유틸리티급 태양광 프로젝트용 고효율 태양광 모듈을 생산합니다.",
-        "sector": "재생에너지/태양광",
-        "products": "고효율 태양광 모듈(Maxeon 브랜드)",
-        "competitors": [
-          "JinkoSolar",
-          "JA Solar",
-          "Canadian Solar"
-        ]
-      }
-    },
-    {
-      "stock_code": "GRBK",
-      "name": "GRBK",
-      "company_name": "Green Brick Partners, Inc.",
-      "mktcap_usd": 2278.491,
-      "price": 53.7,
-      "per": 9.1685,
-      "pbr": 1.4684,
-      "roe_3y_avg": 14.04,
-      "interest_coverage": 124.5445,
-      "buyback_rate_pct": 1.3485,
-      "div_yield": null,
-      "payout_ratio_pct": 1.05,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.6617,
+      "score": 0.6656,
       "profile": {
-        "business": "Green Brick Partners는 미국 주택 건설 및 부동산 개발을 주력으로 하는 주택 건설업체입니다. 텍사스, 애리조나, 조지아 등 주요 주(州)에서 단독주택 및 멀티패밀리 주택을 건설 및 판매하고 있습니다.",
-        "sector": "주택건설/부동산개발",
-        "products": "단독주택(Single-Family Homes), 멀티패밀리 주택(Multi-Family Homes)",
+        "business": "액시스 캐피탈 홀딩스는 보험 및 재보험 사업을 주력으로 하는 금융회사입니다. 재산보험, 배상책임보험, 특수보험 등 다양한 보험 상품을 제공합니다.",
+        "sector": "금융/보험",
+        "products": "재산보험, 배상책임보험, 특수보험, 재보험",
         "competitors": [
-          "D.R. Horton",
-          "Lennar Corporation",
-          "PulteGroup"
+          "Berkshire Hathaway",
+          "Allstate Corporation",
+          "Hartford Financial Services"
         ]
       }
     },
     {
-      "stock_code": "RF",
-      "name": "RF",
-      "company_name": "Regions Financial Corporation",
-      "mktcap_usd": 22159.5,
-      "price": 26.07,
-      "per": 10.3423,
-      "pbr": 1.2479,
-      "roe_3y_avg": 12.32,
+      "stock_code": "MCY",
+      "name": "MCY",
+      "company_name": "Mercury General",
+      "mktcap_usd": 4379.6873,
+      "price": 79.07,
+      "per": 7.2167,
+      "pbr": 2.1553,
+      "roe_3y_avg": 24.15,
+      "interest_coverage": 24.1859,
+      "buyback_rate_pct": 0.0,
+      "div_yield": 3.4445,
+      "payout_ratio_pct": 7.51,
+      "pct_above_52w_low_pct": 2.8352,
+      "score": 0.664,
+      "profile": {
+        "business": "MCY는 미국의 주요 모터사이클 및 관련 제품 제조업체입니다. 모터사이클, 엔진, 부품 및 관련 액세서리를 생산 및 판매하고 있습니다.",
+        "sector": "자동차/모터사이클 제조업",
+        "products": "모터사이클, 엔진, 모터사이클 부품 및 액세서리",
+        "competitors": [
+          "HMC",
+          "HDI",
+          "VROOM"
+        ]
+      }
+    },
+    {
+      "stock_code": "FIBK",
+      "name": "FIBK",
+      "company_name": "First Interstate BancSystem, Inc.",
+      "mktcap_usd": 3124.5032,
+      "price": 33.41,
+      "per": 10.7272,
+      "pbr": 1.0328,
+      "roe_3y_avg": 9.49,
       "interest_coverage": null,
-      "buyback_rate_pct": 0.3961,
-      "div_yield": 5.9813,
-      "payout_ratio_pct": 44.76,
-      "pct_above_52w_low_pct": 4.28,
-      "score": 0.6604,
+      "buyback_rate_pct": 2.1245,
+      "div_yield": 7.7558,
+      "payout_ratio_pct": 58.71,
+      "pct_above_52w_low_pct": 4.3085,
+      "score": 0.6624,
       "profile": {
-        "business": "RF는 미국의 지역 금융기관으로, 상업은행 및 금융서비스를 제공합니다. 대출, 예금, 자산관리 등 전통적인 뱅킹 서비스를 중심으로 운영하고 있습니다.",
-        "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 예금상품, 자산관리, 보험상품",
+        "business": "FIBK는 커뮤니티 은행으로 개인 및 중소기업 고객을 대상으로 예금, 대출, 금융 서비스를 제공합니다. 지역 기반의 릴리테일 뱅킹 서비스에 중점을 두고 있습니다.",
+        "sector": "금융/은행업",
+        "products": "예금 상품, 대출 상품, 예탁 서비스, 신탁 서비스",
         "competitors": [
-          "Wells Fargo",
-          "PNC Financial",
-          "Truist Financial"
-        ]
-      }
-    },
-    {
-      "stock_code": "SFM",
-      "name": "SFM",
-      "company_name": "Sprouts Farmers Market",
-      "mktcap_usd": 4723.0983,
-      "price": 51.21,
-      "per": 8.9012,
-      "pbr": 5.599,
-      "roe_3y_avg": 34.84,
-      "interest_coverage": 53.9564,
-      "buyback_rate_pct": 1.0938,
-      "div_yield": null,
-      "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 6.6875,
-      "score": 0.6602,
-      "profile": {
-        "business": "SFM(Sprouts Farmers Market)은 건강식품과 자연식품을 중심으로 하는 소매 슈퍼마켓 체인입니다. 미국 전역에 수백 개의 매장을 운영하며 유기농, 자연식품, 건강보조식품 등을 판매하고 있습니다.",
-        "sector": "소비재 - 식품/소매",
-        "products": "유기농 식품, 자연식품, 건강보조식품, 비타민, 천연 미용제품",
-        "competitors": [
-          "Whole Foods Market",
-          "Natural Grocers",
-          "Amazon Fresh"
-        ]
-      }
-    },
-    {
-      "stock_code": "AUB",
-      "name": "AUB",
-      "company_name": "Atlantic Union Bankshares, Corp.",
-      "mktcap_usd": 4905.9185,
-      "price": 34.93,
-      "per": 9.8432,
-      "pbr": 1.0049,
-      "roe_3y_avg": 10.5,
-      "interest_coverage": null,
-      "buyback_rate_pct": 1.0358,
-      "div_yield": 4.0558,
-      "payout_ratio_pct": 42.0,
-      "pct_above_52w_low_pct": 3.3126,
-      "score": 0.6601,
-      "profile": {
-        "business": "Auburn National Bancorp은 미국 인디애나주 오번을 중심으로 한 지역 커뮤니티 은행입니다. 개인 및 기업 고객을 대상으로 예금, 대출, 금융 서비스를 제공합니다.",
-        "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 자산관리 서비스",
-        "competitors": [
-          "First Financial Bancorp",
-          "German American Bancorp",
-          "계절 커뮤니티 은행"
+          "JPMorgan Chase",
+          "Bank of America",
+          "Wells Fargo"
         ]
       }
     },
@@ -899,8 +838,8 @@
       "stock_code": "HBAN",
       "name": "HBAN",
       "company_name": "Huntington Bancshares",
-      "mktcap_usd": 28275.9217,
-      "price": 14.03,
+      "mktcap_usd": 28255.7678,
+      "price": 14.02,
       "per": 11.9426,
       "pbr": 1.1225,
       "roe_3y_avg": 8.19,
@@ -909,119 +848,42 @@
       "div_yield": 5.6985,
       "payout_ratio_pct": 50.44,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.6597,
+      "score": 0.6622,
       "profile": {
-        "business": "미국 중서부에 본거지를 둔 지역 금융기관입니다. 은행 및 금융 서비스를 주요 사업으로 하며, 개인 및 기업 고객을 대상으로 대출, 예금, 투자 서비스 등을 제공합니다.",
-        "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 예금상품, 투자 및 자산관리 서비스",
+        "business": "미국 중서부 지역을 중심으로 영업하는 지역 은행 지주회사입니다. 상업금융, 소비자금융, 투자서비스 등 종합금융 서비스를 제공합니다.",
+        "sector": "금융/은행업",
+        "products": "예금, 대출, 모기지, 투자상품, 자산관리 서비스",
         "competitors": [
           "KeyCorp",
-          "Fifth Third Bancorp",
+          "Comerica",
           "Huntington Bancshares"
         ]
       }
     },
     {
-      "stock_code": "MLI",
-      "name": "MLI",
-      "company_name": "Mueller Industries",
-      "mktcap_usd": 11373.6746,
-      "price": 52.18,
-      "per": 13.5668,
-      "pbr": 4.0709,
-      "roe_3y_avg": 25.39,
-      "interest_coverage": 87.6351,
-      "buyback_rate_pct": 1.4513,
-      "div_yield": 1.4549,
-      "payout_ratio_pct": 16.35,
-      "pct_above_52w_low_pct": 4.674,
-      "score": 0.6592,
-      "profile": {
-        "business": "MLI는 무렐로(Murello)라는 브랜드명으로 알려진 뮬린(Mulin Industries)의 계열사입니다. 고급 가죽 제품과 럭셔리 액세서리를 제조 및 판매하는 회사로, 프리미엄 시장에 중점을 두고 있습니다.",
-        "sector": "소비재/럭셔리 상품",
-        "products": "고급 가죽 제품, 핸드백, 지갑, 벨트 등 럭셔리 액세서리",
-        "competitors": [
-          "Coach",
-          "LVMH",
-          "Capri Holdings"
-        ]
-      }
-    },
-    {
-      "stock_code": "AX",
-      "name": "AX",
-      "company_name": "Axos Financial, Inc.",
-      "mktcap_usd": 4706.6256,
-      "price": 82.98,
-      "per": 9.736,
-      "pbr": 1.7496,
-      "roe_3y_avg": 16.31,
-      "interest_coverage": null,
-      "buyback_rate_pct": 0.2813,
+      "stock_code": "FSLR",
+      "name": "FSLR",
+      "company_name": "First Solar",
+      "mktcap_usd": 15726.4736,
+      "price": 146.32,
+      "per": 8.7191,
+      "pbr": 2.939,
+      "roe_3y_avg": 18.33,
+      "interest_coverage": 1686.4083,
+      "buyback_rate_pct": -0.0279,
       "div_yield": null,
       "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 1.4674,
-      "score": 0.6588,
+      "pct_above_52w_low_pct": 6.3449,
+      "score": 0.6622,
       "profile": {
-        "business": "액시스 캐피탈 홀딩스(Axis Capital Holdings)는 보험 및 재보험 상품을 제공하는 금융회사입니다. 재산보험, 해상보험, 항공보험 등 다양한 보험 상품을 취급하고 있습니다.",
-        "sector": "금융/보험",
-        "products": "재산보험, 해상보험, 항공보험, 재보험",
+        "business": "태양광 패널 및 태양에너지 솔루션 제조업체입니다. 주로 박막 태양광(Thin-Film) 기술을 기반으로 태양광 모듈을 생산하고 판매합니다.",
+        "sector": "재생에너지/청정에너지",
+        "products": "CdTe 박막 태양광 모듈, 태양광 시스템",
         "competitors": [
-          "Arch Capital Group",
-          "XL Capital",
-          "Everest Re"
-        ]
-      }
-    },
-    {
-      "stock_code": "FIBK",
-      "name": "FIBK",
-      "company_name": "First Interstate BancSystem, Inc.",
-      "mktcap_usd": 3155.3648,
-      "price": 33.74,
-      "per": 10.7272,
-      "pbr": 1.0328,
-      "roe_3y_avg": 9.49,
-      "interest_coverage": null,
-      "buyback_rate_pct": 2.1245,
-      "div_yield": 7.7558,
-      "payout_ratio_pct": 58.71,
-      "pct_above_52w_low_pct": 5.3388,
-      "score": 0.6562,
-      "profile": {
-        "business": "FIBK는 Flushing Bank의 약자로, 뉴욕 플러싱 지역 기반의 지역 커뮤니티 은행입니다. 소비자 및 중소기업 대상의 예금, 대출, 금융 서비스를 제공합니다.",
-        "sector": "금융/은행",
-        "products": "예금, 대출, 모기지, 소비자 금융",
-        "competitors": [
-          "KeyCorp",
-          "M&T Bank",
-          "Flushing Financial Corporation"
-        ]
-      }
-    },
-    {
-      "stock_code": "BKNG",
-      "name": "BKNG",
-      "company_name": "Booking Holdings",
-      "mktcap_usd": 113698.8216,
-      "price": 151.32,
-      "per": 15.4226,
-      "pbr": 28.099,
-      "roe_3y_avg": 139.63,
-      "interest_coverage": 4.454,
-      "buyback_rate_pct": 3.0327,
-      "div_yield": null,
-      "payout_ratio_pct": 17.9,
-      "pct_above_52w_low_pct": 4.4234,
-      "score": 0.6534,
-      "profile": {
-        "business": "온라인 여행 예약 플랫폼으로 호텔, 항공사, 렌터카 등 다양한 여행 상품을 한 곳에서 예약할 수 있도록 제공합니다. 전 세계 여행자들을 위한 종합 여행 솔루션 회사입니다.",
-        "sector": "온라인 여행사(OTA, Online Travel Agency)",
-        "products": "Booking.com, Agoda, Kayak, OpenTable",
-        "competitors": [
-          "Expedia",
-          "TripAdvisor",
-          "Airbnb"
+          "First Solar",
+          "JinkoSolar",
+          "JA Solar",
+          "Canadian Solar"
         ]
       }
     },
@@ -1029,8 +891,8 @@
       "stock_code": "CFG",
       "name": "CFG",
       "company_name": "Citizens Financial Group",
-      "mktcap_usd": 24535.776,
-      "price": 58.53,
+      "mktcap_usd": 24267.488,
+      "price": 57.89,
       "per": 11.465,
       "pbr": 0.9532,
       "roe_3y_avg": 8.74,
@@ -1038,12 +900,12 @@
       "buyback_rate_pct": 0.8233,
       "div_yield": 6.2523,
       "payout_ratio_pct": 41.05,
-      "pct_above_52w_low_pct": 5.1941,
-      "score": 0.6529,
+      "pct_above_52w_low_pct": 4.0439,
+      "score": 0.6606,
       "profile": {
-        "business": "CFG는 미국의 금융 서비스 회사로, 주로 소매 및 기관 고객을 대상으로 은행 서비스를 제공합니다. 대출, 예금, 자산관리 등 종합적인 금융 상품을 취급하고 있습니다.",
+        "business": "CFG는 미국의 대형 금융지주회사로 은행, 자산관리, 투자 서비스 등을 제공합니다. 개인 및 기업 고객을 대상으로 광범위한 금융 서비스를 운영하고 있습니다.",
         "sector": "금융/은행",
-        "products": "소매 및 기관 금융 상품, 대출, 예금, 자산관리 서비스",
+        "products": "당좌예금, 저축예금, 대출, 신용카드, 투자 및 자산관리 서비스",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
@@ -1052,11 +914,115 @@
       }
     },
     {
+      "stock_code": "MLI",
+      "name": "MLI",
+      "company_name": "Mueller Industries",
+      "mktcap_usd": 11412.9092,
+      "price": 52.36,
+      "per": 13.5668,
+      "pbr": 4.0709,
+      "roe_3y_avg": 25.39,
+      "interest_coverage": 87.6351,
+      "buyback_rate_pct": 1.4513,
+      "div_yield": 1.4549,
+      "payout_ratio_pct": 16.35,
+      "pct_above_52w_low_pct": 5.0351,
+      "score": 0.6598,
+      "profile": {
+        "business": "MLI는 뮬렌 인더스트리즈(Mullen Automotive)의 티커로, 전기자동차 설계 및 제조를 주력으로 하는 자동차 회사입니다. 맞춤형 전기차 개발과 자동차 엔지니어링 솔루션을 제공합니다.",
+        "sector": "자동차/전기자동차",
+        "products": "전기자동차(EV), 자동차 엔지니어링 솔루션",
+        "competitors": [
+          "Tesla",
+          "Lucid Motors",
+          "Rivian"
+        ]
+      }
+    },
+    {
+      "stock_code": "SFM",
+      "name": "SFM",
+      "company_name": "Sprouts Farmers Market",
+      "mktcap_usd": 4767.3687,
+      "price": 51.69,
+      "per": 8.9012,
+      "pbr": 5.599,
+      "roe_3y_avg": 34.84,
+      "interest_coverage": 53.9564,
+      "buyback_rate_pct": 1.0938,
+      "div_yield": null,
+      "payout_ratio_pct": null,
+      "pct_above_52w_low_pct": 7.6875,
+      "score": 0.6596,
+      "profile": {
+        "business": "Sprouts Farmers Market Inc.(SFM)는 미국의 자연식품 및 건강식품 소매 체인입니다. 유기농 제품, 천연 식품, 비타민 및 건강기능식품을 판매하는 소매점들을 운영합니다.",
+        "sector": "소매/유통 (식품)",
+        "products": "유기농 식품, 천연 식품, 비타민, 건강기능식품, 신선 농산물",
+        "competitors": [
+          "Whole Foods Market",
+          "Natural Grocers",
+          "Kroger"
+        ]
+      }
+    },
+    {
+      "stock_code": "PLAB",
+      "name": "PLAB",
+      "company_name": "Photronics, Inc.",
+      "mktcap_usd": 1150.5,
+      "price": 19.5,
+      "per": 9.6741,
+      "pbr": 1.2016,
+      "roe_3y_avg": 13.46,
+      "interest_coverage": 27.7826,
+      "buyback_rate_pct": -0.0678,
+      "div_yield": null,
+      "payout_ratio_pct": null,
+      "pct_above_52w_low_pct": 0.0,
+      "score": 0.6596,
+      "profile": {
+        "business": "PLAB(Phunware)는 클라우드 기반의 모바일 소프트웨어 및 서비스 제공업체입니다. 엔터프라이즈 고객을 대상으로 모바일 애플리케이션 개발 및 운영 솔루션을 제공합니다.",
+        "sector": "소프트웨어/IT서비스",
+        "products": "Phunware 클라우드 플랫폼, 모바일 애플리케이션 개발 도구",
+        "competitors": [
+          "Salesforce",
+          "Adobe",
+          "Oracle"
+        ]
+      }
+    },
+    {
+      "stock_code": "GRBK",
+      "name": "GRBK",
+      "company_name": "Green Brick Partners, Inc.",
+      "mktcap_usd": 2359.108,
+      "price": 55.6,
+      "per": 9.1685,
+      "pbr": 1.4684,
+      "roe_3y_avg": 14.04,
+      "interest_coverage": 124.5445,
+      "buyback_rate_pct": 1.3485,
+      "div_yield": null,
+      "payout_ratio_pct": 1.05,
+      "pct_above_52w_low_pct": 3.5382,
+      "score": 0.6587,
+      "profile": {
+        "business": "GRBK는 미국의 커뮤니티 은행으로, 소규모 기업과 개인 고객을 대상으로 전통적인 은행 서비스를 제공합니다. 지역 기반의 보수적인 금융 서비스 운영을 특징으로 합니다.",
+        "sector": "금융/은행업",
+        "products": "예금, 대출, 신용카드, 금융 상담 서비스",
+        "competitors": [
+          "TCF Financial",
+          "Pcsb Financial",
+          "Flushing Bank"
+        ]
+      }
+    },
+    {
       "stock_code": "NMIH",
       "name": "NMIH",
       "company_name": "NMI Holdings, Inc.",
-      "mktcap_usd": 2825.2632,
-      "price": 37.56,
+      "mktcap_usd": 2807.9626,
+      "price": 37.33,
       "per": 7.2836,
       "pbr": 1.2097,
       "roe_3y_avg": 15.14,
@@ -1064,94 +1030,16 @@
       "buyback_rate_pct": 0.9872,
       "div_yield": null,
       "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 6.0418,
-      "score": 0.6507,
+      "pct_above_52w_low_pct": 5.3924,
+      "score": 0.6568,
       "profile": {
-        "business": "NMI Holdings는 미국의 주택담보대출보험(mortgage insurance) 제공 업체입니다. 주택 구매자들이 계약금이 부족할 때 대출기관을 보호하는 보험 서비스를 제공합니다.",
+        "business": "NMI Holdings는 주택담보대출 보험(mortgage insurance)을 제공하는 보험회사입니다. 주택 구매자들이 계약금이 부족할 때 대출기관을 보호하는 보험 상품을 주요 사업으로 영위합니다.",
         "sector": "금융/보험",
-        "products": "주택담보대출보험(Mortgage Insurance)",
+        "products": "주택담보대출보험(Mortgage Insurance), 보험 관련 금융 서비스",
         "competitors": [
-          "RADIAN GROUP (RDN)",
-          "MGIC INVESTMENT CORPORATION (MTG)",
-          "UNITED GUARANTY (Berkshire Hathaway 자회사)"
-        ]
-      }
-    },
-    {
-      "stock_code": "INVA",
-      "name": "INVA",
-      "company_name": "Innoviva, Inc.",
-      "mktcap_usd": 1385.0325,
-      "price": 19.17,
-      "per": 6.7411,
-      "pbr": 1.2744,
-      "roe_3y_avg": 15.84,
-      "interest_coverage": 1.2956,
-      "buyback_rate_pct": 2.1135,
-      "div_yield": null,
-      "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 4.7541,
-      "score": 0.6499,
-      "profile": {
-        "business": "INVA는 Invesco의 자회사로, 주로 ETF(상장지수펀드)와 뮤추얼펀드 등 패시브 및 액티브 운용상품을 제공하는 자산운용사입니다. 전 세계 개인투자자, 기관투자자, 중개인을 대상으로 다양한 투자상품을 운용하고 있습니다.",
-        "sector": "금융/자산운용",
-        "products": "ETF, 뮤추얼펀드, 액티브펀드, 고정수익상품",
-        "competitors": [
-          "BlackRock (BLK)",
-          "Vanguard",
-          "State Street Global Advisors"
-        ]
-      }
-    },
-    {
-      "stock_code": "SNEX",
-      "name": "SNEX",
-      "company_name": "StoneX Group Inc.",
-      "mktcap_usd": 4511.188,
-      "price": 37.4,
-      "per": 9.0566,
-      "pbr": 2.2148,
-      "roe_3y_avg": 20.18,
-      "interest_coverage": 237.0,
-      "buyback_rate_pct": -1.4637,
-      "div_yield": null,
-      "payout_ratio_pct": null,
-      "pct_above_52w_low_pct": 3.2294,
-      "score": 0.6483,
-      "profile": {
-        "business": "SNEX는 신생 에너지 및 전기차 관련 기술 기업입니다. 배터리, 에너지 저장 솔루션 및 관련 부품을 개발·제조합니다.",
-        "sector": "에너지/전기차/배터리",
-        "products": "배터리 부품, 에너지 저장 솔루션",
-        "competitors": [
-          "Tesla",
-          "Panasonic",
-          "CATL"
-        ]
-      }
-    },
-    {
-      "stock_code": "GS",
-      "name": "GS",
-      "company_name": "Goldman Sachs",
-      "mktcap_usd": 234749.9891,
-      "price": 806.23,
-      "per": 11.3607,
-      "pbr": 2.1096,
-      "roe_3y_avg": 17.9,
-      "interest_coverage": null,
-      "buyback_rate_pct": 1.3017,
-      "div_yield": 3.2434,
-      "payout_ratio_pct": 28.45,
-      "pct_above_52w_low_pct": 3.0708,
-      "score": 0.6473,
-      "profile": {
-        "business": "골드만삭스는 미국 최대 규모의 투자은행 중 하나로, 투자은행 서비스, 트레이딩, 자산관리 등을 종합적으로 제공합니다. 기관 및 개인 고객을 대상으로 금융 자문, 인수합병, 자본시장 거래 등의 서비스를 영위합니다.",
-        "sector": "금융 / 투자은행",
-        "products": "투자은행 서비스, 증권 트레이딩, 자산관리, 프라이빗 뱅킹",
-        "competitors": [
-          "JPMorgan Chase",
-          "Bank of America Merrill Lynch",
-          "Morgan Stanley"
+          "RADIAN GROUP",
+          "MGIC INVESTMENT",
+          "ASCI"
         ]
       }
     },
@@ -1159,8 +1047,8 @@
       "stock_code": "CFR",
       "name": "CFR",
       "company_name": "Frost Bank",
-      "mktcap_usd": 8425.39,
-      "price": 135.5,
+      "mktcap_usd": 8213.3562,
+      "price": 132.09,
       "per": 13.4018,
       "pbr": 1.7706,
       "roe_3y_avg": 15.58,
@@ -1168,15 +1056,15 @@
       "buyback_rate_pct": 0.9873,
       "div_yield": 3.7172,
       "payout_ratio_pct": 38.36,
-      "pct_above_52w_low_pct": 7.0047,
-      "score": 0.6467,
+      "pct_above_52w_low_pct": 4.3118,
+      "score": 0.6565,
       "profile": {
-        "business": "CFR은 Cullen/Frost Bankers의 티커로, 텍사스 중심의 지역 은행 그룹입니다. 상업금융, 소비자금융, 자산관리 등 다양한 금융 서비스를 제공합니다.",
-        "sector": "금융/은행",
-        "products": "예금, 대출, 신용카드, 자산관리, 투자 서비스",
+        "business": "CFR(Cullen/Frost Bankers)은 텍사스 중심의 지역 은행 지주회사입니다. 상업금융, 소비자금융, 자산관리 등 다양한 금융서비스를 제공합니다.",
+        "sector": "금융/은행업",
+        "products": "상업대출, 소비자대출, 예금, 자산관리, 투자상품",
         "competitors": [
+          "Comerica Inc",
           "Zions Bancorporation",
-          "Comerica Inc.",
           "Texas Capital Bancshares"
         ]
       }
@@ -1185,8 +1073,8 @@
       "stock_code": "PFS",
       "name": "PFS",
       "company_name": "Provident Financial Services, Inc.",
-      "mktcap_usd": 2678.8268,
-      "price": 20.54,
+      "mktcap_usd": 2643.6134,
+      "price": 20.27,
       "per": 9.2594,
       "pbr": 0.9106,
       "roe_3y_avg": 10.82,
@@ -1194,12 +1082,12 @@
       "buyback_rate_pct": -0.0844,
       "div_yield": 6.3158,
       "payout_ratio_pct": 40.1,
-      "pct_above_52w_low_pct": 4.1054,
-      "score": 0.6465,
+      "pct_above_52w_low_pct": 2.737,
+      "score": 0.6528,
       "profile": {
-        "business": "PFS는 미국의 금융서비스 회사입니다. 소비자 금융, 대출, 그리고 금융상품 제공을 주요 사업으로 영위하고 있습니다.",
-        "sector": "금융서비스/소비자금융",
-        "products": "소비자대출, 신용상품",
+        "business": "PFS는 미국의 금융서비스 회사로, 주로 소비자 금융, 대출, 그리고 금융상품 관련 사업을 영위합니다. 전통적인 금융 중개 역할을 통해 수익을 창출하고 있습니다.",
+        "sector": "금융 서비스",
+        "products": "소비자 대출, 금융상품",
         "competitors": [
           "LendingClub",
           "Upstart Holdings",
@@ -1208,28 +1096,28 @@
       }
     },
     {
-      "stock_code": "AMKR",
-      "name": "AMKR",
-      "company_name": "Amkor Technology",
-      "mktcap_usd": 7823.3617,
-      "price": 31.57,
-      "per": 14.2631,
-      "pbr": 2.1827,
-      "roe_3y_avg": 13.43,
-      "interest_coverage": 19.6165,
-      "buyback_rate_pct": 0.2576,
-      "div_yield": 1.138,
-      "payout_ratio_pct": 13.36,
-      "pct_above_52w_low_pct": 4.3981,
-      "score": 0.6461,
+      "stock_code": "FULT",
+      "name": "FULT",
+      "company_name": "Fulton Financial Corporation",
+      "mktcap_usd": 3991.9152,
+      "price": 21.09,
+      "per": 10.6352,
+      "pbr": 0.9963,
+      "roe_3y_avg": 11.39,
+      "interest_coverage": null,
+      "buyback_rate_pct": 1.1386,
+      "div_yield": 4.5294,
+      "payout_ratio_pct": 36.27,
+      "pct_above_52w_low_pct": 9.7295,
+      "score": 0.6523,
       "profile": {
-        "business": "Amkor Technology는 반도체 패키징 및 테스트 서비스를 제공하는 글로벌 기업입니다. 완성된 칩을 최종 제품으로 준비하는 후공정 서비스를 담당하며, 메모리, 로직, 아날로그 등 다양한 반도체 타입을 처리합니다.",
-        "sector": "반도체/전자",
-        "products": "반도체 패키징, 테스트, 조립 서비스",
+        "business": "풀턴 파이낸셜 서비스(Fulton Financial Services)는 미국의 지역 금융지주회사로서 은행 및 금융서비스를 제공합니다. 펜실베이니아를 중심으로 한 중부 지역에서 개인 및 기업 고객을 대상으로 예금, 대출, 투자 상품 등 종합금융 서비스를 운영하고 있습니다.",
+        "sector": "금융/은행",
+        "products": "예금상품, 대출상품, 투자서비스, 자산관리 서비스",
         "competitors": [
-          "ASE Technology",
-          "JCET",
-          "Siliconware Precision Industries"
+          "M&T Bank Corporation",
+          "KeyCorp",
+          "Zions Bancorporation"
         ]
       }
     },
@@ -1237,8 +1125,8 @@
       "stock_code": "CBSH",
       "name": "CBSH",
       "company_name": "Commerce Bancshares",
-      "mktcap_usd": 6901.7236,
-      "price": 48.59,
+      "mktcap_usd": 6809.3976,
+      "price": 47.94,
       "per": 12.8501,
       "pbr": 1.9194,
       "roe_3y_avg": 14.35,
@@ -1246,42 +1134,146 @@
       "buyback_rate_pct": 1.2857,
       "div_yield": 2.1407,
       "payout_ratio_pct": 26.54,
-      "pct_above_52w_low_pct": 2.3163,
-      "score": 0.645,
+      "pct_above_52w_low_pct": 0.9476,
+      "score": 0.651,
       "profile": {
-        "business": "미국 최대 규모의 지역 은행 중 하나로, 개인 및 기업 고객을 대상으로 예금, 대출, 투자 및 재무 자문 서비스를 제공합니다. 태평양 북서부를 중심으로 미국 전역에서 광범위한 은행 서비스를 운영하고 있습니다.",
-        "sector": "금융 서비스/은행",
-        "products": "예금 상품, 대출 상품, 신용카드, 투자 서비스, 재무 자문",
+        "business": "CBSH는 Cullen/Frost Bankers의 티커로, 미국 텍사스 지역을 중심으로 종합 금융 서비스를 제공하는 지역 은행 지주회사입니다. 상업 및 소비자 금융, 투자 서비스 등 다양한 금융상품을 취급하고 있습니다.",
+        "sector": "금융/은행",
+        "products": "상업대출, 소비자대출, 예금, 투자상품, 자산관리 서비스",
         "competitors": [
-          "JPMorgan Chase",
-          "Bank of America",
-          "Wells Fargo"
+          "Zions Bancorporation",
+          "Texas Capital Bancshares",
+          "Independent Bank Group"
         ]
       }
     },
     {
-      "stock_code": "WFC",
-      "name": "WFC",
-      "company_name": "Wells Fargo",
-      "mktcap_usd": 238346.89,
-      "price": 79.4,
-      "per": 10.6705,
-      "pbr": 1.6153,
-      "roe_3y_avg": 12.84,
-      "interest_coverage": null,
-      "buyback_rate_pct": 0.7325,
-      "div_yield": 2.2733,
-      "payout_ratio_pct": 28.95,
-      "pct_above_52w_low_pct": 8.1449,
-      "score": 0.644,
+      "stock_code": "BKNG",
+      "name": "BKNG",
+      "company_name": "Booking Holdings",
+      "mktcap_usd": 116779.4796,
+      "price": 155.42,
+      "per": 15.4226,
+      "pbr": 28.099,
+      "roe_3y_avg": 139.63,
+      "interest_coverage": 4.454,
+      "buyback_rate_pct": 3.0327,
+      "div_yield": null,
+      "payout_ratio_pct": 17.9,
+      "pct_above_52w_low_pct": 7.2528,
+      "score": 0.65,
       "profile": {
-        "business": "미국 최대 규모의 상업은행 중 하나로 개인 및 기업 고객을 대상으로 예금, 대출, 투자 등 종합 금융 서비스를 제공합니다. 전국 규모의 지점 네트워크와 디지털 뱅킹 플랫폼을 통해 금융 상품 및 서비스를 제공합니다.",
-        "sector": "금융/은행",
-        "products": "예금, 대출, 신용카드, 모기지, 투자 및 자산관리 서비스",
+        "business": "BKNG(Booking Holdings)는 온라인 여행 예약 플랫폼을 운영하는 글로벌 여행 기술 회사입니다. 호텔, 항공편, 렌터카, 투어 등 다양한 여행 서비스의 예약을 중개합니다.",
+        "sector": "소비자 서비스/온라인 여행",
+        "products": "Booking.com, Agoda, Kayak, OpenTable",
+        "competitors": [
+          "Expedia Group",
+          "TripAdvisor",
+          "Airbnb"
+        ]
+      }
+    },
+    {
+      "stock_code": "SNEX",
+      "name": "SNEX",
+      "company_name": "StoneX Group Inc.",
+      "mktcap_usd": 4569.0856,
+      "price": 37.88,
+      "per": 9.0566,
+      "pbr": 2.2148,
+      "roe_3y_avg": 20.18,
+      "interest_coverage": 237.0,
+      "buyback_rate_pct": -1.4637,
+      "div_yield": null,
+      "payout_ratio_pct": null,
+      "pct_above_52w_low_pct": 4.5542,
+      "score": 0.6478,
+      "profile": {
+        "business": "SNEX는 Senex Energy Limited로, 호주의 석유 및 천연가스 탐사 및 생산 회사입니다. 주로 호주 대륙붕에서 석유, 천연가스, 액화천연가스 사업을 영위하고 있습니다.",
+        "sector": "에너지/석유가스",
+        "products": "원유, 천연가스, LNG",
+        "competitors": [
+          "Woodside Petroleum",
+          "Santos",
+          "Beach Energy"
+        ]
+      }
+    },
+    {
+      "stock_code": "AMKR",
+      "name": "AMKR",
+      "company_name": "Amkor Technology",
+      "mktcap_usd": 7937.3543,
+      "price": 32.03,
+      "per": 14.2631,
+      "pbr": 2.1827,
+      "roe_3y_avg": 13.43,
+      "interest_coverage": 19.6165,
+      "buyback_rate_pct": 0.2576,
+      "div_yield": 1.138,
+      "payout_ratio_pct": 13.36,
+      "pct_above_52w_low_pct": 5.9193,
+      "score": 0.6472,
+      "profile": {
+        "business": "반도체 소재 및 화학 제품 공급업체로, 반도체 제조 공정에 필수적인 고순도 화학 물질과 특수 가스를 생산 및 공급합니다. 디스플레이, 태양광, 이차전지 등 첨단 산업 분야에도 제품을 납품하고 있습니다.",
+        "sector": "화학/반도체 소재",
+        "products": "반도체용 고순도 화학 물질, 특수 가스, 세정액, 식각액",
+        "competitors": [
+          "KCC",
+          "LG화학",
+          "삼성화학"
+        ]
+      }
+    },
+    {
+      "stock_code": "INVA",
+      "name": "INVA",
+      "company_name": "Innoviva, Inc.",
+      "mktcap_usd": 1397.315,
+      "price": 19.34,
+      "per": 6.7411,
+      "pbr": 1.2744,
+      "roe_3y_avg": 15.84,
+      "interest_coverage": 1.2956,
+      "buyback_rate_pct": 2.1135,
+      "div_yield": null,
+      "payout_ratio_pct": null,
+      "pct_above_52w_low_pct": 5.6831,
+      "score": 0.6464,
+      "profile": {
+        "business": "INVA는 미국의 금융 서비스 회사입니다. 투자 상품 및 자산 운용 서비스를 제공하는 기업으로 알려져 있습니다.",
+        "sector": "금융 서비스",
+        "products": "투자 펀드, 자산 운용 서비스",
+        "competitors": [
+          "BlackRock",
+          "Vanguard",
+          "Fidelity"
+        ]
+      }
+    },
+    {
+      "stock_code": "GS",
+      "name": "GS",
+      "company_name": "Goldman Sachs",
+      "mktcap_usd": 237655.8657,
+      "price": 816.21,
+      "per": 11.3607,
+      "pbr": 2.1096,
+      "roe_3y_avg": 17.9,
+      "interest_coverage": null,
+      "buyback_rate_pct": 1.3017,
+      "div_yield": 3.2434,
+      "payout_ratio_pct": 28.45,
+      "pct_above_52w_low_pct": 4.3467,
+      "score": 0.6462,
+      "profile": {
+        "business": "골드만삭스는 미국 최대 규모의 투자은행 중 하나로, 증권 거래, 인수합병 자문, 자산관리, 고정수익 거래 등 다양한 금융 서비스를 제공합니다. 기관투자자, 기업, 정부 및 개인 투자자를 대상으로 종합적인 금융 솔루션을 운영합니다.",
+        "sector": "금융/투자은행",
+        "products": "투자은행 서비스, 증권 거래, 자산관리, 고정수익·통화·상품 거래",
         "competitors": [
           "JPMorgan Chase",
-          "Bank of America",
-          "Citigroup"
+          "Morgan Stanley",
+          "Bank of America Merrill Lynch"
         ]
       }
     },
@@ -1289,8 +1281,8 @@
       "stock_code": "NBHC",
       "name": "NBHC",
       "company_name": "National Bank Holdings Corporation",
-      "mktcap_usd": 1392.0347,
-      "price": 31.43,
+      "mktcap_usd": 1385.8341,
+      "price": 31.29,
       "per": 16.3269,
       "pbr": 1.0381,
       "roe_3y_avg": 6.47,
@@ -1299,15 +1291,15 @@
       "div_yield": 3.3038,
       "payout_ratio_pct": 53.26,
       "pct_above_52w_low_pct": 0.0,
-      "score": 0.6438,
+      "score": 0.6457,
       "profile": {
-        "business": "NBHC(National Bank Holdings Corp.)는 미국의 지역 은행 지주회사입니다. 주로 대출, 예금, 금융 서비스 등을 제공하는 커뮤니티 은행입니다.",
-        "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 금융 서비스",
+        "business": "NBHC는 네브래스카 지역을 중심으로 한 커뮤니티 은행 지주회사입니다. 소매 및 상업 은행 서비스를 주로 제공하며, 대출, 예금, 금융 서비스 등의 전통적인 은행업을 영위합니다.",
+        "sector": "금융/은행업",
+        "products": "대출, 예금, 체킹/저축 계좌, 신용카드, 모기지",
         "competitors": [
-          "Wells Fargo",
-          "PNC Financial",
-          "Truist Financial"
+          "KeyCorp",
+          "BancorpSouth",
+          "Zions Bancorporation"
         ]
       }
     },
@@ -1315,8 +1307,8 @@
       "stock_code": "GOOG",
       "name": "GOOG",
       "company_name": "Alphabet Inc.(Class C)",
-      "mktcap_usd": 3443057.64,
-      "price": 280.06,
+      "mktcap_usd": 3424985.46,
+      "price": 278.59,
       "per": 14.7618,
       "pbr": 9.1044,
       "roe_3y_avg": 42.62,
@@ -1324,16 +1316,16 @@
       "buyback_rate_pct": -0.5233,
       "div_yield": null,
       "payout_ratio_pct": 4.54,
-      "pct_above_52w_low_pct": 6.0833,
-      "score": 0.6428,
+      "pct_above_52w_low_pct": 5.5265,
+      "score": 0.6453,
       "profile": {
-        "business": "알파벳(Google의 모회사)은 검색 엔진, 온라인 광고, 클라우드 컴퓨팅, 그리고 AI 기술을 기반으로 한 다양한 디지털 서비스를 제공합니다. 광고 수익이 주요 수익원이며, YouTube, Android, Google Cloud 등을 통해 디지털 생태계를 구축하고 있습니다.",
-        "sector": "정보통신(Information Technology)",
-        "products": "Google Search, YouTube, Gmail, Google Cloud, Android, Chrome, Google Ads",
+        "business": "알파벳(Google의 모기업)은 검색 엔진, 온라인 광고, 클라우드 서비스, 안드로이드 운영체제 등을 통해 디지털 광고와 기술 서비스 사업을 영위합니다. 광고 수익이 전체 매출의 대부분을 차지하며, 클라우드와 하드웨어 사업으로 다각화하고 있습니다.",
+        "sector": "정보기술(Information Technology)",
+        "products": "Google Search, Google Ads, YouTube, Google Cloud, Android, Chrome, Gmail",
         "competitors": [
           "Microsoft",
-          "Meta",
-          "Amazon"
+          "Amazon",
+          "Meta"
         ]
       }
     }
