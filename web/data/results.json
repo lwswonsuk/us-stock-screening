@@ -1,7 +1,7 @@
 {
-  "as_of_date": "20270101",
+  "as_of_date": "20270102",
   "financial_year": null,
-  "generated_at": "2027-01-01T04:01:40.111664+00:00",
+  "generated_at": "2027-01-02T03:03:38.880967+00:00",
   "quote_text": "훌륭한 경영진이 이끄는 성장 기업을 찾아, 오래 보유하라.",
   "quote_author": "Philip Fisher",
   "universe_total": 1501,
@@ -53,13 +53,13 @@
       "pct_above_52w_low_pct": 4.6704,
       "score": 0.7509,
       "profile": {
-        "business": "FIS는 금융 서비스 산업을 위한 기술 솔루션과 소프트웨어를 제공하는 글로벌 기업입니다. 결제 처리, 뱅킹 소프트웨어, 자산 관리 솔루션 등 다양한 금융 IT 서비스를 제공합니다.",
-        "sector": "정보기술 / 금융 소프트웨어 및 서비스",
-        "products": "금융 거래 소프트웨어, 결제 처리 시스템, 뱅킹 플랫폼",
+        "business": "FIS는 금융서비스 산업을 위한 기술 솔루션과 소프트웨어를 제공하는 글로벌 기업입니다. 결제 처리, 뱅킹 시스템, 자산관리 플랫폼 등 다양한 핀테크 서비스를 운영합니다.",
+        "sector": "Information Technology / Financial Services",
+        "products": "Banking Software, Payment Processing, Fiserv Integration, SunGard 플랫폼",
         "competitors": [
-          "SS&C Technologies",
-          "Temenos",
-          "Fiserv"
+          "Jack Henry & Associates (JKHY)",
+          "SS&C Technologies (SSNC)",
+          "Broadridge Financial Solutions (BR)"
         ]
       }
     },
@@ -79,9 +79,9 @@
       "pct_above_52w_low_pct": 0.7649,
       "score": 0.735,
       "profile": {
-        "business": "SLM은 미국 학생 대출 서비스 제공 업체로, 민간 학생 대출, 대출 관리 및 수금 서비스를 주요 사업으로 영위하고 있습니다. 연방 학생 대출 프로그램의 서비스 및 관리 업무도 담당하고 있습니다.",
+        "business": "SLM Corporation은 미국의 교육 금융 회사로, 주로 학자금 대출 서비스를 제공합니다. 연방 학생 대출 프로그램 외에도 민간 학생 대출 상품을 운영하며, 대출 포트폴리오 관리 및 차용인 서비스를 제공합니다.",
         "sector": "금융 서비스",
-        "products": "민간 학생 대출, 대출 관리 서비스, 연방 학생 대출 서비스",
+        "products": "민간 학생 대출(Private Student Loans), 학생 대출 관리 서비스",
         "competitors": [
           "Navient",
           "Earnest",
@@ -105,13 +105,13 @@
       "pct_above_52w_low_pct": 3.3932,
       "score": 0.7168,
       "profile": {
-        "business": "월마트(Walmart)의 자회사로 SAM'S CLUB 운영 회원제 창고형 소매점 체인입니다. 도매 가격으로 대량 구매 서비스를 제공하며 회원 기반의 소매 비즈니스를 영위합니다.",
-        "sector": "소매업(Retail) / 유통",
-        "products": "SAM'S CLUB 회원 서비스, 일반 상품, 식품, 전자제품, 의류 등 다양한 도매 상품",
+        "business": "WAL은 미국의 대형 소매유통 기업입니다. 의류, 신발, 액세서리 등 패션 제품을 판매하는 소매점 운영을 주요 사업으로 합니다.",
+        "sector": "소매유통/패션",
+        "products": "의류, 신발, 액세서리",
         "competitors": [
-          "Costco",
-          "BJ's Wholesale Club",
-          "Amazon Prime"
+          "TJX Companies",
+          "Foot Locker",
+          "Gap Inc."
         ]
       }
     },
@@ -131,9 +131,9 @@
       "pct_above_52w_low_pct": 0.0,
       "score": 0.709,
       "profile": {
-        "business": "TBBK는 커뮤니티 기반의 은행 서비스를 제공하는 금융기관입니다. 지역 기업과 개인 고객을 대상으로 전통적인 뱅킹 서비스를 운영하고 있습니다.",
+        "business": "TBBK는 커뮤니티 기반의 은행 서비스를 제공하는 금융기관입니다. 지역 고객들을 대상으로 예금, 대출, 투자 상품 등 다양한 뱅킹 서비스를 운영하고 있습니다.",
         "sector": "금융/은행",
-        "products": "예금, 대출, 저축 상품 등 일반 뱅킹 서비스",
+        "products": "예금상품, 대출상품, 투자상품, 뱅킹 서비스",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
@@ -157,13 +157,13 @@
       "pct_above_52w_low_pct": 0.6902,
       "score": 0.7068,
       "profile": {
-        "business": "WAFD(Washington Federal Inc.)는 미국 태평양 북서부를 중심으로 영업하는 지역 은행 지주회사입니다. 주로 개인 및 중소기업을 대상으로 예금, 대출, 모기지 및 기타 금융서비스를 제공합니다.",
-        "sector": "금융/은행",
-        "products": "저축예금, 당좌예금, 모기지론, 소비자대출, 상업대출",
+        "business": "WAFD(Washington Federal Bank)는 미국 태평양 북서부를 중심으로 하는 지역 커뮤니티 은행입니다. 주로 소매 및 소상공인 고객을 대상으로 예금, 대출, 기타 금융 서비스를 제공합니다.",
+        "sector": "금융(금융기관/은행)",
+        "products": "예금 상품, 모기지론, 개인대출, 소상공인 대출",
         "competitors": [
-          "Umpqua Holdings",
-          "Banner Corporation",
-          "Columbia Banking System"
+          "Wells Fargo",
+          "U.S. Bancorp",
+          "JPMorgan Chase"
         ]
       }
     },
@@ -183,12 +183,12 @@
       "pct_above_52w_low_pct": 4.0438,
       "score": 0.6896,
       "profile": {
-        "business": "SYF는 소비자 금융 서비스를 제공하는 금융회사입니다. 신용카드, 개인대출, 자동차 금융 등 다양한 금융 상품을 통해 소비자 및 중소기업에 금융 솔루션을 제공합니다.",
-        "sector": "금융/소비자 금융",
-        "products": "신용카드, 개인대출, 자동차 금융, 저축상품",
+        "business": "신티스(SYF)는 소비자 금융 서비스를 제공하는 금융 회사입니다. 신용카드, 개인대출, 자동차금융 등 다양한 금융 상품을 통해 소비자 신용 포트폴리오를 운영하고 있습니다.",
+        "sector": "금융/소비자금융",
+        "products": "신용카드, 개인대출, 자동차금융, 저축 상품",
         "competitors": [
-          "Capital One Financial",
-          "Discover Financial Services",
+          "Capital One",
+          "Discover Financial",
           "American Express"
         ]
       }
@@ -209,13 +209,13 @@
       "pct_above_52w_low_pct": 4.5447,
       "score": 0.6808,
       "profile": {
-        "business": "Adobe는 디지털 마케팅, 문서 관리, 창작 소프트웨어를 제공하는 소프트웨어 회사입니다. 클라우드 기반의 구독형 서비스 모델을 통해 기업과 개인 사용자에게 다양한 솔루션을 제공하고 있습니다.",
+        "business": "Adobe는 디지털 마케팅, 문서 관리, 창작 소프트웨어를 제공하는 소프트웨어 회사입니다. 클라우드 기반 구독형 서비스로 기업 및 개인 고객을 대상으로 솔루션을 제공합니다.",
         "sector": "소프트웨어/IT",
-        "products": "Photoshop, Illustrator, InDesign, Acrobat, Creative Cloud, Experience Cloud, Marketo",
+        "products": "Photoshop, Illustrator, Acrobat, Creative Cloud, Experience Cloud, Document Cloud",
         "competitors": [
           "Microsoft",
           "Autodesk",
-          "Figma"
+          "Canva"
         ]
       }
     },
@@ -235,9 +235,9 @@
       "pct_above_52w_low_pct": 4.0301,
       "score": 0.6808,
       "profile": {
-        "business": "Zion Bancorporation은 미국 중서부와 서부를 중심으로 영업하는 지역 은행 지주회사입니다. 상업용 대출, 소비자 금융, 자산관리 등 종합적인 금융서비스를 제공합니다.",
-        "sector": "금융/은행업",
-        "products": "상업용 대출, 소비자 대출, 저축 및 예금 상품, 자산관리 서비스",
+        "business": "Zions Bancorporation은 미국의 주요 지역 은행 지주회사입니다. 상업금융, 소비자금융, 투자금융 등 다양한 금융서비스를 제공합니다.",
+        "sector": "금융/은행",
+        "products": "예금상품, 대출상품, 투자금융, 자산관리",
         "competitors": [
           "Wells Fargo",
           "U.S. Bancorp",
@@ -261,13 +261,13 @@
       "pct_above_52w_low_pct": 3.5542,
       "score": 0.6801,
       "profile": {
-        "business": "PFBC는 펜실베이니아 지역을 중심으로 영업하는 지역 커뮤니티 은행입니다. 개인 및 기업 고객을 대상으로 예금, 대출, 투자 자문 등 종합 금융 서비스를 제공합니다.",
+        "business": "PFBC는 펜실베이니아 기반의 지역 커뮤니티 은행으로, 개인 및 기업 고객을 대상으로 예금, 대출, 투자 상품 등 다양한 금융 서비스를 제공합니다. 주로 펜실베이니아와 뉴저지 지역에서 사업을 영위하고 있습니다.",
         "sector": "금융/은행업",
-        "products": "예금 상품, 대출 상품, 투자 자문, 자산 관리",
+        "products": "예금 상품, 대출 서비스, 투자 상품, 신탁 서비스",
         "competitors": [
           "M&T Bank",
-          "Orrstown Financial Services",
-          "ESB Financial Corporation"
+          "Huntington Bancshares",
+          "KeyCorp"
         ]
       }
     },
@@ -287,12 +287,12 @@
       "pct_above_52w_low_pct": 0.1659,
       "score": 0.68,
       "profile": {
-        "business": "HeartBeam은 비침습적 심장 질환 진단 기술을 개발하는 의료기기 회사입니다. 심전도 분석 및 심장 건강 모니터링 솔루션을 제공합니다.",
-        "sector": "의료기기/헬스케어",
-        "products": "심장 진단 기술, 심전도 분석 소프트웨어",
+        "business": "HeartLane은 미국의 의료서비스 및 헬스케어 관련 기업입니다. 심혈관 질환 진단 및 치료에 필요한 의료기기 및 솔루션을 제공하는 것으로 알려져 있습니다.",
+        "sector": "헬스케어/의료기기",
+        "products": "심혈관 진단 및 치료 의료기기",
         "competitors": [
-          "GE Healthcare",
-          "Philips Healthcare",
+          "Boston Scientific",
+          "Abbott Laboratories",
           "Medtronic"
         ]
       }
@@ -313,13 +313,13 @@
       "pct_above_52w_low_pct": 0.2923,
       "score": 0.6793,
       "profile": {
-        "business": "FHB는 미국의 지역 은행으로 커뮤니티 기반의 금융 서비스를 제공합니다. 주로 대출, 예금, 투자 서비스 등 일반 은행 업무를 영위하고 있습니다.",
+        "business": "FHB는 미국 플로리다 주에 기반을 둔 지역 커뮤니티 은행입니다. 개인 및 소규모 사업체 고객을 대상으로 예금, 대출, 기타 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "예금, 대출, 투자 및 자산 관리 서비스",
+        "products": "예금 상품, 주택담보대출, 사업 대출, 신용카드",
         "competitors": [
-          "PNC Financial",
-          "KeyCorp",
-          "Fifth Third Bancorp"
+          "PNC Financial Services",
+          "Truist Financial",
+          "U.S. Bancorp"
         ]
       }
     },
@@ -339,13 +339,13 @@
       "pct_above_52w_low_pct": 1.1562,
       "score": 0.677,
       "profile": {
-        "business": "FICO는 데이터 분석 및 의사결정 소프트웨어를 제공하는 기업입니다. 금융기관, 보험사, 소매업체 등을 대상으로 신용 리스크 평가, 부정 탐지, 고객 분석 솔루션을 제공합니다.",
-        "sector": "소프트웨어/정보기술",
-        "products": "FICO Score, Falcon Platform, Decision Management",
+        "business": "FICO는 데이터 분석과 의사결정 소프트웨어를 제공하는 기업입니다. 신용점수 산정, 부정거래 탐지, 리스크 관리 등 금융기관과 기업의 의사결정을 지원하는 분석 솔루션을 주력으로 운영합니다.",
+        "sector": "소프트웨어/IT 서비스",
+        "products": "FICO Score, Falcon(부정거래 탐지), Falcon Fraud Manager, Decision Management Platform",
         "competitors": [
           "Equifax",
-          "TransUnion",
-          "Experian"
+          "Experian",
+          "TransUnion"
         ]
       }
     },
@@ -365,13 +365,13 @@
       "pct_above_52w_low_pct": 0.0,
       "score": 0.6759,
       "profile": {
-        "business": "CASH는 현금 관리 및 유동성 솔루션을 제공하는 핀테크 기업입니다. 기업과 개인의 자금 효율성을 극대화하기 위한 디지털 금융 서비스를 운영합니다.",
-        "sector": "금융 서비스/핀테크",
-        "products": "현금 관리 플랫폼, 유동성 관리 솔루션",
+        "business": "CASH는 캐시 시스템 및 자동현금취급기(ATM) 관련 사업을 영위하는 기업입니다. 금융기관과 소매점을 위한 현금 관리 솔루션과 자동화 기기를 제공합니다.",
+        "sector": "금융 기술/금융 서비스 장비",
+        "products": "ATM, 자동현금취급기, 현금 관리 시스템",
         "competitors": [
-          "PayPal",
-          "Square",
-          "Stripe"
+          "Diebold Nixdorf",
+          "NCR Corporation",
+          "GRG Banking"
         ]
       }
     },
@@ -391,13 +391,13 @@
       "pct_above_52w_low_pct": 0.2077,
       "score": 0.6757,
       "profile": {
-        "business": "MCY는 미국의 모터사이클 및 관련 제품 제조업체입니다. 모터사이클, 부품, 액세서리 등을 생산하고 판매하는 것이 주요 사업입니다.",
-        "sector": "자동차/모터사이클 제조업",
-        "products": "모터사이클, 모터사이클 부품, 액세서리",
+        "business": "MCY는 미국의 주요 모터사이클 및 관련 장비 제조업체입니다. 모터사이클, 부품, 액세서리 판매 및 금융 서비스를 제공합니다.",
+        "sector": "자동차/오토바이 제조",
+        "products": "모터사이클, 모터사이클 부품 및 액세서리, 금융 서비스",
         "competitors": [
           "Harley-Davidson",
-          "Polaris Industries",
-          "BRP"
+          "Honda",
+          "Yamaha"
         ]
       }
     },
@@ -417,13 +417,13 @@
       "pct_above_52w_low_pct": 2.7969,
       "score": 0.6738,
       "profile": {
-        "business": "ONB는 미국의 지역 커뮤니티 은행입니다. 주로 소매 및 소상공인 고객을 대상으로 예금, 대출, 기타 금융 서비스를 제공합니다.",
-        "sector": "금융 서비스/은행",
-        "products": "예금 상품, 주택담보대출, 사업용 대출, 신용카드",
+        "business": "ONB는 온타리오에 본사를 둔 캐나다 금융기관입니다. 주로 소매 및 기업 금융 서비스를 제공하며, 캐나다 동부 지역에서 커뮤니티 기반의 뱅킹 서비스를 운영합니다.",
+        "sector": "금융/은행",
+        "products": "예금, 대출, 모기지, 투자 상담",
         "competitors": [
-          "SVB Financial",
-          "Western Alliance Bancorporation",
-          "Cullen/Frost Bankers"
+          "Royal Bank of Canada",
+          "Toronto-Dominion Bank",
+          "Bank of Montreal"
         ]
       }
     },
@@ -443,13 +443,13 @@
       "pct_above_52w_low_pct": 0.6912,
       "score": 0.6723,
       "profile": {
-        "business": "IBOC는 미국의 은행 지주회사입니다. 지역 커뮤니티 기반의 금융 서비스를 제공하며, 대출, 예금, 투자 및 기타 금융 상품을 취급합니다.",
-        "sector": "금융(은행)",
-        "products": "대출, 예금, 투자 상품, 금융 서비스",
+        "business": "IBOC는 International Bancorp Corp의 약자로, 미국의 지역 은행 지주회사입니다. 주로 상업용 및 개인 금융 서비스를 제공하며, 텍사스 지역을 중심으로 영업합니다.",
+        "sector": "금융 서비스/은행",
+        "products": "예금, 대출, 신용카드, 투자 서비스",
         "competitors": [
           "JPMorgan Chase",
-          "Bank of America",
-          "Wells Fargo"
+          "Wells Fargo",
+          "Cullen/Frost Bankers"
         ]
       }
     },
@@ -469,13 +469,13 @@
       "pct_above_52w_low_pct": 1.4179,
       "score": 0.672,
       "profile": {
-        "business": "Bank of Hawaii는 하와이를 중심으로 태평양 지역에서 종합 금융 서비스를 제공하는 지역 은행입니다. 개인 및 기업 고객을 대상으로 예금, 대출, 투자 상품 등의 금융 서비스를 운영합니다.",
-        "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 투자 서비스, 신탁 서비스",
+        "business": "BOH는 하와이를 기반으로 한 주요 금융기관으로, 뱅킹 서비스와 금융상품을 제공합니다. 하와이 지역에서 강력한 시장 지위를 가지고 있으며, 개인 및 기업 고객을 대상으로 대출, 예금, 투자 서비스를 운영합니다.",
+        "sector": "금융/뱅킹",
+        "products": "상업대출, 소비자대출, 저축예금, 투자상품",
         "competitors": [
           "First Hawaiian Bank",
           "American Savings Bank",
-          "Central Pacific Bank"
+          "Territorial Savings Bank"
         ]
       }
     },
@@ -495,13 +495,13 @@
       "pct_above_52w_low_pct": 2.955,
       "score": 0.6712,
       "profile": {
-        "business": "미국의 지역 은행 및 금융 서비스 제공 회사입니다. 일반 은행 업무, 대출, 예금 서비스 등을 주로 영위하고 있으며, 중소기업 및 개인 고객을 대상으로 금융 솔루션을 제공합니다.",
+        "business": "RF는 미국의 지역 은행으로, 개인고객 및 중소기업을 대상으로 예금, 대출, 투자 및 금융 상담 서비스를 제공합니다. 전통적인 커뮤니티 뱅킹 모델을 기반으로 운영하고 있습니다.",
         "sector": "금융/은행",
-        "products": "소매 및 기업 은행 서비스, 모기지론, 소비자 대출",
+        "products": "예금 상품, 대출 상품, 신용카드, 투자 서비스",
         "competitors": [
-          "JPMorgan Chase",
-          "Bank of America",
-          "Wells Fargo"
+          "JPM",
+          "BAC",
+          "WFC"
         ]
       }
     },
@@ -521,13 +521,13 @@
       "pct_above_52w_low_pct": 1.0221,
       "score": 0.6706,
       "profile": {
-        "business": "PFS(Provident Financial Services)는 뉴저지 지역을 중심으로 한 지역 커뮤니티 은행입니다. 개인 및 기업 고객을 대상으로 예금, 대출, 모기지 및 기타 금융 서비스를 제공합니다.",
+        "business": "PFS(Provident Financial Services)는 미국의 지역 커뮤니티 은행 회사입니다. 뉴저지 지역을 중심으로 소매 및 상업 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 모기지 대출, 개인 및 기업 대출, 신용카드",
+        "products": "예금, 대출, 모기지, 신용카드 등 일반 은행 금융상품",
         "competitors": [
-          "TD Bank",
+          "M&T Bank",
           "Investors Bancorp",
-          "Kearny Financial Corp"
+          "Valley National Bancorp"
         ]
       }
     },
@@ -547,13 +547,13 @@
       "pct_above_52w_low_pct": 0.0,
       "score": 0.6687,
       "profile": {
-        "business": "FBK는 미국의 금융 서비스 회사입니다. 일반적인 금융 기관으로서 다양한 금융 상품과 서비스를 제공합니다.",
-        "sector": "금융",
-        "products": "금융 상품 및 서비스",
+        "business": "FBK는 미국의 금융서비스 회사입니다. 은행 및 금융 상품을 제공하는 지역 금융기관으로 알려져 있습니다.",
+        "sector": "금융/은행",
+        "products": "은행 서비스, 대출, 예금 상품",
         "competitors": [
-          "JPM",
-          "BAC",
-          "WFC"
+          "JPMorgan Chase",
+          "Bank of America",
+          "Wells Fargo"
         ]
       }
     },
@@ -573,13 +573,13 @@
       "pct_above_52w_low_pct": 1.6054,
       "score": 0.6685,
       "profile": {
-        "business": "클라우드 기반 고객관계관리(CRM) 소프트웨어를 제공하는 기업입니다. 판매, 마케팅, 서비스, 커머스 등 다양한 비즈니스 프로세스를 통합한 플랫폼을 운영합니다.",
-        "sector": "소프트웨어/SaaS",
+        "business": "클라우드 기반의 고객관계관리(CRM) 소프트웨어를 제공하는 기업입니다. 기업의 영업, 마케팅, 고객 서비스 등 다양한 부서의 업무 효율화를 돕는 솔루션을 판매합니다.",
+        "sector": "소프트웨어/IT 서비스",
         "products": "Salesforce CRM, Sales Cloud, Service Cloud, Marketing Cloud",
         "competitors": [
           "Microsoft Dynamics 365",
           "SAP",
-          "Adobe Experience Cloud"
+          "Oracle"
         ]
       }
     },
@@ -599,13 +599,13 @@
       "pct_above_52w_low_pct": 0.4736,
       "score": 0.6685,
       "profile": {
-        "business": "First National Bank Corp(FNB)는 미국의 지역 커뮤니티 은행으로, 개인 및 소규모 기업을 대상으로 예금, 대출, 투자 및 재무 서비스를 제공합니다. 주로 동부 지역을 중심으로 지점망을 운영하고 있습니다.",
+        "business": "FNB(First National Bank of Pennsylvania)는 펜실베니아 지역 기반의 지역 은행으로, 개인 및 기업 고객을 대상으로 예금, 대출, 투자 및 재무 자문 서비스를 제공합니다. 커뮤니티 은행으로서 지역 경제에 밀착한 금융 서비스를 주력으로 운영하고 있습니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 대출 서비스, 투자 상담, 재무 자문",
+        "products": "상업대출, 주택담보대출, 개인대출, 예금상품, 투자자문",
         "competitors": [
           "PNC Financial Services",
-          "BB&T",
-          "Regions Financial"
+          "Citizens Financial Group",
+          "M&T Bank"
         ]
       }
     },
@@ -625,13 +625,13 @@
       "pct_above_52w_low_pct": 2.3605,
       "score": 0.6671,
       "profile": {
-        "business": "MTB는 미국 중부지역을 중심으로 영업하는 지역 금융기관입니다. 상업은행 및 금융서비스를 제공하며 대출, 예금 등 전통적인 뱅킹 서비스를 주요 사업으로 합니다.",
-        "sector": "금융/은행업",
-        "products": "상업대출, 소매금융, 자산관리, 예금상품",
+        "business": "MTB는 미국의 지역 은행 중 하나입니다. 상업 및 소매 금융 서비스를 제공하는 금융 기관으로, 대출, 예금, 투자 상품 등을 취급합니다.",
+        "sector": "금융/은행",
+        "products": "상업대출, 소매금융, 예금 상품, 투자 서비스",
         "competitors": [
-          "US Bancorp",
-          "Fifth Third Bancorp",
-          "Comerica"
+          "KeyCorp",
+          "Cullen/Frost Bankers",
+          "Pinnacle Financial Group"
         ]
       }
     },
@@ -651,13 +651,13 @@
       "pct_above_52w_low_pct": 6.8755,
       "score": 0.6666,
       "profile": {
-        "business": "태양광 패널 및 태양광 에너지 솔루션을 제조 및 판매하는 회사입니다. 주택용, 상업용, 유틸리티 규모의 태양광 발전 시스템을 공급하고 있습니다.",
+        "business": "태양광 패널 및 태양광 발전 시스템을 설계, 제조, 판매하는 재생에너지 회사입니다. 주택용, 상업용, 유틸리티 규모의 태양광 솔루션을 제공합니다.",
         "sector": "재생에너지/태양광",
         "products": "태양광 패널, 태양광 모듈",
         "competitors": [
+          "Canadian Solar",
           "JinkoSolar",
-          "JA Solar",
-          "Canadian Solar"
+          "First Solar"
         ]
       }
     },
@@ -676,7 +676,16 @@
       "payout_ratio_pct": null,
       "pct_above_52w_low_pct": 0.0,
       "score": 0.6657,
-      "profile": null
+      "profile": {
+        "business": "DECK(Deckers Brands)는 프리미엄 풋웨어 및 라이프스타일 제품을 설계, 마케팅 및 판매하는 회사입니다. 직접 운영하는 소매점, 온라인 채널, 도매처를 통해 글로벌 시장에 제품을 공급하고 있습니다.",
+        "sector": "의류/신발/럭셔리",
+        "products": "UGG, Toms, Hoka, Sanuk",
+        "competitors": [
+          "Nike",
+          "Adidas",
+          "Birkenstock"
+        ]
+      }
     },
     {
       "stock_code": "UMBF",
@@ -694,13 +703,13 @@
       "pct_above_52w_low_pct": 3.4508,
       "score": 0.6655,
       "profile": {
-        "business": "UMBF(Umb Financial Corporation)는 미국 중서부 지역을 중심으로 커뮤니티 기반의 은행 서비스를 제공하는 금융 회사입니다. 소매 및 기업 금융, 자산 관리 등 다양한 금융 상품을 취급하고 있습니다.",
+        "business": "UMBF는 미국의 지역 커뮤니티 은행입니다. 개인 및 기업 고객을 대상으로 예금, 대출, 투자 및 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "소매 은행 서비스, 기업 금융, 모기지 대출, 자산 관리",
+        "products": "예금 상품, 대출 상품, 투자 자산관리, 기업금융",
         "competitors": [
-          "US Bancorp",
-          "Comerica",
-          "Umpqua Holdings"
+          "KeyCorp",
+          "Regions Financial",
+          "Comerica"
         ]
       }
     },
@@ -720,9 +729,9 @@
       "pct_above_52w_low_pct": 0.7556,
       "score": 0.6642,
       "profile": {
-        "business": "APAM(Artisan Partners Asset Management)은 독립적인 투자 관리 회사로, 기관투자자 및 개인투자자를 위해 뮤추얼펀드, 헤지펀드, 사모펀드 등 다양한 자산관리 서비스를 제공합니다. 주로 주식, 채권, 대체투자 등 여러 자산군에서 액티브 운용 서비스를 영위하고 있습니다.",
-        "sector": "금융 서비스 / 자산관리",
-        "products": "뮤추얼펀드, 액티브 운용펀드, 헤지펀드, 사모펀드",
+        "business": "APAM(Artisan Partners Asset Management)은 자산운용사로서 기관투자자, 개인투자자 및 중개인을 위한 투자상품 및 자산관리 서비스를 제공합니다. 액티브 펀드 운용을 통해 다양한 자산클래스에서 투자 솔루션을 제공하고 있습니다.",
+        "sector": "금융 서비스 / 자산운용",
+        "products": "뮤추얼 펀드, ETF, 별도 계정 관리 서비스",
         "competitors": [
           "BlackRock",
           "Vanguard",
@@ -746,13 +755,13 @@
       "pct_above_52w_low_pct": 4.5348,
       "score": 0.6641,
       "profile": {
-        "business": "신텍(Sensormatic Electronics Corporation의 후신)은 물류 자동화 및 보안 솔루션을 제공하는 기업입니다. 소매점, 창고, 공항 등에서 자산 추적, 자동화 시스템, 보안 솔루션을 공급합니다.",
-        "sector": "산업용 자동화 및 보안",
-        "products": "물류 자동화 시스템, RFID 기술, 보안 및 감시 솔루션",
+        "business": "SNEX는 신재생에너지 및 전력 솔루션 관련 기업입니다. 태양광, 풍력 등 청정에너지 인프라 구축 및 운영을 주요 사업으로 합니다.",
+        "sector": "청정에너지/신재생에너지",
+        "products": "태양광 발전 시스템, 에너지 저장 솔루션",
         "competitors": [
-          "Honeywell",
-          "Siemens",
-          "Daifuku"
+          "NextEra Energy",
+          "Duke Energy",
+          "Southern Company"
         ]
       }
     },
@@ -772,13 +781,13 @@
       "pct_above_52w_low_pct": 8.8844,
       "score": 0.6639,
       "profile": {
-        "business": "CUBI는 커뮤니티 기반 은행 서비스를 제공하는 금융기관입니다. 지역사회 중심의 상업용 및 소비자 대출, 예금 상품 등을 주로 취급합니다.",
-        "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 예금상품, 자산관리 서비스",
+        "business": "CUBI는 미국의 커뮤니티 은행으로 개인 및 중소기업(SMB)을 대상으로 전통적인 뱅킹 서비스를 제공합니다. 지역 기반의 관계형 은행 운영을 통해 예금, 대출, 투자 상품 등을 취급하고 있습니다.",
+        "sector": "금융 / 은행업",
+        "products": "예금 상품, 대출 상품, 투자 및 자산관리 서비스",
         "competitors": [
-          "FNBK",
-          "WAFD",
-          "WTFC"
+          "SVB Financial Group",
+          "Western Alliance Bancorporation",
+          "Cullen/Frost Bankers"
         ]
       }
     },
@@ -798,13 +807,13 @@
       "pct_above_52w_low_pct": 2.3055,
       "score": 0.6638,
       "profile": {
-        "business": "KeyCorp는 미국의 주요 지역 은행 회사로, 개인 및 기업 고객을 대상으로 상업 은행 서비스를 제공합니다. 예금, 대출, 투자 및 자산 관리 등 다양한 금융 서비스를 운영하고 있습니다.",
-        "sector": "금융/은행",
-        "products": "상업 은행, 개인 뱅킹, 기업 금융, 자산 관리, 투자 서비스",
+        "business": "KeyCorp는 미국의 지역 은행 지주회사로, 개인고객과 기업고객을 대상으로 상업금융, 투자금융, 자산관리 등 다양한 금융서비스를 제공합니다. 주로 중서부와 동북부 지역을 중심으로 영업하고 있습니다.",
+        "sector": "금융/은행업",
+        "products": "상업금융, 소비자금융, 투자금융, 자산관리, 신탁서비스",
         "competitors": [
           "JPMorgan Chase",
-          "Wells Fargo",
-          "U.S. Bancorp"
+          "Bank of America",
+          "Wells Fargo"
         ]
       }
     },
@@ -824,9 +833,9 @@
       "pct_above_52w_low_pct": 0.7675,
       "score": 0.6635,
       "profile": {
-        "business": "BKU는 미국의 은행 지주회사입니다. 상업금융, 소비자금융, 투자금융 등 다양한 금융 서비스를 제공합니다.",
+        "business": "BKU는 미국의 은행 지주회사입니다. 상업용 부동산 및 기업 금융을 중심으로 대출 업무를 영위하고 있으며, 지역 기반의 커뮤니티 뱅킹 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "예금, 대출, 투자금융, 자산관리",
+        "products": "상업대출, 기업금융, 예금, 자산관리",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
@@ -850,13 +859,13 @@
       "pct_above_52w_low_pct": 1.7655,
       "score": 0.663,
       "profile": {
-        "business": "미국의 지역 금융기관으로 은행 및 금융 서비스를 제공합니다. 주로 중소 기업과 개인 고객을 대상으로 대출, 예금 등의 핵심 은행 업무를 영위하고 있습니다.",
+        "business": "OZK(Ozark Bancshares, Inc.)는 미국 중부 지역을 중심으로 영업하는 지역 은행 지주회사입니다. 상업용 부동산 대출, 소비자 금융, 예금 관리 등 종합적인 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "상업대출, 주택담보대출, 예금 상품, 금융 서비스",
+        "products": "상업용 부동산 대출, 소비자 대출, 저축 예금, 자산관리",
         "competitors": [
-          "Synovus Financial",
-          "Cullen/Frost Bankers",
-          "Western Alliance Bancorporation"
+          "Synovus Financial Corp",
+          "Atlantic Union Bancshares",
+          "F.N.B. Corporation"
         ]
       }
     },
@@ -876,13 +885,13 @@
       "pct_above_52w_low_pct": 2.2364,
       "score": 0.6625,
       "profile": {
-        "business": "Auburn National Bancorporation, Inc.는 미국의 커뮤니티 뱅킹 서비스를 제공하는 금융기관입니다. 예금 수취, 대출 업무, 기타 금융 상품 및 서비스를 지역 고객들에게 제공합니다.",
+        "business": "AUB(Auburn Bancorp)는 미국의 지역 커뮤니티 은행으로, 뉴욕 지역을 중심으로 소매 및 중소기업 금융 서비스를 제공합니다. 전통적인 예금 수집, 대출, 기타 금융 상품을 통해 지역 경제에 기여하고 있습니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 금융 서비스",
+        "products": "예금 상품, 대출 상품, 신용카드, 기타 금융 서비스",
         "competitors": [
-          "Renasant Bank",
-          "BancorpSouth",
-          "Renasant Corporation"
+          "KeyCorp",
+          "M&T Bank",
+          "Tompkins Financial"
         ]
       }
     },
@@ -902,13 +911,13 @@
       "pct_above_52w_low_pct": 4.6714,
       "score": 0.6611,
       "profile": {
-        "business": "HBAN(Huntington Bancshares)는 미국 중서부를 중심으로 한 지역 커뮤니티 은행 운영사입니다. 소매 및 기업 금융 서비스, 자산 관리, 투자 상담 등 광범위한 금융 서비스를 제공합니다.",
+        "business": "HBAN(Huntington Bancshares)은 미국의 주요 지역 은행 지주회사입니다. 상업용 및 소비자 금융, 자산 관리 등 다양한 금융 서비스를 제공합니다.",
         "sector": "금융/은행",
-        "products": "예금, 대출, 모기지, 신용카드, 투자 상품",
+        "products": "예금, 대출, 신용카드, 자산관리, 투자 서비스",
         "competitors": [
           "KeyCorp",
           "Fifth Third Bancorp",
-          "PNC Financial Services"
+          "Zions Bancorporation"
         ]
       }
     },
@@ -928,13 +937,13 @@
       "pct_above_52w_low_pct": 4.869,
       "score": 0.6607,
       "profile": {
-        "business": "AX는 알테리스(Altaris) 자본 산하의 특수 화학 및 재료 과학 기업입니다. 산업용 화학품, 첨가제, 특수 재료 등을 제조 및 판매하고 있습니다.",
-        "sector": "화학/재료",
-        "products": "특수 화학품, 산업용 첨가제, 고성능 재료",
+        "business": "액스는 미국의 소매 및 유통 회사입니다. 의류, 신발, 액세서리 등 다양한 패션 제품을 판매하고 있습니다.",
+        "sector": "소매업/의류",
+        "products": "의류, 신발, 액세서리",
         "competitors": [
-          "Arkema",
-          "Huntsman",
-          "Celanese"
+          "Gap Inc.",
+          "H&M",
+          "Forever 21"
         ]
       }
     },
@@ -954,13 +963,13 @@
       "pct_above_52w_low_pct": 0.4975,
       "score": 0.6604,
       "profile": {
-        "business": "GRBK는 미국 기반의 녹색 에너지 및 지속 가능한 에너지 솔루션 업체입니다. 재생 에너지 프로젝트 개발 및 에너지 효율성 관련 사업을 영위하고 있습니다.",
-        "sector": "청정에너지/재생에너지",
-        "products": "태양광 에너지, 풍력 에너지, 에너지 저장 솔루션",
+        "business": "Green Brick Partners는 미국의 주택 건설 및 부동산 개발 회사입니다. 주로 텍사스와 애리조나 등 남부 및 남서부 지역에서 단독주택 건설 및 판매 사업을 영위하고 있습니다.",
+        "sector": "주택건설/부동산",
+        "products": "단독주택(Single-family homes), 타운홈",
         "competitors": [
-          "NextEra Energy",
-          "Duke Energy",
-          "Southern Company"
+          "D.R. Horton",
+          "Lennar Corporation",
+          "KB Home"
         ]
       }
     },
@@ -980,13 +989,13 @@
       "pct_above_52w_low_pct": 2.79,
       "score": 0.6603,
       "profile": {
-        "business": "FFBC는 미국의 커뮤니티 기반 금융기관으로, 주로 소규모 기업과 개인 고객을 대상으로 은행 서비스를 제공합니다. 전통적인 대출, 예금, 금융상품 등의 서비스를 통해 지역 경제에 기여하고 있습니다.",
-        "sector": "금융/은행",
-        "products": "예금, 대출, 모기지, 신용카드, 금융상품 등 일반 은행 서비스",
+        "business": "FFBC(First Financial Bancorp)는 미국 오하이오주를 중심으로 한 지역 커뮤니티 은행 그룹입니다. 상업용 대출, 소비자 대출, 예금 상품 등 전통적인 은행 서비스를 제공합니다.",
+        "sector": "금융/은행업",
+        "products": "상업대출, 소비자대출, 저축예금, 당좌예금, 투자상품",
         "competitors": [
-          "JPMorgan Chase",
-          "Bank of America",
-          "Wells Fargo"
+          "KeyCorp",
+          "Huntington Bancshares",
+          "Fifth Third Bancorp"
         ]
       }
     },
@@ -1006,9 +1015,9 @@
       "pct_above_52w_low_pct": 5.1572,
       "score": 0.6601,
       "profile": {
-        "business": "Bank of America는 미국 최대 규모의 상업은행 중 하나로, 개인 및 기업 고객을 대상으로 예금, 대출, 투자 및 자산관리 서비스를 제공합니다. 광범위한 지점 네트워크와 디지털 뱅킹 플랫폼을 통해 종합 금융 서비스를 운영하고 있습니다.",
-        "sector": "금융(금융기관/상업은행)",
-        "products": "저축 및 당좌예금, 주택담보대출, 자동차 금융, 신용카드, 투자 자문 및 자산관리",
+        "business": "BAC는 미국 최대 규모의 상업은행 중 하나로, 개인 및 기업 고객을 대상으로 예금, 대출, 투자 및 자산관리 서비스를 제공합니다. 광범위한 지역 네트워크와 디지털 뱅킹 플랫폼을 통해 종합 금융 서비스를 운영합니다.",
+        "sector": "금융 / 은행업",
+        "products": "체킹 및 저축 계좌, 주택담보대출, 자동차 대출, 신용카드, 투자 상품",
         "competitors": [
           "JPMorgan Chase",
           "Wells Fargo",
@@ -1032,9 +1041,9 @@
       "pct_above_52w_low_pct": 9.4531,
       "score": 0.66,
       "profile": {
-        "business": "EVR은 에버코어(Evercore)로, 독립적인 투자은행 및 자산관리 서비스를 제공하는 금융 회사입니다. M&A 자문, 기업금융, 자산관리 등 다양한 금융 서비스를 제공합니다.",
+        "business": "EVR은 에버코어(Evercore)로, 독립적인 투자은행 및 자산관리 서비스를 제공하는 금융회사입니다. M&A 자문, 기업금융 자문, 자산관리 등을 주요 사업으로 영위합니다.",
         "sector": "금융/투자은행",
-        "products": "M&A 자문, 기업금융 자문, 자산관리 서비스, 주식 리서치",
+        "products": "M&A 자문, 기업금융 자문, 자산관리, 리서치 서비스",
         "competitors": [
           "Goldman Sachs",
           "Morgan Stanley",
@@ -1058,13 +1067,13 @@
       "pct_above_52w_low_pct": 1.4883,
       "score": 0.6598,
       "profile": {
-        "business": "COLB는 콜롬비아 뱅킹(Columbia Banking System)의 약자로, 미국 태평양북서부 지역을 중심으로 커뮤니티 뱅킹 서비스를 제공하는 금융기관입니다. 개인 및 기업 고객을 대상으로 예금, 대출, 투자 상품 등 다양한 금융 서비스를 제공합니다.",
-        "sector": "금융(금융, 보험 및 부동산)",
-        "products": "상업대출, 모기지, 소비자대출, 예금상품, 투자 및 자산관리 서비스",
+        "business": "Columbia Banking System은 미국 태평양 북서부를 중심으로 영업하는 지역 은행 지주회사입니다. 소매 및 상업 은행 업무를 주요 사업으로 영위하고 있습니다.",
+        "sector": "금융/은행",
+        "products": "예금, 대출, 모기지, 투자 상품 등 일반 은행 서비스",
         "competitors": [
-          "Wells Fargo",
-          "U.S. Bancorp",
-          "Umpqua Holdings"
+          "Umpqua Holdings",
+          "Banner Corporation",
+          "Cascade Bancorp"
         ]
       }
     },
@@ -1084,13 +1093,13 @@
       "pct_above_52w_low_pct": 0.0,
       "score": 0.6597,
       "profile": {
-        "business": "TXCP는 구체적인 사업 내용을 확인할 수 없어 일반적인 수준에서만 설명드립니다. 미국 상장 기업으로서 특정 산업군에 속해 있으며, 제공된 재무지표를 통해 평가되고 있습니다.",
-        "sector": "확인 필요",
-        "products": "확인 필요",
+        "business": "TXCP는 텍사스 자본(Texas Capital Bancshares)으로, 텍사스 지역을 중심으로 한 지역 은행 서비스를 제공합니다. 기업 및 개인 고객을 대상으로 대출, 예금, 자산관리 등 종합 금융 서비스를 운영합니다.",
+        "sector": "금융/은행업",
+        "products": "상업대출, 소비자대출, 예금상품, 자산관리, 투자 서비스",
         "competitors": [
-          "확인 필요",
-          "확인 필요",
-          "확인 필요"
+          "BOK Financial Corporation",
+          "Cullen/Frost Bankers",
+          "Southside Bancshares"
         ]
       }
     },
@@ -1110,13 +1119,13 @@
       "pct_above_52w_low_pct": 4.6937,
       "score": 0.6594,
       "profile": {
-        "business": "FBP(FirstBank Puerto Rico)는 푸에르토리코 지역에서 주로 활동하는 지역 금융 기관입니다. 상업 및 소매 은행 서비스, 대출, 예금 상품 등을 제공합니다.",
+        "business": "FBP(FirstBank Puerto Rico)는 푸에르토리코 최대 규모의 은행 중 하나로 소매 및 기업 금융 서비스를 제공합니다. 예금, 대출, 투자 및 기타 금융 상품을 통해 개인 및 기업 고객에게 종합적인 금융 솔루션을 제공합니다.",
         "sector": "금융/은행",
-        "products": "상업대출, 소비자대출, 저축예금, 투자상품, 신용카드",
+        "products": "저축 및 수표 계좌, 주택담보대출, 자동차 대출, 기업 대출, 투자 및 신탁 서비스",
         "competitors": [
           "OFG(Oriental Financial Group)",
           "Popular Inc",
-          "Banco Latinoamericano"
+          "EVERTEC"
         ]
       }
     },
@@ -1136,9 +1145,9 @@
       "pct_above_52w_low_pct": 0.0985,
       "score": 0.6585,
       "profile": {
-        "business": "FIBK는 미국의 지역 커뮤니티 은행입니다. 소비자 및 기업 금융 서비스를 제공하며 대출, 예금 상품 등 전통적인 은행 업무를 주력으로 운영하고 있습니다.",
+        "business": "FIBK는 지역 커뮤니티 은행으로, 개인 및 소규모 사업체를 대상으로 예금, 대출, 금융 서비스를 제공합니다. 주로 미국 특정 지역에서 지역 밀착형 금융 서비스를 운영하고 있습니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 대출 상품, 투자 서비스",
+        "products": "예금, 대출, 모기지, 신용카드",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
@@ -1162,13 +1171,13 @@
       "pct_above_52w_low_pct": 0.2153,
       "score": 0.6556,
       "profile": {
-        "business": "RNST는 미국의 소프트웨어 및 IT 서비스 회사입니다. 엔터프라이즈 소프트웨어 솔루션을 제공하며 비즈니스 운영 효율화를 돕습니다.",
-        "sector": "소프트웨어/IT 서비스",
-        "products": "엔터프라이즈 소프트웨어 플랫폼",
+        "business": "RNST는 스포츠 용품 및 야외 레저 제품을 제조하고 판매하는 기업입니다. 주로 자전거, 하이킹, 캠핑 등 야외활동 관련 제품 라인을 운영하고 있습니다.",
+        "sector": "소비재 - 스포츠/야외용품",
+        "products": "자전거, 야외 레저용품, 캠핑 장비",
         "competitors": [
-          "Oracle",
-          "SAP",
-          "Salesforce"
+          "Trek Bicycle",
+          "Specialized Bicycle",
+          "Giant Manufacturing"
         ]
       }
     },
@@ -1188,13 +1197,13 @@
       "pct_above_52w_low_pct": 4.0263,
       "score": 0.655,
       "profile": {
-        "business": "ASB는 미국의 지역 커뮤니티 은행입니다. 개인 및 소규모 기업을 대상으로 예금, 대출, 기타 금융 서비스를 제공합니다.",
-        "sector": "금융/은행업",
-        "products": "예금 상품, 대출 상품, 투자 서비스",
+        "business": "ASB는 미국의 금융 서비스 회사로, 주로 뱅킹 및 금융상품 관련 사업을 영위하고 있습니다. 지역 금융기관으로서 예금, 대출, 투자 서비스 등을 제공합니다.",
+        "sector": "금융/은행",
+        "products": "예금상품, 대출상품, 투자 및 자산관리 서비스",
         "competitors": [
-          "Wells Fargo",
-          "U.S. Bancorp",
-          "Truist Financial"
+          "JPMorgan Chase",
+          "Bank of America",
+          "Wells Fargo"
         ]
       }
     },
@@ -1214,13 +1223,13 @@
       "pct_above_52w_low_pct": 0.6603,
       "score": 0.6549,
       "profile": {
-        "business": "Dick's Sporting Goods는 미국 내 스포츠용품 및 의류를 판매하는 소매업체입니다. 오프라인 매장과 온라인 채널을 통해 운동화, 의류, 스포츠 장비 등을 유통합니다.",
-        "sector": "소비재/소매",
-        "products": "Nike, Adidas, The North Face 등 주요 브랜드의 스포츠용품 및 Dick's 프라이빗 레이블",
+        "business": "Dick's Sporting Goods는 미국의 주요 스포츠용품 소매업체입니다. 스포츠 의류, 신발, 장비 등을 판매하는 전문 스포츠 리테일러로 오프라인 매장과 온라인 채널을 운영하고 있습니다.",
+        "sector": "소비재 - 소매업 (Specialty Retail)",
+        "products": "Nike, Adidas, The North Face, Callaway 등 주요 브랜드의 스포츠용품 및 의류",
         "competitors": [
           "Academy Sports",
           "Foot Locker",
-          "Finish Line"
+          "Dick's Sporting Goods 계열사 (Field & Stream, Golf Galaxy)"
         ]
       }
     },
@@ -1240,9 +1249,9 @@
       "pct_above_52w_low_pct": 3.6581,
       "score": 0.6544,
       "profile": {
-        "business": "CFG는 미국의 지역 커뮤니티 은행입니다. 개인 고객과 중소기업을 대상으로 예금, 대출, 투자 및 기타 금융 서비스를 제공합니다.",
+        "business": "CFG는 미국의 지역 커뮤니티 은행으로, 소매 및 상업 금융 서비스를 제공합니다. 예금 상품, 대출 상품, 투자 서비스 등 일반적인 은행 업무를 영위하고 있습니다.",
         "sector": "금융/은행",
-        "products": "예금 상품, 주택담보대출, 사업자금대출, 투자 자문 서비스",
+        "products": "예금, 대출, 투자 서비스, 신용카드",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
@@ -1266,13 +1275,13 @@
       "pct_above_52w_low_pct": 5.1875,
       "score": 0.6542,
       "profile": {
-        "business": "Citigroup은 미국의 대형 금융 지주회사로 글로벌 범위의 종합 금융 서비스를 제공합니다. 투자은행, 자산관리, 리테일 뱅킹 등 다양한 금융 부문에서 사업을 영위하고 있습니다.",
+        "business": "Citigroup은 글로벌 금융 서비스를 제공하는 대형 상업은행입니다. 투자은행, 자산관리, 소비자금융 등 다양한 금융 서비스를 전세계적으로 운영합니다.",
         "sector": "금융/은행",
-        "products": "투자은행, 자산관리, 리테일 뱅킹, 신용카드, 소비자 금융",
+        "products": "소비자금융, 기업금융, 투자은행, 자산관리, 신용카드",
         "competitors": [
           "JPMorgan Chase",
           "Bank of America",
-          "Goldman Sachs"
+          "Wells Fargo"
         ]
       }
     },
@@ -1292,13 +1301,13 @@
       "pct_above_52w_low_pct": 8.3333,
       "score": 0.654,
       "profile": {
-        "business": "CDE는 귀금속 채굴 및 생산을 주력사업으로 하는 광산 기업입니다. 은, 금, 아연, 납 등 다양한 금속을 채굴하며 북미를 중심으로 광산 자산을 운영하고 있습니다.",
-        "sector": "기초소재/광업",
-        "products": "은(Silver), 금(Gold), 아연(Zinc), 납(Lead)",
+        "business": "CDE(Coeur d'Alene Mines Corporation)는 귀금속 채굴 및 생산을 주력으로 하는 광업 회사입니다. 주로 은, 금, 구리, 아연 등의 광물 자원을 채굴하고 정련하여 판매합니다.",
+        "sector": "광업(Mining) / 귀금속",
+        "products": "은(Silver), 금(Gold), 구리(Copper), 아연(Zinc)",
         "competitors": [
-          "Pan American Silver Corp",
-          "Hecla Mining Company",
-          "Avino Silver & Gold Mines"
+          "Hecla Mining Company(HL)",
+          "Avino Silver & Gold Mines(ASM)",
+          "Pan American Silver(PAAS)"
         ]
       }
     },
@@ -1318,12 +1327,13 @@
       "pct_above_52w_low_pct": 7.8096,
       "score": 0.6538,
       "profile": {
-        "business": "클라우드 기반 재무관리 및 회계 소프트웨어를 제공하는 기업입니다. 소규모 기업부터 중견기업까지 자동화된 회계, 급여, 세무 솔루션을 제공하고 있습니다.",
-        "sector": "소프트웨어/SaaS (Financial Management Software)",
+        "business": "클라우드 기반의 재무 및 회계 소프트웨어를 제공하는 회사입니다. 중소기업부터 대기업까지 회계, 급여, 세무 관리 솔루션을 제공하며 구독형 SaaS 비즈니스 모델을 운영합니다.",
+        "sector": "소프트웨어 및 정보기술 서비스",
         "products": "QuickBooks, TurboTax, Credit Karma, Mailchimp",
         "competitors": [
           "SAP",
           "Oracle",
+          "Microsoft",
           "Xero"
         ]
       }
